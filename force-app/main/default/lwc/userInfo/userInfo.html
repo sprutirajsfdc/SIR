@@ -1,0 +1,25 @@
+<template>
+    <lightning-card class="insta-main" style="background-color: {currentBgColor}; color: {currentTextColor};">
+      
+        <div class="insta-name">
+           <h2>{currentTimeOfDay},{userName}</h2>
+            <span>{userTitle}</span>
+        </div>
+
+        <!-- User Info Section -->
+        <div class="insta-bio">
+            <p><strong>Email:</strong> {userEmail}</p>
+            <p><strong>Department:</strong> {userDepartment}</p>
+            <p><strong>Username:</strong> {userUsername}</p>
+            <p><strong>Last Login:</strong> {userLastLogin}</p>
+        </div>
+
+       
+        <footer>
+            <div class="projects">
+                <p>Sotheby'International Realty LLC</p>
+                <p>{projectsCount}</p>
+            </div>
+        </footer>
+    </lightning-card>
+</template>

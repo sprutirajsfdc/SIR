@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dead_Leads_KSA_Inquiry</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Dead Leads KSA</label>
+    <queue>Dead_Leads_KSA</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

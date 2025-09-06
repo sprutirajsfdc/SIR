@@ -1,0 +1,45 @@
+<template>
+    <lightning-card title="My Inquiry Dashboard" class="slds-m-around_medium custom-dashboard-card">
+        <lightning-layout multiple-rows class="responsive-grid">
+            <template for:each={categoriesWithData} for:item="cat">
+                <lightning-layout-item
+                    key={cat.name}
+                    size="12"
+                    medium-device-size="6"
+                    large-device-size="4"
+                    class="responsive-item"
+                >
+                    <div class="card-container" style={cat.style}>
+                        <div class="card-header">
+                            <span class="card-icon">{cat.symbol}</span>
+                            <span class="card-title">{cat.name}</span>
+                        </div>
+
+                        <template if:true={loading}>
+                            <lightning-spinner alternative-text="Loading..." size="small" class="custom-spinner"></lightning-spinner>
+                        </template>
+
+                        <template if:true={cat.records.length}>
+                            <div class="datatable-wrapper">
+                                <lightning-datatable
+                                    key-field="Id"
+                                    data={cat.records}
+                                    columns={columns}
+                                    hide-checkbox-column
+                                    class="custom-datatable"
+                                    min-column-width="100"
+                                ></lightning-datatable>
+                            </div>
+                        </template>
+
+                        <template if:false={cat.records.length}>
+                            <div class="no-data">
+                                No records found.
+                            </div>
+                        </template>
+                    </div>
+                </lightning-layout-item>
+            </template>
+        </lightning-layout>
+    </lightning-card>
+</template>

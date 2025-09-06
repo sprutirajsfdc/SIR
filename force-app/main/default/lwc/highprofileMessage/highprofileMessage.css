@@ -1,0 +1,9 @@
+.marquee-container {
+    margin-top: 10px;
+    font-weight: bold;
+    color: red;
+    background-color: #fff3cd;
+    padding: 8px;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+}

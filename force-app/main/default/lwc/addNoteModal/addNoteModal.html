@@ -1,0 +1,19 @@
+<template>
+  <template if:true={isOpen}>
+    <div class="modal-backdrop" onclick={handleClose}></div>
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Add Note</h2>
+        <button class="close-button" onclick={handleClose}>×</button>
+      </div>
+      <div class="modal-body">
+        <lightning-textarea label="Note Title" value={noteTitle} onchange={handleTitleChange}></lightning-textarea>
+        <lightning-textarea label="Note Content" value={noteBody} onchange={handleBodyChange}></lightning-textarea>
+      </div>
+      <div class="modal-footer">
+        <lightning-button variant="neutral" label="Cancel" onclick={handleClose}></lightning-button>
+        <lightning-button variant="brand" label="Save Note" onclick={handleSave}></lightning-button>
+      </div>
+    </div>
+  </template>
+</template>

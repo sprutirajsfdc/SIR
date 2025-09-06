@@ -1,0 +1,73 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 04-30-2025
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+    <lightning-card title="New Contact" icon-name="standard:contact">
+      
+        <lightning-record-edit-form object-api-name="Contact" onsuccess={handleSuccess}  record-type-id={recordTypeId} id="contactform" onsubmit={handleSubmit}>
+           <template if:true={selectedRecordTypeName}>
+    <p class="mainclass">You are Going to Create the {selectedRecordTypeName} Contact Record</p>
+</template>
+
+            <div class="slds-p-around_medium">
+                <div class="form-grid slds-grid slds-wrap slds-gutters">
+                     <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Salutation"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="FirstName"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="LastName" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Type__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Region__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Country_Code__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="MobilePhone"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Email"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Lead_Source__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1">
+                        <lightning-input-field field-name="Sharing_Rule__c"></lightning-input-field>
+                    </div>
+                </div>
+            </div>
+            <div class="slds-card__footer slds-grid slds-grid_align-end slds-p-around_small">
+                <lightning-button type="submit" label="Save" variant="brand"></lightning-button>
+                <lightning-button type="cancel" label="Cancel" variant="destructive" onclick={handleCancel}></lightning-button>
+            </div>
+          <template if:true={duplicateContact}>
+    <div class="slds-box slds-box_xx-small slds-theme_alert-texture duplicate-warning">
+        <p class="slds-text-body_regular">
+            <strong>A contact with similar info already exists:</strong>
+            <a href="javascript:void(0);"
+               class="duplicate-link"
+               data-id={duplicateContact.Id}
+               onclick={handleDuplicateClick}>
+                {duplicateContact.FirstName} {duplicateContact.LastName}
+            </a>
+        </p>
+    </div>
+</template>
+
+        </lightning-record-edit-form>
+        <footer class="custom-footer slds-p-around_small slds-text-align_center">
+            <p class="change">© 2025 Sotheby's International Realty LLC. All rights reserved.</p>
+        </footer>
+    </lightning-card>
+</template>

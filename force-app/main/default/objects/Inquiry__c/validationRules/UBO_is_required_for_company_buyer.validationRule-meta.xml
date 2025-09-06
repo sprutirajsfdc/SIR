@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UBO_is_required_for_company_buyer</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL( Buyer_Type__c, &apos;Company&apos; ), ISBLANK( UBO__c ))</errorConditionFormula>
+    <errorDisplayField>UBO__c</errorDisplayField>
+    <errorMessage>UBO is required when Buyer Type is &apos;Company&apos;.</errorMessage>
+</ValidationRule>

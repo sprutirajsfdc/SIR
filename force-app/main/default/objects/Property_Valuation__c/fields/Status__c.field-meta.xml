@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status__c</fullName>
+    <label>Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Land Registry Pending</fullName>
+                <default>false</default>
+                <label>Land Registry Pending</label>
+            </value>
+            <value>
+                <fullName>In Progress</fullName>
+                <default>false</default>
+                <label>In Progress</label>
+            </value>
+            <value>
+                <fullName>MA Scheduled</fullName>
+                <default>false</default>
+                <label>MA Scheduled</label>
+            </value>
+            <value>
+                <fullName>Instructing</fullName>
+                <default>false</default>
+                <label>Instructing</label>
+            </value>
+            <value>
+                <fullName>Not Instructed</fullName>
+                <default>false</default>
+                <label>Not Instructed</label>
+            </value>
+            <value>
+                <fullName>Instructed</fullName>
+                <default>false</default>
+                <label>Instructed</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,321 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 05-25-2025
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<!--
+  @description       : Listing Manager Component
+  @author            : Updated by Chandan Gupta<chandankumargupta474@gmail.com>
+  @last modified on  : 08-26-2025
+-->
+<template>
+        <!-- Header / Navbar -->
+          <div class="inventory-container">
+        <div class="image-section">
+            <div class="overlay">
+                <h1 class="title">LISTING MANAGER</h1>
+                <p class="subtitle">
+                    Track available and booked units across all properties with powerful filters and organized tables
+                </p>
+            </div>
+        </div>
+    </div>
+  <lightning-card hide-header="true" label="listingCard">
+        <!-- Status Summary -->
+        <div class="status-badges">
+            <template for:each={listingSummaryArray} for:item="summary">
+                <div key={summary.status} class="summary-container">
+                    <div><strong>Status:</strong> {summary.status}</div>
+                    <div><strong>Count:</strong> {summary.count}</div>
+                    <div class="status-price"><strong>Total Price:</strong> {summary.totalPriceFormatted}</div>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+        <!-- Filters -->
+        <div class="slds-p-around_medium filters-container">
+            <!-- Reset Button Top-Right -->
+            <div class="slds-grid slds-grid_align-end slds-m-bottom_x-small">
+                <lightning-button label="Reset" onclick={handleFilterReset}></lightning-button>
+            </div>
+ 
+            <!-- Search and Filters Row -->
+            <div class="slds-grid slds-p-around_medium">
+                <!-- Search Box -->
+                <div class="slds-col slds-size_1-of-6">
+                    <div class="slds-p-around_medium">
+                        <lightning-input
+                            name="referenceNumber"
+                            label="Reference Number"
+                            placeholder="Enter Reference Number"
+                            value={referenceNumber}
+                            onchange={handleFilterFieldChange}>
+                        </lightning-input>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-6"></div>
+                <!-- Filters -->
+                <div class="slds-col slds-size_1-of-6">
+                    <div class="slds-p-around_medium">
+                        <lightning-combobox
+                            name="Property Type"
+                            label="Property Type"
+                            value={propertyType}
+                            options={propertyTypeOptions}
+                            onchange={handleFilterFieldChange}>
+                        </lightning-combobox>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-6">
+                    <div class="slds-p-around_medium">
+                        <lightning-combobox
+                            name="status"
+                            label="Status"
+                            value={status}
+                            options={statusOptions}
+                            onchange={handleFilterFieldChange}>
+                        </lightning-combobox>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-6">
+                    <div class="slds-p-around_medium">
+                        <lightning-combobox
+                            name="mandate"
+                            label="Mandate"
+                            value={mandate}
+                            options={mandateOptions}
+                            onchange={handleFilterFieldChange}>
+                        </lightning-combobox>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-6">
+                    <div class="slds-p-around_medium">
+                        <div>&nbsp;</div>
+                        <button class="slds-button slds-button_neutral" onclick={openFilterModal}>More Filters</button>
+                    </div> 
+                </div>     
+            </div>
+
+            <!-- Datatable -->
+            <lightning-datatable
+                data={paginatedData}
+                columns={columns}
+                key-field="Id"
+                onrowaction={handleRowActions}>
+            </lightning-datatable>
+            
+            <!-- Pagination Info -->
+            <div class="slds-m-top_medium slds-grid slds-grid_align-spread">
+                <div><strong>Total Records: {totalRecords}</strong></div>
+                <div><strong>Page {currentPage} of {totalPages}</strong></div>
+                <div>
+                    <lightning-button label="Previous" onclick={handlePrevious} disabled={disablePrevious}></lightning-button>
+                    <lightning-button label="Next" onclick={handleNext} disabled={disableNext} class="slds-m-left_small"></lightning-button>
+                </div>
+            </div>
+
+            <!-- Page Size Picker -->
+            <div class="slds-grid slds-grid_vertical-align-center slds-grid_align-spread slds-p-top_x-small">
+                <select class="slds-select slds-size_xx-small" onchange={handleRecordsPerPage}>
+                    <template for:each={pageSizeOptions} for:item="option">
+                        <option key={option.value} value={option.value}>{option.label}</option>
+                    </template>
+                </select>
+            </div>
+        </div>
+
+
+    <!-- filter Modal Popup -->
+    <template if:true={isFilterModalOpen}>
+        <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-bare" title="Close" onclick={closeFilterModal}>
+                        <lightning-icon 
+                            icon-name="utility:close"
+                            alternative-text="close"
+                            size="small">
+                        </lightning-icon>
+                        <span class="slds-assistive-text">Close</span>
+                    </button>
+                    <h2 class="slds-text-heading_medium" style="text-align:center">Fillter</h2>
+                </header>
+                <div class="slds-modal__content slds-p-around_medium">
+                    <div class="slds-grid slds-wrap filters-grid">
+                        <div class="slds-col slds-size_2-of-2 slds-p-around_xx-small">
+                           <div class="custom-dropdown">
+                                <label class="dropdown-label">Community</label>
+                                <div class="dropdown-header" onclick={toggleDropdown}>
+                                    {selectedCommunityNames}
+                                    <lightning-icon icon-name="utility:down" size="x-small"></lightning-icon>
+                                </div>
+                                <div class="help-text">You can select multiple communities here.</div>
+
+                                <template if:true={isDropdownOpen}>
+                                    <div class="dropdown-options">
+                                        <input type="text"
+                                                class="search-input"
+                                                placeholder="Search communities..."
+                                                oninput={handleCommunitySearch} />
+
+                                        <template for:each={filteredCommunityOptions} for:item="option">
+                                            <div key={option.value}>
+                                                <input type="checkbox"
+                                                    data-value={option.value}
+                                                    checked={option.selected}
+                                                    onchange={handleCommunitySelection} />
+                                                {option.label}
+                                            </div>
+                                        </template>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+                        <div class="slds-col slds-size_2-of-2 slds-p-around_xx-small">
+                           <div class="custom-dropdown">
+                                <label class="dropdown-label">Sub Community</label>
+                                <div class="dropdown-header" onclick={toggleDropdown}>
+                                    {selectedSubCommunityNames}
+                                    <lightning-icon icon-name="utility:down" size="x-small"></lightning-icon>
+                                </div>
+                                <div class="help-text">You can select multiple Sub Communities here.</div>
+
+                                <template if:true={isDropdownOpen}>
+                                    <div class="dropdown-options">
+                                        <input type="text"
+                                            class="search-input"
+                                            placeholder="Search Sub communities..."
+                                            oninput={handleSubCommunitySearch} />
+
+                                        <template for:each={filteredSubCommunityOptions} for:item="option">
+                                            <div key={option.value}>
+                                                <input type="checkbox"
+                                                    data-value={option.value}
+                                                    checked={option.selected}
+                                                    onchange={handleSubCommunitySelection} />
+                                                {option.label}
+                                            </div>
+                                        </template>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_xx-small">
+                            <lightning-combobox
+                                name="Property Type"
+                                label="Property Type"
+                                value={propertyType}
+                                options={propertyTypeOptions}
+                                onchange={handleFilterFieldChange}>
+                            </lightning-combobox>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_xx-small">
+                            <lightning-combobox
+                                name="status"
+                                label="Status"
+                                value={status}
+                                options={statusOptions}
+                                onchange={handleFilterFieldChange}>
+                            </lightning-combobox>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_xx-small">
+                            <lightning-combobox
+                                name="mandate"
+                                label="Mandate"
+                                value={mandate}
+                                options={mandateOptions}
+                                onchange={handleFilterFieldChange}>
+                            </lightning-combobox>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_xx-small">
+                            <lightning-input
+                                name="size"
+                                label="Size"
+                                placeholder="Enter size"
+                                value={size}
+                                onchange={handleFilterFieldChange}>
+                            </lightning-input>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_xx-small">
+                            <lightning-input
+                                name="bedroom"
+                                label="Bedroom"
+                                placeholder="Enter Bedroom"
+                                value={bedroom}
+                                onchange={handleFilterFieldChange}>
+                            </lightning-input>
+                        </div>
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_xx-small">
+                            <div class="slds-form-element">
+                                <label class="slds-form-element__label" for="listingTypeToggle">Listing Type</label>
+                                    <div class="slds-form-element__control">
+                                        <span class="slds-checkbox_toggle">
+                                            <input type="checkbox"
+                                                id="listingTypeToggle"
+                                                checked={isSale}
+                                                onchange={handleToggleChange}
+                                                aria-describedby="toggle-desc" />
+                                            <label class="slds-checkbox_faux" for="listingTypeToggle"></label>
+                                            <span class="slds-checkbox--faux_container" id="toggle-desc">
+                                                <span class="slds-checkbox--faux_label">{listingTypeLabel}</span>
+                                            </span>
+                                        </span>
+                                    </div>
+                            </div>
+                        </div>
+                        <div class="slds-col slds-size_2-of-2 slds-p-around_xx-small">
+                            <lightning-input
+                                name="Address"
+                                label="Address"
+                                placeholder="Enter Address"
+                                value={address}
+                                onchange={handleFilterFieldChange}>
+                            </lightning-input>
+                        </div>
+                    </div>   
+                     
+                </div>
+                <footer class="slds-modal__footer">
+                    <button class="slds-button slds-button_neutral" onclick={handleFilterReset}>Reset</button>
+                    <button class="slds-button slds-button_brand" onclick={handleFilter}>Filter</button>
+                </footer>
+            </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+    </template>
+    <!-- filter Modal Popup -->
+
+    <!-- modal start for row details-->      
+    <template if:true={isRowDetailsModalOpen}>
+
+        <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open myWideModal">
+        <div class="slds-modal__container slds-modal_large">
+            <!-- modal header start -->
+            <header class="slds-modal__header">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-bare" title="Close" onclick={closeRowDetailsModal}>
+                    <lightning-icon 
+                        icon-name="utility:close"
+                        alternative-text="close"
+                        size="small">
+                    </lightning-icon>
+                    <span class="slds-assistive-text">Close</span>
+                </button>
+                <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">Details</h2>
+            </header>
+        
+            <!-- modal body start -->
+            <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                    <!-- Display child for selected row below the table -->
+                    <template if:true={selectedRecordId}>
+                        <c-listing-carousel record-id={selectedRecordId}></c-listing-carousel>
+                    </template>
+            </div>  
+        </div>
+        </section>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+    <!-- modal end -->
+
+</template>

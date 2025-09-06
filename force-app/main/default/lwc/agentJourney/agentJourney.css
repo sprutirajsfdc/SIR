@@ -1,0 +1,218 @@
+/* Agent Header Section */
+.agent-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 1.5rem;
+    background-color: #f4f6f9;
+    border-bottom: 1px solid #d8dde6;
+    border-radius: 8px 8px 0 0;
+}
+
+.agent-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1 1 300px;
+}
+
+.agent-photo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #0070d2;
+}
+
+.agent-details h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #16325c;
+}
+
+.agent-details p {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: #54698d;
+}
+
+/* Summary Stats Section */
+.summary-table {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 1rem;
+    flex: 2 1 600px;
+}
+
+.summary-item {
+    background-color: #ffffff;
+    border: 1px solid #d8dde6;
+    border-radius: 6px;
+    padding: 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.total-amount {
+    grid-column: span 2;
+}
+
+.summary-item strong {
+    color: #0070d2;
+    font-size: 0.9rem;
+}
+
+.icon {
+    font-size: 1rem;
+    color: #0070d2;
+}
+
+/* Timeline Container */
+.timeline-container {
+    position: relative;
+    margin-left: 1.5rem;
+    padding-left: 1.5rem;
+    border-left: 3px solid #d0d8e0;
+}
+
+.inquiry-section {
+    position: relative;
+    margin-bottom: 2rem;
+    padding: 1rem 1.5rem;
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.inquiry-section::before {
+    content: '';
+    position: absolute;
+    left: -1.7rem;
+    top: 1.2rem;
+    width: 14px;
+    height: 14px;
+    background: #0176d3;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #d0d8e0;
+    z-index: 1;
+}
+
+.inquiry-section h3 {
+    margin: 0 0 0.5rem;
+    color: #0176d3;
+    font-size: 1.1rem;
+}
+
+.inquiry-section p {
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.date-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin: 4px 0;
+    color: #555;
+}
+
+.date-label {
+    font-weight: 600;
+    color: #444;
+}
+
+.date-value {
+    color: #0070d2;
+    font-weight: 600;
+}
+
+/* Task Section */
+.inquiry-section h4 {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #16325c;
+    border-bottom: 1px solid #d8dde6;
+    padding-bottom: 0.3rem;
+}
+
+ul {
+    padding-left: 1.25rem;
+    margin: 0.5rem 0 0;
+    list-style-type: disc;
+}
+
+li {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+li a {
+    margin-left: 0.5rem;
+    color: #0070d2;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+li a:hover {
+    text-decoration: underline;
+}
+
+/* Closing Details Section */
+.closing-info {
+    background-color: #f0f9f5;
+    border-left: 4px solid #28a745;
+    border-radius: 6px;
+    padding: 1rem;
+    margin-top: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: background 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.closing-info:hover {
+    background-color: #e6f7ed;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.closing-info .date-row {
+    margin-bottom: 0.5rem;
+}
+
+.closing-info p {
+    margin: 0.4rem 0;
+    font-size: 0.9rem;
+    color: #2e2e2e;
+}
+
+/* Error Display */
+.error {
+    color: red;
+    font-weight: bold;
+    padding: 1rem;
+    background-color: #fdecea;
+    border-left: 4px solid red;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+
+/* Link Styling */
+a {
+    color: #0070d2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+.refresh-button-container {
+    margin-left: auto;
+}

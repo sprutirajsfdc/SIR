@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Do_You_have_Planning_Consent_For__c</fullName>
+    <label>Do You have Planning Consent For?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Works carried out?</fullName>
+                <default>false</default>
+                <label>Works carried out?</label>
+            </value>
+            <value>
+                <fullName>Works proposed?</fullName>
+                <default>false</default>
+                <label>Works proposed?</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

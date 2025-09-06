@@ -1,0 +1,130 @@
+<template>
+    <lightning-card title="Inquiry Redirection" icon-name="standard:live_chat">
+ <div slot="actions">
+        <lightning-button 
+            label="Reset" 
+            variant="neutral" 
+            onclick={handleReset} 
+            class="slds-m-right_small">
+        </lightning-button>
+    </div>
+        <!-- STEP 1: Filter Section and Results -->
+        <template if:true={showStep1}>
+            <div class="slds-p-around_medium slds-grid slds-wrap slds-gutters filter-section">
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox label="Project" value={projectId} options={projectOptions} onchange={handleProjectChange}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox label="Status" value={status} options={statusOptions} onchange={handleStatusChange}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox label="Sub Status" value={substatus} options={substatusOptions} onchange={handleSubStatusChange}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-input type="number" label="Days Since Last Activity" value={daysOld} onchange={handleDaysChange}></lightning-input>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox label="Lead Source" value={leadSource} options={leadSourceOptions} onchange={handleLeadSourceChange}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+                    <lightning-combobox label="Owner Name" value={ownerId} options={ownerOptions} onchange={handleOwnerChange}></lightning-combobox>
+                </div>
+                <div class="slds-col slds-size_1-of-1 slds-align_absolute-center slds-p-top_small">
+                    <lightning-button label="Load Inquiries" variant="brand" onclick={loadInquiries}></lightning-button>
+                </div>
+            </div>
+
+            <!-- Inquiry List with Count -->
+            <template if:true={inquiries}>
+                <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+                    <p><strong>Total Inquiries: {inquiries.length}</strong></p>
+                    <lightning-datatable
+                        key-field="Id"
+                        data={inquiries}
+                        columns={columns}
+                        onrowselection={handleSelection}
+                        selected-rows={selectedInquiries}>
+                    </lightning-datatable>
+                </div>
+
+                <div class="slds-align_absolute-center slds-p-vertical_medium">
+                    <lightning-button label="Next" variant="brand" onclick={goToStep2}></lightning-button>
+                </div>
+            </template>
+        </template>
+
+        <!-- STEP 2: Assignment Section -->
+        <template if:true={showStep2}>
+            <div class="slds-p-around_medium slds-box slds-theme_shade assignment-section">
+                <lightning-radio-group
+                    name="assignmentType"
+                    label="Assignment Type"
+                    options={assignmentTypeOptions}
+                    value={assignmentType}
+                    onchange={handleAssignmentTypeChange}>
+                </lightning-radio-group>
+
+                <template if:true={showUserSelection}>
+                    <lightning-dual-listbox
+                        name="userList"
+                        label="Assign To Users"
+                        options={userOptions}
+                        value={selectedUserIds}
+                        onchange={handleUserSelect}>
+                    </lightning-dual-listbox>
+                </template>
+
+                <template if:true={showGroupSelection}>
+                    <lightning-combobox
+                        label="Assignment Group"
+                        value={selectedGroupId}
+                        options={groupOptions}
+                        onchange={handleGroupChange}>
+                    </lightning-combobox>
+                </template>
+
+                <div class="slds-align_absolute-center slds-m-top_medium">
+                    <lightning-button label="Previous" onclick={goToStep1}></lightning-button>
+                    <lightning-button class="slds-m-left_small" label="Next" variant="brand" onclick={goToStep3}></lightning-button>
+                </div>
+            </div>
+        </template>
+
+        <!-- STEP 3: Update Options & Reassign -->
+        <template if:true={showStep3}>
+            <div class="slds-p-around_medium slds-box slds-theme_alert-texture update-section">
+                <lightning-checkbox-group
+                    name="updateFields"
+                    label="Update Options"
+                    options={updateOptions}
+                    value={selectedUpdates}
+                    onchange={handleUpdateOptionsChange}>
+                </lightning-checkbox-group>
+
+                <template if:true={updateStatus}>
+                    <lightning-combobox
+                        label="New Status"
+                        value={newStatus}
+                        options={statusOptions}
+                        onchange={handleNewStatusChange}>
+                    </lightning-combobox>
+                </template>
+
+                <div class="slds-align_absolute-center slds-m-top_medium">
+                    <lightning-button label="Previous" onclick={goToStep2}></lightning-button>
+                    <lightning-button class="slds-m-left_small" label="Reassign" variant="brand" onclick={handleReassign}></lightning-button>
+                </div>
+
+                <!-- Download Buttons -->
+                <template if:true={showDownloadButtons}>
+                    <div class="slds-p-around_medium">
+                        <lightning-button label="Download Success" onclick={downloadSuccess} class="slds-m-right_small"></lightning-button>
+                        <lightning-button label="Download Failure" onclick={downloadFailure}></lightning-button>
+                    </div>
+                </template>
+
+            </div>
+        </template>
+
+    </lightning-card>
+</template>

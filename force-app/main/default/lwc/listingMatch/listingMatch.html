@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Matching Inquiries">
+        <!-- Only render table if there is data -->
+        <template if:true={hasData}>
+            <div class="table-wrapper">
+                <lightning-datatable
+                    key-field="inquiryName"
+                    data={data}
+                    columns={columns}
+                    hide-checkbox-column="true"
+                    
+                    class="nowrap-table">
+                </lightning-datatable>
+
+                <!-- Show total count -->
+                <p class="record-count">Total Records: {totalCount}</p>
+            </div>
+        </template>
+
+        <!-- If no data -->
+        <template if:false={hasData}>
+            <p class="slds-p-around_medium no-data">No matching inquiries found.</p>
+        </template>
+    </lightning-card>
+</template>

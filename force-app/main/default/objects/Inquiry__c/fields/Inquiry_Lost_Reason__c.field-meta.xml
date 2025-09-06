@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inquiry_Lost_Reason__c</fullName>
+    <label>Inquiry Lost Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ATR Briefing</fullName>
+                <default>false</default>
+                <label>ATR Briefing</label>
+            </value>
+            <value>
+                <fullName>Closed by Admin (Job Seekers, Telemarketing, RE Brokers)</fullName>
+                <default>false</default>
+                <label>Closed by Admin (Job Seekers, Telemarketing, RE Brokers)</label>
+            </value>
+            <value>
+                <fullName>Closing is Lost</fullName>
+                <default>false</default>
+                <label>Closing is Lost</label>
+            </value>
+            <value>
+                <fullName>Duplicate</fullName>
+                <default>false</default>
+                <label>Duplicate</label>
+            </value>
+            <value>
+                <fullName>Incorrect or Missing Contract Information</fullName>
+                <default>false</default>
+                <label>Incorrect or Missing Contract Information</label>
+            </value>
+            <value>
+                <fullName>Irrelevant</fullName>
+                <default>false</default>
+                <label>Irrelevant</label>
+            </value>
+            <value>
+                <fullName>Let by other agency</fullName>
+                <default>false</default>
+                <label>Let by other agency</label>
+            </value>
+            <value>
+                <fullName>Mortgage not Approved</fullName>
+                <default>false</default>
+                <label>Mortgage not Approved</label>
+            </value>
+            <value>
+                <fullName>Non Focus Area</fullName>
+                <default>false</default>
+                <label>Non Focus Area</label>
+            </value>
+            <value>
+                <fullName>Not contactable- Several attempts made</fullName>
+                <default>false</default>
+                <label>Not contactable- Several attempts made</label>
+            </value>
+            <value>
+                <fullName>Not Interested</fullName>
+                <default>false</default>
+                <label>Not Interested</label>
+            </value>
+            <value>
+                <fullName>Not Interested to Buy or Rent property</fullName>
+                <default>false</default>
+                <label>Not Interested to Buy or Rent property</label>
+            </value>
+            <value>
+                <fullName>Not Serious</fullName>
+                <default>false</default>
+                <label>Not Serious</label>
+            </value>
+            <value>
+                <fullName>Phishing</fullName>
+                <default>false</default>
+                <label>Phishing</label>
+            </value>
+            <value>
+                <fullName>Property match not available</fullName>
+                <default>false</default>
+                <label>Property match not available</label>
+            </value>
+            <value>
+                <fullName>Purchased through other Agency</fullName>
+                <default>false</default>
+                <label>Purchased through other Agency</label>
+            </value>
+            <value>
+                <fullName>Spam</fullName>
+                <default>false</default>
+                <label>Spam</label>
+            </value>
+            <value>
+                <fullName>Was Interested</fullName>
+                <default>false</default>
+                <label>Was Interested</label>
+            </value>
+            <value>
+                <fullName>Window Shopping</fullName>
+                <default>false</default>
+                <label>Window Shopping</label>
+            </value>
+            <value>
+                <fullName>Wrong email</fullName>
+                <default>false</default>
+                <label>Wrong email</label>
+            </value>
+            <value>
+                <fullName>Wrong number</fullName>
+                <default>false</default>
+                <label>Wrong number</label>
+            </value>
+            <value>
+                <fullName>Automatic Closure of Inactive Leads</fullName>
+                <default>false</default>
+                <label>Automatic Closure of Inactive Leads</label>
+            </value>
+            <value>
+                <fullName>Real Estate agent</fullName>
+                <default>false</default>
+                <label>Real Estate agent</label>
+            </value>
+            <value>
+                <fullName>Tenancy time too short</fullName>
+                <default>false</default>
+                <label>Tenancy time too short</label>
+            </value>
+            <value>
+                <fullName>Job seeker</fullName>
+                <default>false</default>
+                <label>Job seeker</label>
+            </value>
+            <value>
+                <fullName>Telemarketing</fullName>
+                <default>false</default>
+                <label>Telemarketing</label>
+            </value>
+            <value>
+                <fullName>Looking for rent</fullName>
+                <default>false</default>
+                <label>Looking for rent</label>
+            </value>
+            <value>
+                <fullName>Looking for post hand over payment plan</fullName>
+                <default>false</default>
+                <label>Looking for post hand over payment plan</label>
+            </value>
+            <value>
+                <fullName>Property search on hold</fullName>
+                <default>false</default>
+                <label>Property search on hold</label>
+            </value>
+            <value>
+                <fullName>Never enquired</fullName>
+                <default>false</default>
+                <label>Never enquired</label>
+            </value>
+            <value>
+                <fullName>Purchased/Let through other Agency</fullName>
+                <default>false</default>
+                <label>Purchased/Let through other Agency</label>
+            </value>
+            <value>
+                <fullName>Low budget</fullName>
+                <default>false</default>
+                <label>Low budget</label>
+            </value>
+            <value>
+                <fullName>Deal cancelled</fullName>
+                <default>false</default>
+                <label>Deal cancelled</label>
+            </value>
+            <value>
+                <fullName>Incorrect contact details</fullName>
+                <default>false</default>
+                <label>Incorrect contact details</label>
+            </value>
+            <value>
+                <fullName>Invalid Lead</fullName>
+                <default>false</default>
+                <label>Invalid Lead</label>
+            </value>
+            <value>
+                <fullName>Project Offboarded</fullName>
+                <default>false</default>
+                <label>Project Offboarded</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

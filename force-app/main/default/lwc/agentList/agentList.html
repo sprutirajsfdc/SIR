@@ -1,0 +1,36 @@
+<template>
+    <lightning-card title="Agents">
+        <div class="filter-container">
+            <lightning-input label="Search by Name" onchange={handleNameFilter} value={nameFilter}></lightning-input>
+            <lightning-input label="Search by Profile" onchange={handleProfileFilter} value={profileFilter}></lightning-input>
+            <lightning-button label="Reset Filters" onclick={handleResetFilters} class="reset-button"></lightning-button>
+        </div>
+       <template if:true={filteredAgents}>
+            <div class="agent-grid">
+                 <template for:each={filteredAgents} for:item="agent">
+                    <div key={agent.Id} class="agent-card">
+                        <img src={agent.SmallPhotoUrl} alt={agent.Name} class="agent-photo" />
+                        <div class="agent-info">
+                            <h3>{agent.Name}</h3>
+                            <p><strong>Title:</strong> {agent.Title}</p>
+                            <p><strong>Profile:</strong> {agent.ProfileName}</p>
+                            <p><strong>Department:</strong> {agent.Department}</p>
+                        </div>
+                        <lightning-button
+                            label="View Journey"
+                            variant="brand"
+                            data-id={agent.Id}
+                            onclick={handleViewJourney}>
+                        </lightning-button>
+                    </div>
+                </template>
+            </div>
+        </template>
+
+        <template if:true={selectedAgentId}>
+            <div class="agent-journey-section">
+                <c-agent-journey agent-id={selectedAgentId}></c-agent-journey>
+            </div>
+        </template>
+    </lightning-card>
+</template>

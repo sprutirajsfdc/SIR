@@ -1,0 +1,31 @@
+<template>
+    <!-- Button for "Send RSG Contact to Clay" -->
+    <template if:true={showRsgButton}>
+        <lightning-button 
+            label="Send RSG Contact to Clay" 
+            onclick={handleClick} 
+            variant="brand" 
+            disabled={isDisabled}>
+        </lightning-button>
+    </template>
+
+    <!-- Button for general "Send to Clay" -->
+    <template if:true={showGeneralButton}>
+        <lightning-button 
+            label="Send to Clay" 
+            onclick={handleClick} 
+            variant="brand" 
+            disabled={isDisabled}>
+        </lightning-button>
+    </template>
+
+    <!-- Loading message -->
+    <template if:true={isLoading}>
+        <p class="slds-m-top_small">Please wait, we are processing the data...</p>
+    </template>
+
+    <!-- Success or error message -->
+    <template if:true={message}>
+        <p class="slds-m-top_small">{message}</p>
+    </template>
+</template>

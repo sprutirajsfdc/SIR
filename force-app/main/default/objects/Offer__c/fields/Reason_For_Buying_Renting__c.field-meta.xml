@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_For_Buying_Renting__c</fullName>
+    <label>Reason For Buying / Renting</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Main Residence</fullName>
+                <default>false</default>
+                <label>Main Residence</label>
+            </value>
+            <value>
+                <fullName>Second Home</fullName>
+                <default>false</default>
+                <label>Second Home</label>
+            </value>
+            <value>
+                <fullName>Buying for children</fullName>
+                <default>false</default>
+                <label>Buying for children</label>
+            </value>
+            <value>
+                <fullName>Investment</fullName>
+                <default>false</default>
+                <label>Investment</label>
+            </value>
+            <value>
+                <fullName>Relocation from abroad</fullName>
+                <default>false</default>
+                <label>Relocation from abroad</label>
+            </value>
+            <value>
+                <fullName>Relocation within UK</fullName>
+                <default>false</default>
+                <label>Relocation within UK</label>
+            </value>
+            <value>
+                <fullName>Renovating own property</fullName>
+                <default>false</default>
+                <label>Renovating own property</label>
+            </value>
+            <value>
+                <fullName>Sold main house</fullName>
+                <default>false</default>
+                <label>Sold main house</label>
+            </value>
+            <value>
+                <fullName>Pied à terre</fullName>
+                <default>false</default>
+                <label>Pied à terre</label>
+            </value>
+            <value>
+                <fullName>Renting for children</fullName>
+                <default>false</default>
+                <label>Renting for children</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

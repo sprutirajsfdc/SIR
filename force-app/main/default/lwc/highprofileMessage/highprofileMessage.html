@@ -1,0 +1,9 @@
+<template>
+    <template if:true={isHighProfile}>
+        <div class="marquee-container">
+            <marquee behavior="scroll" direction="left" scrollamount="5">
+                {marqueeMessage}
+            </marquee>
+        </div>
+    </template>
+</template>

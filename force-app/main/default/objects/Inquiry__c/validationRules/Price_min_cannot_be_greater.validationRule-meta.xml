@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Price_min_cannot_be_greater</fullName>
+    <active>false</active>
+    <errorConditionFormula>Price_min__c &gt;  Price_max__c</errorConditionFormula>
+    <errorDisplayField>Price_min__c</errorDisplayField>
+    <errorMessage>Price - min cannot be greater than Price - max!</errorMessage>
+</ValidationRule>

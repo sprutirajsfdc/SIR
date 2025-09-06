@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Please_select_number_of_multiple_buyers</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL( Buyer_Type__c, &apos;Multiple Buyers&apos; ), ISBLANK(TEXT( Number_of_Multiple_Buyers__c )))</errorConditionFormula>
+    <errorDisplayField>Number_of_Multiple_Buyers__c</errorDisplayField>
+    <errorMessage>Please select Number of Multiple Buyers when Buyer Type is &apos;Multiple&apos;.</errorMessage>
+</ValidationRule>

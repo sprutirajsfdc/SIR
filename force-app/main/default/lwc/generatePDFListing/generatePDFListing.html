@@ -1,0 +1,142 @@
+<template>
+  <lightning-button 
+    label="Download as PDF" 
+    onclick={generatePDF}
+    disabled={isLoading}
+  >
+    <template if:true={isLoading}>
+      <lightning-spinner alternative-text="Generating PDF" size="small"></lightning-spinner>
+    </template>
+  </lightning-button>
+
+  <div class="brochure-content" id="pdf-content" style="width:794px; margin:auto; font-family:'Inter', sans-serif;">
+
+    <!-- Page 1 -->
+    <section style="width:100%; height:1123px;">
+      <section style="position:relative; display:flex; align-items:center; justify-content:center; width:100%; height:422px; background-color:#002349;">
+        <h1 style="font-family:'Playfair Display', serif; font-size:24px; color:white;">{listing.Name}</h1>
+        <div style="position:absolute; bottom:40px;">
+          <img src="https://ksamedia.s3.eu-north-1.amazonaws.com/Listing_s3/LogoImage.png" style="width:150px;" />
+        </div>
+      </section>
+
+      <section style="position:relative;">
+        <img src={mainImageUrl} style="width:100%; height:250px; object-fit:cover;" alt="Main Property Image" />
+        <div style="position:absolute; top:0; width:100%; height:100%; background:linear-gradient(to top, rgba(0,35,73,0.8), rgba(0,35,73,0.4)); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:16px;">
+          <h2 style="font-family:'Playfair Display', serif; color:white; font-size:18px;">{listing.gsir_property_finder_title__c}</h2>
+          <p style="font-size:10px; color:rgba(255,255,255,0.8); width:83%;">{listing.Description__c}</p>
+        </div>
+      </section>
+
+      <section style="width:100%; display:flex; flex-direction:column; align-items:center; text-align:center; gap:20px; padding:40px 0;">
+        <h2 style="font-family:'Playfair Display', serif; font-size:18px;">{listing.gsir_property_finder_title__c}</h2>
+        <p style="font-size:10px; width:83%;">{listing.Website_Description__c}</p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:32px; padding:0 32px;">
+          <img src={mediaImage1} style="object-fit:cover; width:100%;" />
+          <img src={mediaImage2} style="object-fit:cover; width:100%;" />
+        </div>
+      </section>
+    </section>
+
+    <!-- Page 2 -->
+    <section style="width:100%; height:1123px;">
+      <section style="background-color:#002349; padding:32px; display:flex; flex-direction:column; gap:31px;">
+        <section style="display:grid; grid-template-columns:1fr 1fr; gap:32px;">
+          <div style="color:white; display:flex; flex-direction:column; align-items:center; text-align:center; gap:20px;">
+            <h3 style="font-family:'Playfair Display', serif; font-size:18px;">{listing.gsir_property_finder_title__c}</h3>
+            <p style="font-size:10px; width:83%;">{listing.Highlight_Description__c}</p>
+          </div>
+          <img src={mediaImage3} style="object-fit:cover; width:100%;" />
+        </section>
+
+        <section>
+          <img src={mediaImage4} style="width:100%; height:250px; object-fit:cover;" />
+        </section>
+
+        <section style="display:grid; grid-template-columns:1fr 1fr; gap:32px;">
+          <img src={mediaImage5} style="object-fit:cover; width:100%;" />
+          <div style="color:white; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:16px;">
+            <div>
+              <div style="font-family:'Playfair Display', serif; font-size:20px;">£{listing.os_ListingPrice_pb__c}</div>
+              <div style="font-size:10px;">PRICE</div>
+            </div>
+            <div>
+              <div style="font-family:'Playfair Display', serif; font-size:20px;">{listing.os_TotalArea_pb__c} sqft</div>
+              <div style="font-size:10px;">SIZE</div>
+            </div>
+            <div>
+              <div style="font-family:'Playfair Display', serif; font-size:20px;">{listing.Bedrooms__c}</div>
+              <div style="font-size:10px;">BEDROOMS</div>
+            </div>
+            <div>
+              <div style="font-family:'Playfair Display', serif; font-size:20px;">{listing.Bathrooms__c}</div>
+              <div style="font-size:10px;">BATHROOMS</div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <img src={mediaImage7} style="width:100%; height:250px; object-fit:cover;" alt="Property Image" />
+        </section>
+      </section>
+
+    <!-- Page 3 -->
+    <section style="width:100%; height:1123px;">
+      <section style="display:grid; grid-template-columns:1fr 1fr; gap:32px; padding:32px;">
+        <img src={mediaImage7} style="object-fit:cover; width:100%; height:500px; grid-column:span 2;" />
+        <img src={mediaImage8} style="object-fit:cover; width:100%; height:250px;" />
+        <img src={mediaImage9} style="object-fit:cover; width:100%; height:250px;" />
+        <img src={mediaImage10} style="object-fit:cover; width:100%; height:250px; grid-column:span 2;" />
+      </section>
+    </section>
+
+    <!-- Page 4 (Agent Info + Logo) -->
+    <section style="position:relative; width:100%; height:1123px; padding:40px 20px; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+      <div style="width:150px; position:absolute; top:40px; left:50%; transform:translateX(-50%);">
+        <img src="https://ksa-real-estate-feed.s3.eu-north-1.amazonaws.com/saudi.png" style="width:100%;" />
+      </div>
+        <!-- Agent 1 -->
+        <section style="width:500px; margin:auto; position:relative;">
+          <div style="position:absolute; left:0; top:0; width:250px; height:400px; background:#D9D9D9;"></div>
+          <div style="position:absolute; right:0; top:25px; width:400px; height:350px; background:#002349;"></div>
+          <div style="width:450px; height:270px; position:absolute; left:50px; top:60px; display:grid; grid-template-columns:1fr 1fr;">
+            <img src="https://ksamedia.s3.eu-north-1.amazonaws.com/James_Gubbins.jpg" style="height:100%; padding-right:20px;" />
+            <div style="display:flex; flex-direction:column; justify-content:space-between; padding:20px 0; color:white; text-align:center;">
+              <div>
+                <div style="font-family:'Playfair Display', serif; font-size:20px;">James Gubbins</div>
+                <div style="font-size:10px;">Senior Director - Sales</div>
+              </div>
+              <div>
+                <div style="font-size:8px;">PHONE</div>
+                <div style="font-size:10px;">+44 2045867135</div>
+                <div style="margin-top:10px; font-size:8px;">EMAIL</div>
+                <div style="font-size:10px;">jgpf@sothebysrealty.co.uk</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Agent 2 -->
+        <section style="width:500px; margin:auto; position:relative; margin-top:450px;">
+          <div style="position:absolute; left:0; top:0; width:250px; height:400px; background:#D9D9D9;"></div>
+          <div style="position:absolute; right:0; top:25px; width:400px; height:350px; background:#002349;"></div>
+          <div style="width:450px; height:270px; position:absolute; left:50px; top:60px; display:grid; grid-template-columns:1fr 1fr;">
+            <img src="https://ksamedia.s3.eu-north-1.amazonaws.com/Becky_Fatemi_UK.jpg" style="height:100%; padding-right:20px;" />
+            <div style="display:flex; flex-direction:column; justify-content:space-between; padding:20px 0; color:white; text-align:center;">
+              <div>
+                <div style="font-family:'Playfair Display', serif; font-size:20px;">Ben Robson</div>
+                <div style="font-size:10px;">Director - Sales</div>
+              </div>
+              <div>
+                <div style="font-size:8px;">PHONE</div>
+                <div style="font-size:10px;">+44 2045867134</div>
+                <div style="margin-top:10px; font-size:8px;">EMAIL</div>
+                <div style="font-size:10px;">brpf@sothebysrealty.co.uk</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </div>
+</template>

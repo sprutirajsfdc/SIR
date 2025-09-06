@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Property_Type__c</fullName>
+    <label>Property Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Apartment</fullName>
+                <default>false</default>
+                <label>Apartment</label>
+            </value>
+            <value>
+                <fullName>Bungalow</fullName>
+                <default>false</default>
+                <label>Bungalow</label>
+            </value>
+            <value>
+                <fullName>Chalet</fullName>
+                <default>false</default>
+                <label>Chalet</label>
+            </value>
+            <value>
+                <fullName>Commercial Floor</fullName>
+                <default>false</default>
+                <label>Commercial Floor</label>
+            </value>
+            <value>
+                <fullName>Compound</fullName>
+                <default>false</default>
+                <label>Compound</label>
+            </value>
+            <value>
+                <fullName>Duplex</fullName>
+                <default>false</default>
+                <label>Duplex</label>
+            </value>
+            <value>
+                <fullName>Full floor</fullName>
+                <default>false</default>
+                <label>Full floor</label>
+            </value>
+            <value>
+                <fullName>Half floor</fullName>
+                <default>false</default>
+                <label>Half floor</label>
+            </value>
+            <value>
+                <fullName>Hotel Apartment</fullName>
+                <default>false</default>
+                <label>Hotel Apartment</label>
+            </value>
+            <value>
+                <fullName>Land</fullName>
+                <default>false</default>
+                <label>Land</label>
+            </value>
+            <value>
+                <fullName>Land Commercial</fullName>
+                <default>false</default>
+                <label>Land Commercial</label>
+            </value>
+            <value>
+                <fullName>Land Residential</fullName>
+                <default>false</default>
+                <label>Land Residential</label>
+            </value>
+            <value>
+                <fullName>Loft Apartment</fullName>
+                <default>false</default>
+                <label>Loft Apartment</label>
+            </value>
+            <value>
+                <fullName>Lot/Land</fullName>
+                <default>false</default>
+                <label>Lot/Land</label>
+            </value>
+            <value>
+                <fullName>Multiple Sale Units</fullName>
+                <default>false</default>
+                <label>Multiple Sale Units</label>
+            </value>
+            <value>
+                <fullName>None</fullName>
+                <default>false</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Not Specified</fullName>
+                <default>false</default>
+                <label>Not Specified</label>
+            </value>
+            <value>
+                <fullName>Office</fullName>
+                <default>false</default>
+                <label>Office</label>
+            </value>
+            <value>
+                <fullName>Office Space</fullName>
+                <default>false</default>
+                <label>Office Space</label>
+            </value>
+            <value>
+                <fullName>Penthouse</fullName>
+                <default>false</default>
+                <label>Penthouse</label>
+            </value>
+            <value>
+                <fullName>Plot</fullName>
+                <default>false</default>
+                <label>Plot</label>
+            </value>
+            <value>
+                <fullName>Retail</fullName>
+                <default>false</default>
+                <label>Retail</label>
+            </value>
+            <value>
+                <fullName>Townhouse</fullName>
+                <default>false</default>
+                <label>Townhouse</label>
+            </value>
+            <value>
+                <fullName>Villa</fullName>
+                <default>false</default>
+                <label>Villa</label>
+            </value>
+            <value>
+                <fullName>Warehouse</fullName>
+                <default>false</default>
+                <label>Warehouse</label>
+            </value>
+            <value>
+                <fullName>Whole Building</fullName>
+                <default>false</default>
+                <label>Whole Building</label>
+            </value>
+            <value>
+                <fullName>House</fullName>
+                <default>false</default>
+                <label>House</label>
+            </value>
+            <value>
+                <fullName>Flat/Apartment</fullName>
+                <default>false</default>
+                <label>Flat/Apartment</label>
+            </value>
+            <value>
+                <fullName>Maisonette</fullName>
+                <default>false</default>
+                <label>Maisonette</label>
+            </value>
+            <value>
+                <fullName>Farm House</fullName>
+                <default>false</default>
+                <label>Farm House</label>
+            </value>
+            <value>
+                <fullName>Development Plot</fullName>
+                <default>false</default>
+                <label>Development Plot</label>
+            </value>
+            <value>
+                <fullName>Barn Conversion</fullName>
+                <default>false</default>
+                <label>Barn Conversion</label>
+            </value>
+            <value>
+                <fullName>Studio</fullName>
+                <default>false</default>
+                <label>Studio</label>
+            </value>
+            <value>
+                <fullName>Houseboat</fullName>
+                <default>false</default>
+                <label>Houseboat</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,66 @@
+/* createContact.css */
+.mainclass {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #16325c;
+    margin-bottom: 1rem;
+}
+
+.form-grid {
+    row-gap: 1rem;
+}
+
+/* Combined field (Country Code + Mobile) - better spacing */
+.country-code-picklist lightning-combobox,
+lightning-input[type="tel"] {
+    width: 100%;
+}
+
+.duplicate-warning {
+    margin-top: 1rem;
+    border-left: 4px solid #ffb75d;
+    background-color: #fff8f1;
+    padding: 1rem;
+    border-radius: 0.25rem;
+}
+
+.duplicate-link {
+    color: #0070d2;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.custom-footer {
+    border-top: 1px solid #d8dde6;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.change {
+    margin-top: 0.5rem;
+}
+
+.slds-card__footer lightning-button {
+    margin-left: 0.5rem;
+}
+
+.slds-text-color_error {
+    font-weight: 500;
+}
+.contact-phone-wrapper {
+    align-items: flex-start;
+}
+
+.country-code-picklist lightning-combobox {
+    width: 100%;
+}
+
+.custom-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.mobile-input {
+    width: 100%;
+}

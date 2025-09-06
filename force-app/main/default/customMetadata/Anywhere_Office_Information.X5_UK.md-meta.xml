@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>5 - UK</label>
+    <protected>false</protected>
+    <values>
+        <field>Currency_ISO_Code__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Location__c</field>
+        <value xsi:type="xsd:string">St John’s Wood</value>
+    </values>
+    <values>
+        <field>Office_Guid__c</field>
+        <value xsi:type="xsd:string">5906cec5-8e22-4909-8656-0dc9ce9eb567</value>
+    </values>
+    <values>
+        <field>Office_ID__c</field>
+        <value xsi:type="xsd:string">0005</value>
+    </values>
+    <values>
+        <field>Office_Name__c</field>
+        <value xsi:type="xsd:string">United Kingdom Sotheby&apos;s International Realty</value>
+    </values>
+</CustomMetadata>

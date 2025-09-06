@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WON_Inquiry</fullName>
+    <columns>NAME</columns>
+    <columns>Agent_Full_Name__c</columns>
+    <columns>Bathrooms_min__c</columns>
+    <columns>Bathrooms_max__c</columns>
+    <columns>X3rd_Party_Agency_Client__c</columns>
+    <columns>Inquiry_Type__c</columns>
+    <columns>Lead_Source__c</columns>
+    <columns>Listing_Type__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Won</value>
+    </filters>
+    <label>WON Inquiry</label>
+</ListView>

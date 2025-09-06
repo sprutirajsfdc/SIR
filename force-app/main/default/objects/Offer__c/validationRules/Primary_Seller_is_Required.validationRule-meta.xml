@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Seller_is_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+OR(
+ISPICKVAL( Status__c , &apos;Contract Exchanged&apos;) ,
+ISPICKVAL( Status__c , &apos;Contract Completed&apos;)
+),
+ISBLANK( Primary_Seller_Landlord__c )
+)</errorConditionFormula>
+    <errorMessage>Required Primary Seller / Landlord When Status is Contract Exchanged or Contract Completed</errorMessage>
+</ValidationRule>

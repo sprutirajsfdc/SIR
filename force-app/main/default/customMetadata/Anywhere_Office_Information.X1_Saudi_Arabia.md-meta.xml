@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>1 - Saudi Arabia</label>
+    <protected>false</protected>
+    <values>
+        <field>Currency_ISO_Code__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Location__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Office_Guid__c</field>
+        <value xsi:type="xsd:string">821889fa-4cee-43ea-8a92-4fcbe9668746</value>
+    </values>
+    <values>
+        <field>Office_ID__c</field>
+        <value xsi:type="xsd:string">0001</value>
+    </values>
+    <values>
+        <field>Office_Name__c</field>
+        <value xsi:type="xsd:string">Saudi Arabia Sotheby&apos;s International Realty</value>
+    </values>
+</CustomMetadata>

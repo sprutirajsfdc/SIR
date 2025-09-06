@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Status__c</fullName>
+    <label>Sub Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>3+ Meetings</fullName>
+                <default>false</default>
+                <label>3+ Meetings</label>
+            </value>
+            <value>
+                <fullName>Auction House</fullName>
+                <default>false</default>
+                <label>Auction House</label>
+            </value>
+            <value>
+                <fullName>Dormant</fullName>
+                <default>false</default>
+                <label>Dormant</label>
+            </value>
+            <value>
+                <fullName>Duplicate</fullName>
+                <default>false</default>
+                <label>Duplicate</label>
+            </value>
+            <value>
+                <fullName>High Activity</fullName>
+                <default>false</default>
+                <label>High Activity</label>
+            </value>
+            <value>
+                <fullName>Incorrect or Missing Contact</fullName>
+                <default>false</default>
+                <label>Incorrect or Missing Contact</label>
+            </value>
+            <value>
+                <fullName>Initial Meeting</fullName>
+                <default>false</default>
+                <label>Initial Meeting</label>
+            </value>
+            <value>
+                <fullName>Interested in Another Project</fullName>
+                <default>false</default>
+                <label>Interested in Another Project</label>
+            </value>
+            <value>
+                <fullName>Job Seeker</fullName>
+                <default>false</default>
+                <label>Job Seeker</label>
+            </value>
+            <value>
+                <fullName>Let by Other Agency</fullName>
+                <default>false</default>
+                <label>Let by Other Agency</label>
+            </value>
+            <value>
+                <fullName>Linked to  Closing</fullName>
+                <default>false</default>
+                <label>Linked to  Closing</label>
+            </value>
+            <value>
+                <fullName>Looking for Post-Handover Payment Plan</fullName>
+                <default>false</default>
+                <label>Looking for Post-Handover Payment Plan</label>
+            </value>
+            <value>
+                <fullName>Looking for Rent</fullName>
+                <default>false</default>
+                <label>Looking for Rent</label>
+            </value>
+            <value>
+                <fullName>Low Activity</fullName>
+                <default>false</default>
+                <label>Low Activity</label>
+            </value>
+            <value>
+                <fullName>Low Budget</fullName>
+                <default>false</default>
+                <label>Low Budget</label>
+            </value>
+            <value>
+                <fullName>Medium Activity</fullName>
+                <default>false</default>
+                <label>Medium Activity</label>
+            </value>
+            <value>
+                <fullName>Mortgage Not Approved</fullName>
+                <default>false</default>
+                <label>Mortgage Not Approved</label>
+            </value>
+            <value>
+                <fullName>Never Enquired</fullName>
+                <default>false</default>
+                <label>Never Enquired</label>
+            </value>
+            <value>
+                <fullName>Non-Focus Area</fullName>
+                <default>false</default>
+                <label>Non-Focus Area</label>
+            </value>
+            <value>
+                <fullName>Not Contactable (Multiple Attempts)</fullName>
+                <default>false</default>
+                <label>Not Contactable (Multiple Attempts)</label>
+            </value>
+            <value>
+                <fullName>Not Interested</fullName>
+                <default>false</default>
+                <label>Not Interested</label>
+            </value>
+            <value>
+                <fullName>Not Yet Contacted</fullName>
+                <default>false</default>
+                <label>Not Yet Contacted</label>
+            </value>
+            <value>
+                <fullName>Not Yet Contacted→ Incorrect Details</fullName>
+                <default>false</default>
+                <label>Not Yet Contacted→ Incorrect Details</label>
+            </value>
+            <value>
+                <fullName>Not Yet Contacted→Not Reachable</fullName>
+                <default>false</default>
+                <label>Not Yet Contacted→Not Reachable</label>
+            </value>
+            <value>
+                <fullName>Project Offboarded</fullName>
+                <default>false</default>
+                <label>Project Offboarded</label>
+            </value>
+            <value>
+                <fullName>Purchased Through Another Agency</fullName>
+                <default>false</default>
+                <label>Purchased Through Another Agency</label>
+            </value>
+            <value>
+                <fullName>Real Estate Agent / Broker</fullName>
+                <default>false</default>
+                <label>Real Estate Agent / Broker</label>
+            </value>
+            <value>
+                <fullName>Reassigned Lead → No Update</fullName>
+                <default>false</default>
+                <label>Reassigned Lead → No Update</label>
+            </value>
+            <value>
+                <fullName>Request for Offer / RA Sent</fullName>
+                <default>false</default>
+                <label>Request for Offer / RA Sent</label>
+            </value>
+            <value>
+                <fullName>Second Meeting</fullName>
+                <default>false</default>
+                <label>Second Meeting</label>
+            </value>
+            <value>
+                <fullName>Site Visit</fullName>
+                <default>false</default>
+                <label>Site Visit</label>
+            </value>
+            <value>
+                <fullName>Telemarketing</fullName>
+                <default>false</default>
+                <label>Telemarketing</label>
+            </value>
+            <value>
+                <fullName>Tenancy Time Too Short</fullName>
+                <default>false</default>
+                <label>Tenancy Time Too Short</label>
+            </value>
+            <value>
+                <fullName>Wrong Contact Information</fullName>
+                <default>false</default>
+                <label>Wrong Contact Information</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Viewing</controllingFieldValue>
+            <valueName>3+ Meetings</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Viewing</controllingFieldValue>
+            <valueName>Initial Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Viewing</controllingFieldValue>
+            <valueName>Second Meeting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Viewing</controllingFieldValue>
+            <valueName>Site Visit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Offering</controllingFieldValue>
+            <valueName>Request for Offer / RA Sent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Won</controllingFieldValue>
+            <valueName>Linked to  Closing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Auction House</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Duplicate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Incorrect or Missing Contact</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Interested in Another Project</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Job Seeker</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Let by Other Agency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Looking for Post-Handover Payment Plan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Looking for Rent</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Low Budget</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Mortgage Not Approved</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Never Enquired</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Non-Focus Area</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Not Contactable (Multiple Attempts)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Not Interested</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Project Offboarded</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Purchased Through Another Agency</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Real Estate Agent / Broker</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Telemarketing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Tenancy Time Too Short</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Lost</controllingFieldValue>
+            <valueName>Wrong Contact Information</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Lead</controllingFieldValue>
+            <valueName>Not Yet Contacted</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Lead</controllingFieldValue>
+            <valueName>Not Yet Contacted→ Incorrect Details</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Lead</controllingFieldValue>
+            <valueName>Not Yet Contacted→Not Reachable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Lead</controllingFieldValue>
+            <valueName>Reassigned Lead → No Update</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engaged</controllingFieldValue>
+            <valueName>Dormant</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engaged</controllingFieldValue>
+            <valueName>High Activity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engaged</controllingFieldValue>
+            <valueName>Low Activity</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engaged</controllingFieldValue>
+            <valueName>Medium Activity</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Area_Town_is_Mandatory</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISNEW(),
+ISPICKVAL(Property_Instructed__c, &apos;NO&apos;),
+ISBLANK(TEXT( Area_Town__c ))
+)</errorConditionFormula>
+    <errorMessage>Area/Town is required when Property Instruction is set to &apos;No&apos;</errorMessage>
+</ValidationRule>

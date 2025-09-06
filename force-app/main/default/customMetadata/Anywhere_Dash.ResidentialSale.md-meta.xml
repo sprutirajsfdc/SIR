@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Add Residential Sale Listing</label>
+    <protected>false</protected>
+    <values>
+        <field>apiKey__c</field>
+        <value xsi:type="xsd:string">D3uFgiib4BEwvG2AqtwjcbCMZq7ReGJv</value>
+    </values>
+    <values>
+        <field>clientId__c</field>
+        <value xsi:type="xsd:string">0oa2effcvltjUCBwu0h8</value>
+    </values>
+    <values>
+        <field>clientSecret__c</field>
+        <value xsi:type="xsd:string">R6PPSpPF_YQWUp-Rgtvv_CElyzMy17KUA8hp9ClgxuICQlzSABZfFVsJ-BIO4dxX</value>
+    </values>
+    <values>
+        <field>endpoint__c</field>
+        <value xsi:type="xsd:string">https://preprod2.api.anywhere.re/dash/listings/residentialsales</value>
+    </values>
+    <values>
+        <field>scope__c</field>
+        <value xsi:type="xsd:string">https://btt.realogyfg.com/dashapi</value>
+    </values>
+</CustomMetadata>

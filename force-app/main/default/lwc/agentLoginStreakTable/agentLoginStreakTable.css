@@ -1,0 +1,40 @@
+/* agentLoginStreakTable.css */
+
+/* Container styling */
+.slds-card {
+    max-width: 900px;
+    margin: 1rem auto;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    border-radius: 0.25rem;
+    background-color: #fff;
+}
+
+/* Header */
+.slds-card__header-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: #16325c;
+}
+
+/* Datatable styling */
+.lightning-datatable {
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Table row hover effect */
+.lightning-datatable tbody tr:hover {
+    background-color: #f4f6f9;
+}
+
+/* Center align streak column */
+.streak-column {
+    text-align: center;
+    font-weight: 600;
+    color: #0070d2; /* Salesforce blue */
+}
+
+/* Responsive padding */
+.slds-p-around_medium {
+    padding: 1rem !important;
+}

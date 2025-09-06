@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="Matching Listings">
+        <template if:true={listings}>
+            <div class="slds-p-around_medium">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                    <thead>
+                        <tr class="slds-line-height_reset">
+                            <th>Thumbnail</th>
+                            <th>Title</th>
+                            <th>Address</th>
+                            <th>Price</th>
+                            <th>Bedrooms</th>
+                            <th>Bathrooms</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={listings} for:item="listing">
+                            <tr key={listing.id}>
+                                <td>
+                                    <img src={listing.thumbnailUrl} alt="Thumbnail" class="thumbnail" />
+                                </td>
+                                <td>{listing.title}</td>
+                                <td class="address-cell">{listing.address}</td>
+                                <td>{listing.price}</td>
+                                <td>{listing.bedrooms}</td>
+                                <td>{listing.bathrooms}</td>
+                                <td>{listing.status}</td>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+        </template>
+        <template if:false={listings}>
+            <p class="slds-p-around_medium">No listings found.</p>
+        </template>
+    </lightning-card>
+</template>

@@ -1,0 +1,4559 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RDI_Exclusive_Projects</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>New_offerr</compactLayoutAssignment>
+    <label>RDI Exclusive Projects</label>
+    <picklistValues>
+        <picklist>Additional_Survey__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Agency_Fee_Payer__c</picklist>
+        <values>
+            <fullName>Buyer Direct</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Buyer Solicitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seller Direct</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seller Solicitor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Third Party Agency</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Approval_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submited</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Area_Town__c</picklist>
+        <values>
+            <fullName>Ascot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barnes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Battersea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bayswater</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgravia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Campden Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chelsea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chelsea Creek</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chiswick</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chobham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clapham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cobham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Coombe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cotswolds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Covent Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cuffley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Earls Court</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>East Horsley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>East Sheen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Effingham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Esher</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Farnham Common</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fetcham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finchley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fitzvoria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fulham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guilford</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampstead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampstead Garden Suburb</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampstead Heath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampton Wick</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Haywards Heath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hertfordshire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Highgate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Holland Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hyde Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kensington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kew</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kingston upon Thames</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Knightsbridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Little Venice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>London</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maida Vale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marylebone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayfair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mortlake</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nine Elms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North Kensington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Notting Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oxshott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oxted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paddington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Petersham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pimlico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potters Bar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Primrose Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Putney</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pyrford</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Regent%27s Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Richmond</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Richmond Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roehampton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sheen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soho</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Hampstead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Kensington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Southwark</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St James%27s</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St John%27s Wood</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E Georges Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strawberry Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunningdale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swiss Cottage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Teddington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The City</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The Little Boltons</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Twickenham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walton-on-Thames</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wandsworth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Lane</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West Horsley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Westminster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Weybridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wimbledon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Windsor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Billing_Fee__c</picklist>
+        <values>
+            <fullName>Buyer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seller</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Third Party - detail</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>BuyerTenant_Nationality__c</picklist>
+        <values>
+            <fullName>3rd Party Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Afghanistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Albania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Algeria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>American Samoa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Andorra</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Angola</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Anguilla</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Antigua %26 Barbuda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Argentina</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Armenia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aruba</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Australia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Austria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Azerbaijan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bahamas%2C The</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bahrain</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bangladesh</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barbados</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belarus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belize</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Benin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bermuda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bhutan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bolivia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bosnia %26 Herzegovina</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Botswana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brazil</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>British Virgin Is%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brunei</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bulgaria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burkina Faso</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burma</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burundi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cambodia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cameroon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cannot Trace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cape Verde</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cayman Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central African Rep%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>China</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colombia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Comoros</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Congo%2C Dem%2E Rep%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Congo%2C Repub%2E of the</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cook Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Costa Rica</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cote d%27Ivoire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Croatia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cuba</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cyprus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Czech Republic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denmark</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Djibouti</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dominica</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dominican Republic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>East Timor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ecuador</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Egypt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>El Salvador</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equatorial Guinea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eritrea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Estonia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ethiopia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Faroe Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiji</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>France</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>French Guiana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>French Polynesia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gabon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gambia%2C The</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gaza Strip</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Georgia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Germany</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ghana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gibraltar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greece</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greenland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grenada</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guadeloupe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guatemala</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guernsey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guinea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guinea-Bissau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guyana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Haiti</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Honduras</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hong Kong</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hungary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iceland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>India</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indonesia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iran</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iraq</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ireland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Isle of Man</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Israel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Italy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jamaica</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Japan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jersey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jordan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kazakhstan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kenya</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kiribati</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Korea%2C North</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Korea%2C South</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kuwait</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kyrgyzstan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Laos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Latvia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lebanon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lesotho</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Liberia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Libya</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Liechtenstein</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lithuania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Luxembourg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Macau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Macedonia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Madagascar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Malawi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Malaysia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maldives</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mali</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Malta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marshall Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Martinique</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mauritania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mauritius</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayotte</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mexico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Micronesia%2C Fed%2E St%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moldova</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monaco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mongolia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Montserrat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Morocco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mozambique</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2E Mariana Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Namibia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nauru</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nepal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Netherlands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Netherlands Antilles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Caledonia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Zealand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nicaragua</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Niger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nigeria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Norway</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oman</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pakistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Palau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Palestinian Territories</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Panama</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Papua New Guinea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paraguay</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peru</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Philippines</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Portugal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Puerto Rico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Qatar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Republic of Montenegro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reunion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Romania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Russia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rwanda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Helena</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Kitts %26 Nevis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Lucia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Vincent and the Grenadines</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samoa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Marino</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sao Tome %26 Principe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saudi Arabia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senegal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Serbia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seychelles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sierra Leone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Singapore</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slovakia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slovenia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solomon Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Somalia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Africa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spain</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sri Lanka</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St Pierre %26 Miquelon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sudan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Suriname</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swaziland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sweden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Switzerland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Syria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Taiwan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tajikistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tanzania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thailand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Togo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tonga</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trinidad %26 Tobago</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tunisia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turkey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turkmenistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turks %26 Caicos Is</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tuvalu</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>U%2EB%2EO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uganda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ukraine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United Arab Emirates</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United Kingdom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United States</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uruguay</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uzbekistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vanuatu</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Venezuela</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vietnam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virgin Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wallis and Futuna</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Western Sahara</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yemen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zambia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zimbabwe</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Buyer_Tenant_Age__c</picklist>
+        <values>
+            <fullName>20-29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30-39</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>40-49</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50-60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sub 20</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Buyer_Tenant_Already_Known_to_Sotheby_s__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Buyer_Tenant_Lead_Source__c</picklist>
+        <values>
+            <fullName>3rd Party Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Active Pipe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agent Internal Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auction House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auction House Desk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B2B Personal Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Residences Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgravia Resident%27s Journal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCE - Did not probe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front - Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front Residences - What%27s app Agency Group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front Residences -Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commversion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMCC Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMCC SO Uptown Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden House Canal Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden House Canal Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden Plots Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Agent Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FT Property Listings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facebook Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons DIFC Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golder Tower Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greens Office - Walk in</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ICD Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inbound Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instagram Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>International referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>James Edition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Juwai%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KSA Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Knightsbridge Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Krisha%2EKz Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSIR - LinkedIn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSIR - Magazine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Le Figaro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead Farming - Internal Data</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead Farming Internal Data March</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Linkedin Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>List Globally</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Paper - Other Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Luxuryestate%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mansion Global</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayfair Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New York Times</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nobu Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nobu Residences Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Yet Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OO Private Homes PC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OZ Residences PC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On the Market</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OnTheMarket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One Zaabeel One%26Only Youtube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Agent Buyer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outdoor Signage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P %26 C client - Swiss Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Search</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Social</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Personal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prime Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Residences DIFC Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PropGoLuxury</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Properstar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder - Offplan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder%2Eae</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder%2Eae - EDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles - Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles Jeddah Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rera App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ReverseAds Digital Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rightmove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton BB Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton RAK Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton Rak Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton Residences Business Bay Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28AAI_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28Alanazi_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28AliGarni_AAS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DHE_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DXB-DT%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DXB_PJ%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28EH_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28EK_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28External_Tahani%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28MA_Personal%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28Menassat_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28PJ_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28RR_BM%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign - Lost Retargetting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Marketing - 1 Residences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS_EK_BD_Platinum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS_SolRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signboard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snapchat Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snapchat Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sotheby%27s Catalogue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sothebys%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spectre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E John%27s Wood Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunday Times Bricks %26 Mortar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Telegram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiktok Marketing - 1 Residences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UK Letters Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walk In</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Word of Mouth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zabeel Saray Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ZoomProperty%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoopla</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - Blogs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - DataSource</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - Mapto Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - YouTube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - YouTube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - YouTube</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Buying_Agent_Involved__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Buying_in_a_trust_SPV__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cancellation_Reason__c</picklist>
+        <values>
+            <fullName>Loan Fell Through</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reason 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reason 3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cash_Mortgage__c</picklist>
+        <values>
+            <fullName>Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mortgage</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Concierge__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Deal_Type__c</picklist>
+        <values>
+            <fullName>Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cash to Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Company Purchase</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance to Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finance to Finance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mortgage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>cash to Finance</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Duration_of_Tenancy__c</picklist>
+        <values>
+            <fullName>1 Year</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1 month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2 year</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3 months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3%2B year</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6 Months</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Financing_Position__c</picklist>
+        <values>
+            <fullName>Cash</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mortgage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending own sale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocating Abroad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocating from abroad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renting via other agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retaining for Investment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Selling property</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Furnished__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Held_in_a_trust_SPV__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Payway_Billable_Non_Billable__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lease_Terms__c</picklist>
+        <values>
+            <fullName>1 Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>12 Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>18 Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>24 Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3 Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6 Month</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>9 Month</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Let_by_Sotheby_s_or_Other_Agent__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Listing_Type__c</picklist>
+        <values>
+            <fullName>Rent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sale</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Managed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Mortgage_Required__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Multiple_Bids_Received__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Offer_by__c</picklist>
+        <values>
+            <fullName>Buyer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seller</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Parking__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Payable__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Payaway_Reason__c</picklist>
+        <values>
+            <fullName>Joint</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referral ID</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>agency</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Property_Instructed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_For_Buying_Renting__c</picklist>
+        <values>
+            <fullName>Buying for children</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Investment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Main Residence</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pied à terre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation from abroad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation within UK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renovating own property</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renting for children</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Second Home</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sold main house</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_For_Selling__c</picklist>
+        <values>
+            <fullName>Death</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Divorce</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Downsizing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Surplus to requirement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upsizing</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_for_Fall_Through__c</picklist>
+        <values>
+            <fullName>Buyer %2F Tenant withdrew</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in buyer circumstances</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in seller circumstances</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failed renegotiation of price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LL pulled out</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LL sold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Legal issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mistake %28by broker%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant failed referencing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant not processable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant pulled out</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor %2F LL withdrew</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_for_Price_Aborted__c</picklist>
+        <values>
+            <fullName>Change of circumstances</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mistake %28for brokers%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Offer retracted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price rejected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Relocation_Retained_Agent_Involved__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ResidentsAmenities__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Role__c</picklist>
+        <values>
+            <fullName>Collect First Rent payment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collect Rent Up To Date</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Introducing Tenant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Letting Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Managed Tenancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rent Collection</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Seller_Landlord_Age__c</picklist>
+        <values>
+            <fullName>20-29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30-39</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>40-49</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50-60</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>60%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sub 20</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Seller_Landlord_Lead_Source__c</picklist>
+        <values>
+            <fullName>3rd Party Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Active Pipe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agent Internal Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auction House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auction House Desk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B2B Personal Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Residences Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgravia Resident%27s Journal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCE - Did not probe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front - Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front Residences - What%27s app Agency Group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front Residences -Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commversion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMCC Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMCC SO Uptown Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden House Canal Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden House Canal Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden Plots Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Agent Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FT Property Listings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facebook Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons DIFC Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golder Tower Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greens Office - Walk in</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ICD Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inbound Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instagram Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>International referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>James Edition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Juwai%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KSA Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Knightsbridge Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Krisha%2EKz Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSIR - LinkedIn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSIR - Magazine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Le Figaro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead Farming - Internal Data</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead Farming Internal Data March</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Linkedin Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>List Globally</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Paper - Other Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Luxuryestate%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mansion Global</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayfair Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New York Times</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nobu Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nobu Residences Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Yet Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OO Private Homes PC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OZ Residences PC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On the Market</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OnTheMarket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One Zaabeel One%26Only Youtube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Agent Buyer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outdoor Signage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P %26 C client - Swiss Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Search</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Social</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Personal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prime Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Residences DIFC Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PropGoLuxury</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Properstar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder - Offplan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder%2Eae</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder%2Eae - EDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles - Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles Jeddah Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rera App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ReverseAds Digital Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rightmove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton BB Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton RAK Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton Rak Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton Residences Business Bay Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28AAI_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28Alanazi_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28AliGarni_AAS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DHE_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DXB-DT%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DXB_PJ%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28EH_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28EK_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28External_Tahani%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28MA_Personal%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28Menassat_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28PJ_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28RR_BM%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign - Lost Retargetting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Marketing - 1 Residences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS_EK_BD_Platinum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS_SolRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signboard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snapchat Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snapchat Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sotheby%27s Catalogue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sothebys%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spectre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E John%27s Wood Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunday Times Bricks %26 Mortar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Telegram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiktok Marketing - 1 Residences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UK Letters Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walk In</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Word of Mouth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zabeel Saray Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ZoomProperty%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoopla</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - Blogs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - DataSource</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - Mapto Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - YouTube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - YouTube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - YouTube</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Seller_Landlord_Nationality__c</picklist>
+        <values>
+            <fullName>Afghanistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Albania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Algeria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>American Samoa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Andorra</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Angola</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Anguilla</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Antigua %26 Barbuda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Argentina</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Armenia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aruba</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Australia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Austria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Azerbaijan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bahamas%2C The</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bahrain</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bangladesh</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barbados</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belarus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belize</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Benin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bermuda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bhutan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bolivia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bosnia %26 Herzegovina</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Botswana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brazil</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>British Virgin Is%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brunei</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bulgaria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burkina Faso</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burma</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burundi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cambodia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cameroon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canada</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cannot Trace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cape Verde</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cayman Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central African Rep%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>China</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colombia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Comoros</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Congo%2C Dem%2E Rep%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Congo%2C Repub%2E of the</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cook Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Costa Rica</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cote d%27Ivoire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Croatia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cuba</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cyprus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Czech Republic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denmark</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Djibouti</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dominica</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dominican Republic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>East Timor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ecuador</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Egypt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>El Salvador</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equatorial Guinea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eritrea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Estonia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ethiopia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Faroe Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiji</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>France</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>French Guiana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>French Polynesia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gabon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gambia%2C The</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gaza Strip</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Georgia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Germany</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ghana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gibraltar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greece</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greenland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grenada</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guadeloupe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guatemala</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guernsey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guinea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guinea-Bissau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guyana</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Haiti</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Honduras</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hong Kong</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hungary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iceland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>India</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indonesia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iran</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iraq</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ireland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Isle of Man</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Israel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Italy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jamaica</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Japan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jersey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jordan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kazakhstan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kenya</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kiribati</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Korea%2C North</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Korea%2C South</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kuwait</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kyrgyzstan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Laos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Latvia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lebanon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lesotho</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Liberia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Libya</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Liechtenstein</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lithuania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Luxembourg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Macau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Macedonia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Madagascar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Malawi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Malaysia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maldives</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mali</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Malta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marshall Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Martinique</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mauritania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mauritius</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayotte</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mexico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Micronesia%2C Fed%2E St%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moldova</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monaco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mongolia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Montserrat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Morocco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mozambique</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2E Mariana Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Namibia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nauru</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nepal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Netherlands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Netherlands Antilles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Caledonia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Zealand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nicaragua</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Niger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nigeria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Norway</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oman</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pakistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Palau</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Palestinian Territories</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Panama</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Papua New Guinea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paraguay</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peru</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Philippines</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Poland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Portugal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Puerto Rico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Qatar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Republic of Montenegro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reunion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Romania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Russia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rwanda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Helena</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Kitts %26 Nevis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Lucia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saint Vincent and the Grenadines</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samoa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Marino</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sao Tome %26 Principe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saudi Arabia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senegal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Serbia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seychelles</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sierra Leone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Singapore</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slovakia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slovenia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solomon Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Somalia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Africa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spain</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sri Lanka</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St Pierre %26 Miquelon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sudan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Suriname</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swaziland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sweden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Switzerland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Syria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Taiwan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tajikistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tanzania</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thailand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Togo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tonga</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trinidad %26 Tobago</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tunisia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turkey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turkmenistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turks %26 Caicos Is</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tuvalu</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>U%2EB%2EO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uganda</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ukraine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United Arab Emirates</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United Kingdom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>United States</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uruguay</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uzbekistan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vanuatu</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Venezuela</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vietnam</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virgin Islands</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wallis and Futuna</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West Bank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Western Sahara</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yemen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zambia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zimbabwe</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sharing_Rule__c</picklist>
+        <values>
+            <fullName>Private</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UK SIR</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sold_by_Sotheby_s_or_Other_Agent__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>Contract Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract Exchanged</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fall Through</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Offer Rejected</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Tenancy Current</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Under Offer</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Tenancy_Type__c</picklist>
+        <values>
+            <fullName>Introduction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Let Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Managed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rent Collect</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type__c</picklist>
+        <values>
+            <fullName>Assured Shorthold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Company Let</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Licence</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Long Let</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Housing Act - Law of Contract</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Premium Lease</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Let</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Agency__c</picklist>
+        <values>
+            <fullName>JSA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sub agent</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Under_Non_Disclosure_AgreementNDA__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Under_Offer_Sub_Status__c</picklist>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reserved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Under Offer - Available</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Under Offer - Unavailable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Under Offer - available %2F Reserved</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>X1st_Payway_is_Billable__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>X2nd_Payway_is_Billable__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>X3rd_Payway_is_Billable__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

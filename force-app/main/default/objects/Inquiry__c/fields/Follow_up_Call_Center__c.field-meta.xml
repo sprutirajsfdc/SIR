@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Follow_up_Call_Center__c</fullName>
+    <label>Follow up Call Center</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bad Customer Service / Customer Complaint</fullName>
+                <default>false</default>
+                <label>Bad Customer Service / Customer Complaint</label>
+            </value>
+            <value>
+                <fullName>Not Contacted - Found A Suitable Property</fullName>
+                <default>false</default>
+                <label>Not Contacted - Found A Suitable Property</label>
+            </value>
+            <value>
+                <fullName>Client Not Contacted- Agent Did Not Respond</fullName>
+                <default>false</default>
+                <label>Client Not Contacted- Agent Did Not Respond</label>
+            </value>
+            <value>
+                <fullName>Client Not Contacted- Lead Redirected (Negative)</fullName>
+                <default>false</default>
+                <label>Client Not Contacted- Lead Redirected (Negative)</label>
+            </value>
+            <value>
+                <fullName>Client Was Not Contacted By Agent - Now Not Interested</fullName>
+                <default>false</default>
+                <label>Client Was Not Contacted By Agent - Now Not Interested</label>
+            </value>
+            <value>
+                <fullName>Client Was Not Contacted By Agent- CCE Connected The Call To The Agent</fullName>
+                <default>false</default>
+                <label>Client Was Not Contacted By Agent- CCE Connected The Call To The Agent</label>
+            </value>
+            <value>
+                <fullName>Client Contacted By Agent</fullName>
+                <default>false</default>
+                <label>Client Contacted By Agent</label>
+            </value>
+            <value>
+                <fullName>Client Contacted By Agent - Client Not Interested</fullName>
+                <default>false</default>
+                <label>Client Contacted By Agent - Client Not Interested</label>
+            </value>
+            <value>
+                <fullName>Client Requested Agent To Call Back</fullName>
+                <default>false</default>
+                <label>Client Requested Agent To Call Back</label>
+            </value>
+            <value>
+                <fullName>Client Requested Agent To Send Email</fullName>
+                <default>false</default>
+                <label>Client Requested Agent To Send Email</label>
+            </value>
+            <value>
+                <fullName>Client Requested Agent To Send Whatsapp.</fullName>
+                <default>false</default>
+                <label>Client Requested Agent To Send Whatsapp.</label>
+            </value>
+            <value>
+                <fullName>Client Not Contactable</fullName>
+                <default>false</default>
+                <label>Client Not Contactable</label>
+            </value>
+            <value>
+                <fullName>Client Didn&apos;t Respond</fullName>
+                <default>false</default>
+                <label>Client Didn&apos;t Respond</label>
+            </value>
+            <value>
+                <fullName>Client Not contacted By Agent - Requested To Get Back To The Client</fullName>
+                <default>false</default>
+                <label>Client Not contacted By Agent - Requested To Get Back To The Client</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

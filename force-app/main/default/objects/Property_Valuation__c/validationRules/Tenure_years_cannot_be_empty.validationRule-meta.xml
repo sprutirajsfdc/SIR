@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tenure_years_cannot_be_empty</fullName>
+    <active>true</active>
+    <description>Tenure years cannot be blank if &apos;Leasehold&apos; is selected.</description>
+    <errorConditionFormula>AND(
+TEXT( Ownership_Type__c ) = &apos;Leasehold&apos;,
+ISBLANK(Tenure_Remaining_Years__c)
+)</errorConditionFormula>
+    <errorMessage>Please provide Tenure Remaining years if &apos;Leasehold&apos; is selected for Ownership Type.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amenites_Features__c</fullName>
+    <label>Amenites Features</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Swimming pools</fullName>
+                <default>false</default>
+                <label>Swimming pools</label>
+            </value>
+            <value>
+                <fullName>Gyms</fullName>
+                <default>false</default>
+                <label>Gyms</label>
+            </value>
+            <value>
+                <fullName>Playgrounds</fullName>
+                <default>false</default>
+                <label>Playgrounds</label>
+            </value>
+            <value>
+                <fullName>Community centers</fullName>
+                <default>false</default>
+                <label>Community centers</label>
+            </value>
+            <value>
+                <fullName>Grocery stores</fullName>
+                <default>false</default>
+                <label>Grocery stores</label>
+            </value>
+            <value>
+                <fullName>24/7 security</fullName>
+                <default>false</default>
+                <label>24/7 security</label>
+            </value>
+            <value>
+                <fullName>Air conditioning</fullName>
+                <default>false</default>
+                <label>Air conditioning</label>
+            </value>
+            <value>
+                <fullName>TV</fullName>
+                <default>false</default>
+                <label>TV</label>
+            </value>
+            <value>
+                <fullName>Ironing facilities</fullName>
+                <default>false</default>
+                <label>Ironing facilities</label>
+            </value>
+            <value>
+                <fullName>Private pools</fullName>
+                <default>false</default>
+                <label>Private pools</label>
+            </value>
+            <value>
+                <fullName>Home theaters</fullName>
+                <default>false</default>
+                <label>Home theaters</label>
+            </value>
+            <value>
+                <fullName>Personal gyms</fullName>
+                <default>false</default>
+                <label>Personal gyms</label>
+            </value>
+            <value>
+                <fullName>Gardens</fullName>
+                <default>false</default>
+                <label>Gardens</label>
+            </value>
+            <value>
+                <fullName>Sports courts</fullName>
+                <default>false</default>
+                <label>Sports courts</label>
+            </value>
+            <value>
+                <fullName>Recreational areas</fullName>
+                <default>false</default>
+                <label>Recreational areas</label>
+            </value>
+            <value>
+                <fullName>Dining options</fullName>
+                <default>false</default>
+                <label>Dining options</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

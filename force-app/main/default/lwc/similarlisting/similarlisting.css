@@ -1,0 +1,88 @@
+.listing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.25rem;
+    padding: 1rem 1.5rem;
+}
+
+.listing-tile {
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    background-color: #fff;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.listing-tile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.thumbnail {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+    transition: transform 0.3s ease;
+}
+
+.listing-tile:hover .thumbnail {
+    transform: scale(1.05);
+}
+
+.details {
+    padding: 1rem;
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+}
+
+.details a {
+    font-weight: 700;
+    color: #0070d2;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.6rem;
+    font-size: 1.1rem;
+    line-height: 1.3;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.details a:hover {
+    color: #005fb2;
+    text-decoration: underline;
+}
+
+.details p {
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.4;
+}
+
+/* Add labels for fields like Type, Ref ID, Community */
+.details p:nth-child(n) {
+    position: relative;
+}
+
+.details p:nth-child(n)::before {
+    font-weight: 600;
+    margin-right: 0.3rem;
+    color: #888;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    .listing-grid {
+        grid-template-columns: 1fr;
+        padding: 0.5rem 1rem;
+    }
+
+    .details a {
+        font-size: 1rem;
+    }
+
+    .thumbnail {
+        height: 150px;
+    }
+}

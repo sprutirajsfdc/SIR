@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Unit Status Summary">
+      
+      <div class="status-grid slds-p-around_medium">
+        <div class="status-box total">
+            <p><strong>Total Units</strong></p>
+            <p>{total}</p>
+          </div>          
+        <div class="status-box sold">
+          <p><strong>Sold Units</strong></p>
+          <p>{sold}</p>
+        </div>
+        <div class="status-box available">
+          <p><strong>Available Units</strong></p>
+          <p>{available}</p>
+        </div>
+        <div class="status-box hold">
+          <p><strong>Hold Units</strong></p>
+          <p>{hold}</p>
+        </div>
+      </div>
+    </lightning-card>
+  </template>

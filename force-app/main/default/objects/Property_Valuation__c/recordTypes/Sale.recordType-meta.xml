@@ -1,0 +1,3140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sale</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>New_Property_Valuation</compactLayoutAssignment>
+    <label>Sale</label>
+    <picklistValues>
+        <picklist>Age__c</picklist>
+        <values>
+            <fullName>Modern</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Period</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Agency__c</picklist>
+        <values>
+            <fullName>Joint Sole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multiple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sole</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Are_You_Aware_Of_Impending_Increases__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Building_And_Fire_Regs_Compliance__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Commercial_Amenities__c</picklist>
+        <values>
+            <fullName>6-8 cars off-street parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Acreage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Availabe Networked</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Available Furnished</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCTV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conference Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conservatory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Covered Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dining in Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fireplace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Georgian Architecture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golf Greens</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grand Hall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grand Staircase</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High Ceilings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home Theatre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Library</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lift</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Listed Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marble Finishings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Massive Rooms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modern Finishings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail in Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shared Gym</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shared Spa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stables</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tennis Court</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terrace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Underfloor Heating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Victorian Architecture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>View of Landmark</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>View of Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waterfront</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wine Cellar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wooden Floors</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Completion_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed Primary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Off Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Offplan Primary</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Council_Tax__c</picklist>
+        <values>
+            <fullName>A</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>C</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>D</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>G</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Damp_Proofing_or_Timber_Treatment__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Decoration__c</picklist>
+        <values>
+            <fullName>Fair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Good</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unmodernised</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Very Good</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disposal__c</picklist>
+        <values>
+            <fullName>By Auction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>By Tender</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Confidential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Offers Invited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Treaty</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shared Ownership</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Do_You_have_Planning_Consent_For__c</picklist>
+        <values>
+            <fullName>Works carried out%3F</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works proposed%3F</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Do_you_have_Secondary_Property_Owner__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Furnished__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Has_Property_Suffered_From_Flooding__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Has_building_extension_work_been_carried__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>If_YES_Do_You_Have_a_Guarantee__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Insurance_Included_in_Charges__c</picklist>
+        <values>
+            <fullName>NA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YES</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Land_Registry_Primary_Owner_Salutation__c</picklist>
+        <values>
+            <fullName>Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miss</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mr%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mrs%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ms%2E</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Land_Registry_Secondary_Owner_Salutation__c</picklist>
+        <values>
+            <fullName>Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HH</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miss</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mr%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mrs%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ms%2E</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Land_Registry_Type__c</picklist>
+        <values>
+            <fullName>Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Individual</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lease_Frequency__c</picklist>
+        <values>
+            <fullName>Annual</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Daily</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monthly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Weekly</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lease_Type__c</picklist>
+        <values>
+            <fullName>Long-Let</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short-Let</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Letting_Fee_Colloection__c</picklist>
+        <values>
+            <fullName>28 Days</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Half Yearly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monthly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upfront</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Upfront Over 2 Months</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yearly</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Letting_Service__c</picklist>
+        <values>
+            <fullName>Full Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lettings and Full Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lettings and Rent Collection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maintenance Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Term Lettings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vacant Management</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Listing_Category__c</picklist>
+        <values>
+            <fullName>Primary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Secondary</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Listing_Type__c</picklist>
+        <values>
+            <fullName>Rent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sale</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Locality__c</picklist>
+        <values>
+            <fullName>Riverside</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rural</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seaside%2FSeaview</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Town%2FCity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Village</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Management_Fee_Collection__c</picklist>
+        <values>
+            <fullName>Half Yearly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monthly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quarterly</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yearly</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Mandate__c</picklist>
+        <values>
+            <fullName>Exclusive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Joint Sole</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multiple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Exclusive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sole</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Marketing_Exposure__c</picklist>
+        <values>
+            <fullName>ActivePipe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Global Portals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KSA Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LonRes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rightmove UK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Social Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UK SIR Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoopla UK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Ecom</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Outside_Space__c</picklist>
+        <values>
+            <fullName>Access to Communal Gardens</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Balcony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cottages</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Courtyard Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extensive Grounds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fishing Rights</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Helipad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hunting Rights</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lake</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbuildings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outdoor Swimming Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paddocks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Golf Course</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>River</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roof Terrace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stables</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tennis Court</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terrace</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Ownership_Type__c</picklist>
+        <values>
+            <fullName>Flying freehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Freehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leasehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Freehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Traditional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Share of freehold</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Parking__c</picklist>
+        <values>
+            <fullName>Double Garage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gated Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Off Street Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resident Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Triple Garage</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Private_Amenities__c</picklist>
+        <values>
+            <fullName>24 Hour Concierge %2F Porter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>24 Hour porter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6-8 cars off-street parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Access to Communal Gardens</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Acreage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Balcony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bar %2F Club Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bespoke Kitchen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brand New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brand Newly Refurbished</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Built in Kitchen Appliances</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Built in Wardrobes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCTV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Castle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Catering Kitchen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central A%2FC %26 Heating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Central Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cinema</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Close Proximity to Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Comfort Cooling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Comfort Cooling %2F Air Conditioning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Communal Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Concierge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Concierge Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conservatory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Convenient Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cottage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cottages</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Country Estate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Courtyard Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Covered Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cul-de-sac Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dated and Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Detached House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Opportunity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Direct Lift Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Direct views over Hyde Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driver%27s Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Driveway</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplex Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Edwardian Architecture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Excellent Condition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Excellent Storage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extensive Accommodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extensive Acommodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extensive Garaging</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extensive Grounds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Extensive Residents%27 Amenities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Farm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fireplace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fishing Rights</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Furnished</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Games Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garaging</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garden Flat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garden Square View</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gated Driveway</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gated Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gated Private Estate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Georgian Architecture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golf Course Views</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golf Greens</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golf simulator</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grade I Listed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grade I* Listed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grade II Listed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grade II* Listed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grand Hall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grand Proportions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grand Staircase</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guest Accommodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gym</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hairdressing Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Helipad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High Ceilings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Highly Sought After Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home Cinema</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home Theatre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hunting Rights</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iconic Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Iconic Views</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indoor Swimming Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jacuzzi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lake</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lateral apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Library</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lift</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lift Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Light Infused</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Listed Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loft Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maid Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maids Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manor House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marble Finishings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marble Flooring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Massive Rooms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mews House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modern Architecture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modern Finishings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Off-Street Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open Plan Living</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Original Period Features</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ornate fireplaces</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbuildings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outdoor Swimming Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paddocks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Park Views</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Penthouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Period Features</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pets Allowed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Piazza View</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Porter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pretty Cobbled Mews</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Entrance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Estate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Golf Course</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Gym</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Jacuzzi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Road</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Cinema Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Gym</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Lounge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Meeting Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Permit Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Private Dining Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Sauna</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Spa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Steam Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residents%27 Swimming Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>River</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>River View</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roof Terrace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rooftop Views</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sauna</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sauna %26 Steam Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Secluded Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Semi-Detached House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Share of freehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shared Gym</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shared Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shared Spa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sporting Estate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stables</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Staff Accommodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Steam Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storage Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Study</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tennis Court</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terrace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Treatment Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turnkey</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Underfloor Heating</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Underground Parking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unfurnished</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uninterrupted Views</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Victorian Architecture</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>View of Landmark</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>View of Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over Green Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over Hampstead Heath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over Holland Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over Hyde Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over Primrose Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over Regent%27s Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Views over St James%27s Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walk in Closet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waterfront</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wine Cellar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wine Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wood Flooring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wooden Floors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>World Class Residents%27 Amenities</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Property_Sub_Type__c</picklist>
+        <values>
+            <fullName>Bungalow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Bulk Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Factory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Full floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Half floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Hotel Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Labor Camp</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Medical Facility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Office Space</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Plot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Restaurant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Shop</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Show Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Staff Accommodation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Storage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Store</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Villa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Warehouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial - Whole Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cottage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Detached</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>End of Terrace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mid Terrace</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Bulk Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Bungalow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Chalet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Compound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Full floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Half floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Labor Camp</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Land</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Penthouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Terrace House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Townhouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Villa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential - Whole Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Semi-detached</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terraced</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouse</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Property_Type__c</picklist>
+        <values>
+            <fullName>Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Barn Conversion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bungalow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chalet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial Floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Compound</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Plot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Farm House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flat%2FApartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Full floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Half floor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hotel Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Houseboat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Land</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Land Commercial</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Land Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Loft Apartment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lot%2FLand</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maisonette</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multiple Sale Units</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Specified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Office Space</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Penthouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Studio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Villa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Warehouse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Whole Building</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason_for_not_Instructing__c</picklist>
+        <values>
+            <fullName>Cannot conduct viewings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client Won%27t Lower Price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Client not contacable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Company Stock</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Compliance document Falsified</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Compliance%3A Signature Mismatch</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Duplicate Listing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Form A Expiry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lost on fees</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Agent Property</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rented by Client</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rented by Competing Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rented by Direct Landlord</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rented by LSIR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sold by Competing Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sold by Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sold by Direct Owner</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Select_Area_Town__c</picklist>
+        <values>
+            <fullName>Ascot</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Battersea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bayswater</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgravia</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Campden Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chelsea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chelsea Creek</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chiswick</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chobham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clapham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cobham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cotswolds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Covent Garden</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cuffley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Earls Court</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>East Horsley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Effingham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Esher</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Farnham Common</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fetcham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finchley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fitzvoria</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fulham</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Guilford</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampstead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampstead Garden Suburb</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hampstead Heath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Haywards Heath</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hertfordshire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Highgate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Holland Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hyde Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kensington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kingston upon Thames</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Knightsbridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Little Venice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>London</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maida Vale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marylebone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayfair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nine Elms</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North Kensington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Notting Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oxshott</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oxted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paddington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pimlico</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potters Bar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Primrose Hill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Putney</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Queens Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Regent%27s Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Soho</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Hampstead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Kensington</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Southwark</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St James%27s</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St John%27s Wood</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunningdale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Swiss Cottage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temple</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The Little Boltons</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Virginia Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walton-on-Thames</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wandsworth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Lane</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waterloo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>West Horsley</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Westminster</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Weybridge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Windsor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Seller_LeadSource__c</picklist>
+        <values>
+            <fullName>3rd Party Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Active Pipe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agent Internal Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Arts Night 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auction House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Auction House Desk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B2B Personal Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Residences Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baccarat Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Belgravia Resident%27s Journal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Boat Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCE - Did not probe</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front - Website</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front Residences - What%27s app Agency Group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canal Front Residences -Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commversion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMCC Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DMCC SO Uptown Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden House Canal Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden House Canal Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eden Plots Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>External Agent Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F1 Jeddah 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FT Property Listings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Facebook Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Reception</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Abu Dhabi Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons DIFC Sales Centre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Four Seasons Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golden Tower CC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golden Tower Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Golder Tower Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Greens Office - Walk in</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ICD Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inbound Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instagram Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>International referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>James Edition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Juwai%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KSA Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Knightsbridge Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Krisha%2EKz Portal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSIR - LinkedIn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LSIR - Magazine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Le Figaro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead Farming - Internal Data</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead Farming Internal Data March</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Linkedin Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>List Globally</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Local Paper - Other Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Luxuryestate%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mansion Global</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Market appraisal and applicant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mayfair Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New York Times</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nobu Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nobu Residences Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Yet Confirmed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OO Private Homes PC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OZ Residences PC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On the Market</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OnTheMarket</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>One Zaabeel One%26Only Youtube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open House</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other Agent Buyer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outbound Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outdoor Signage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>P %26 C client - Swiss Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Search</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Paid Social</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Personal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prime Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Residences DIFC Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PropGoLuxury</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Properstar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder - Offplan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder%2Eae</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Propertyfinder%2Eae - EDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles - Retail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles Jeddah Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Raffles Jeddah Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relocation Agent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rera App</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ReverseAds Digital Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rightmove</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton BB Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton RAK Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton Rak Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ritz Carlton Residences Business Bay Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28AAI_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28Alanazi_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28AliGarni_AAS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DHE_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DXB-DT%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28DXB_PJ%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28EH_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28EK_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28External_Tahani%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28MA_Personal%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28Menassat_DB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28PJ_DXB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign %28RR_BM%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Campaign - Lost Retargetting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS Marketing - 1 Residences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS_EK_BD_Platinum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMS_SolRE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Signboard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snapchat Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snapchat Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sotheby%27s Catalogue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sothebys%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spectre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E John%27s Wood Office</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sunday Times Bricks %26 Mortar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Telegram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiktok Marketing - 1 Residences</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UK Letters Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walk In</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Word of Mouth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zabeel Saray Sales Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ZoomProperty%2Ecom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoopla</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - Blogs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - DataSource</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>luxhabitat%2Eae - Mapto Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eae - YouTube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Eco%2Euk - YouTube</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Chat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Edm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Linkedin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Meta Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - PR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Pinterest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Printed Media</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - SMS Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Signboards</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Thread</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Website Organic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - Whatsapp Marketing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>sothebysrealty%2Esa - YouTube</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instructing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Land Registry Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MA Scheduled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Instructed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Tenure__c</picklist>
+        <values>
+            <fullName>Commonhold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Freehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leasehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Traditional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Share of Freehold</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Property__c</picklist>
+        <values>
+            <fullName>Freehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leasehold</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Leasehold%2FShare of freehold</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Upgrades__c</picklist>
+        <values>
+            <fullName>Fully Upgraded</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Semi upgraded</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_CIF_type_is_DIRECT_BUYER</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISPICKVAL(CIF_Type__c, &quot;DIRECT BUYER&quot;),
+OR(
+ISBLANK( NAME__c ),
+(AND(
+ISBLANK(Mobile__c),
+ISBLANK( Email__c )
+)),
+ISBLANK(TEXT( Lead_Source__c ))
+)
+)</errorConditionFormula>
+    <errorMessage>PLEASE FILL ALL THE FIELDS MENTIONED IN THE BUYER REQUIRED DETAILS SECTION.</errorMessage>
+</ValidationRule>

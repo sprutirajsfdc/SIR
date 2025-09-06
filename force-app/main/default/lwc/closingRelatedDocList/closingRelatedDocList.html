@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Closing Doc List" icon-name="standard:related_list">
+
+        <!-- Display Related List Records in a Datatable -->
+        <template if:true={relatedListRecords.length}>
+            <lightning-datatable
+                key-field="Id"
+                data={relatedListRecords}
+                columns={columns}
+                onrowaction={handleRowAction}>
+            </lightning-datatable>
+        </template>
+
+        <!-- Error Handling -->
+        <template if:true={error}>
+            <p class="slds-text-color_error">Error: {error}</p>
+        </template>
+
+
+    </lightning-card>
+</template>

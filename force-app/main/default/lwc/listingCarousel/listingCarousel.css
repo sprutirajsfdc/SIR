@@ -1,0 +1,172 @@
+/* Container setup */
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem; /* space between carousel and info */
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 0;
+    padding-top: 0;
+}
+
+/* Carousel styling */
+.carousel {
+    flex: 1.5; /* adjusted for balanced layout */
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px; /* small gap below carousel */
+}
+
+/* Image container for slider */
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+/* Slider image */
+.slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Nav buttons for slider */
+.nav-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.7);
+    border: none;
+    font-size: 24px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    z-index: 1;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.nav-button.left {
+    left: 10px;
+}
+
+.nav-button.right {
+    right: 10px;
+}
+
+/* Listing info styling */
+.info {
+    flex: 1.5; /* matched with carousel */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 12px; /* small gap above info section */
+}
+
+/* Lightning card styling */
+lightning-card {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Text inside lightning card */
+lightning-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Listing header styling */
+.listing-header {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 0.5rem;
+    padding: 0;
+    margin: 0;
+}
+
+/* Title row flex */
+.listing-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Listing name */
+.listing-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Status badge */
+.listing-status {
+    background-color: #eef2f7;
+    color: #333;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* Features row */
+.features-row {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* Each feature */
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+}
+
+/* Emoji size */
+.emoji {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Listing details */
+.listing-details {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Details grid for items */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem 1rem;
+}
+
+/* Each detail item */
+.detail-item {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Wrapper spacing */
+.listing-wrapper {
+    margin: 0;
+    padding: 0;
+}
+
+/* Datatable styling */
+lightning-datatable {
+    margin-bottom: 12px; /* small gap below datatable */
+}

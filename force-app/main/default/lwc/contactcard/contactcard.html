@@ -1,0 +1,65 @@
+<template>
+    <lightning-card class="custom-card" title={contactName} icon-name="standard:contact">
+        <div class="contact-container">
+            <template if:true={highProfile}>
+                <div class="high-profile-container">
+                    <lightning-icon icon-name="utility:favorite" alternative-text="High Profile" size="small" title="This is High Profile" class="high-profile-icon"></lightning-icon>
+                </div>
+            </template>
+        </div>
+        <!-- Info Fields -->
+        <lightning-record-view-form record-id={recordId} object-api-name="Contact">
+          
+              <!-- Profile Image -->
+               
+              <div class="field slds-p-around_medium slds-text-align_center circle">
+            <lightning-output-field field-name="Profile_image__c" variant="label-hidden" class="circle"></lightning-output-field>
+        </div>
+            <!-- Mobile -->
+            <div class="field-row">
+                <lightning-icon icon-name="utility:call" alternative-text="Mobile" size="small" class="icon"></lightning-icon>
+                <span class="field-text">
+                    <lightning-output-field field-name="Phone"></lightning-output-field>
+                </span>
+                <template if:true={isPhoneVerified}>
+                    <lightning-icon icon-name="utility:success" alternative-text="Verified" size="x-small" class="verified-icon green-icon"></lightning-icon>
+                </template>
+                <template if:false={isPhoneVerified}>
+                    <lightning-icon icon-name="utility:error" alternative-text="Not Verified" size="x-small" class="not-verified-icon red-icon"></lightning-icon>
+                </template>
+            </div>
+
+            <!-- Status -->
+            <div class="field-row">
+                <lightning-icon icon-name="utility:record" alternative-text="Status" size="small" class="icon"></lightning-icon>
+                <span class="field-text">
+                    <lightning-output-field field-name="Status__c"></lightning-output-field>
+                </span>
+            </div>
+
+            <!-- Phone -->
+            <!-- <div class="field-row">
+                <lightning-icon icon-name="utility:phone_portrait" alternative-text="Phone" size="small" class="icon"></lightning-icon>
+                <span class="field-text">
+                    <lightning-output-field field-name="Phone"></lightning-output-field>
+                </span>
+            </div> -->
+
+            <!-- Email -->
+            <div class="field-row">
+                <lightning-icon icon-name="standard:email" alternative-text="Email" size="small" class="icon"></lightning-icon>
+                <span class="field-text">
+                    <lightning-output-field field-name="Email"></lightning-output-field>
+                </span>
+                <template if:true={isEmailVerified}>
+                    <lightning-icon icon-name="utility:success" alternative-text="Verified" size="x-small" class="verified-icon green-icon"></lightning-icon>
+                </template>
+                <template if:false={isEmailVerified}>
+                    <lightning-icon icon-name="utility:error" alternative-text="Not Verified" size="x-small" class="not-verified-icon red-icon"></lightning-icon>
+                </template>
+            </div>
+
+        </lightning-record-view-form>
+
+    </lightning-card>
+</template>

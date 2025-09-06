@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Office_Location__c</fullName>
+    <label>Office Location</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mayfair</fullName>
+                <default>false</default>
+                <label>Mayfair</label>
+            </value>
+            <value>
+                <fullName>Knightsbridge</fullName>
+                <default>false</default>
+                <label>Knightsbridge</label>
+            </value>
+            <value>
+                <fullName>Marylebone</fullName>
+                <default>false</default>
+                <label>Marylebone</label>
+            </value>
+            <value>
+                <fullName>St. Johns Wood</fullName>
+                <default>false</default>
+                <label>St. Johns Wood</label>
+            </value>
+            <value>
+                <fullName>The Greens Headoffice</fullName>
+                <default>false</default>
+                <label>The Greens Headoffice</label>
+            </value>
+            <value>
+                <fullName>ICD Brookfield Place</fullName>
+                <default>false</default>
+                <label>ICD Brookfield Place</label>
+            </value>
+            <value>
+                <fullName>Al Quasis Dubai</fullName>
+                <default>false</default>
+                <label>Al Quasis Dubai</label>
+            </value>
+            <value>
+                <fullName>Saudi</fullName>
+                <default>false</default>
+                <label>Saudi</label>
+            </value>
+            <value>
+                <fullName>Abu Dhabi</fullName>
+                <default>false</default>
+                <label>Abu Dhabi</label>
+            </value>
+            <value>
+                <fullName>Jeddah</fullName>
+                <default>false</default>
+                <label>Jeddah</label>
+            </value>
+            <value>
+                <fullName>Riyadh</fullName>
+                <default>false</default>
+                <label>Riyadh</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

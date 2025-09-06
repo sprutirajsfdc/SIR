@@ -1,0 +1,73 @@
+<template>
+    <template if:true={contactData.name}>
+        <div class="contact-tile slds-box slds-theme_default">
+            <!-- Header -->
+            <div class="tile-header slds-media slds-media_center slds-m-bottom_medium">
+                <div class="slds-media__figure">
+                    <lightning-icon icon-name="standard:contact" alternative-text="Contact" size="medium"></lightning-icon>
+                </div>
+                <div class="slds-media__body">
+                    <h1 class="slds-text-heading_medium slds-m-left_small">Contact Details</h1>
+                </div>
+            </div>
+
+            <!-- Photo + Info -->
+            <div class="slds-media slds-media_center slds-m-bottom_medium">
+                <div class="slds-media__figure">
+                    <template if:true={contactData.photoUrl}>
+                        <img src={contactData.photoUrl} alt="Contact Photo" class="contact-photo" />
+                    </template>
+                    <template if:false={contactData.photoUrl}>
+                        <lightning-icon icon-name="standard:avatar" size="large"></lightning-icon>
+                    </template>
+                </div>
+
+                <div class="slds-media__body slds-p-left_medium">
+                    <p class="info-line">
+                        <lightning-icon icon-name="standard:contact" size="x-small" class="icon-left"></lightning-icon>
+                        <strong>Name:</strong>
+                        <a href="javascript:void(0);" onclick={navigateToContact} class="slds-text-link">
+                            {contactData.name}
+                        </a>
+                    </p>
+
+                <template if:true={contactData.mobile}>
+    <p class="info-line">
+        <lightning-icon icon-name="utility:call" size="x-small" class="icon-left"></lightning-icon>
+        <strong>Mobile:</strong>
+        <a href={telHref}
+           class="slds-text-link slds-m-left_xx-small"
+           title="Click to call">
+            {formattedPhone}
+        </a>
+    </p>
+</template>
+
+                   <template if:true={contactData.email}>
+                    <div class="detail-row">
+                        <lightning-formatted-email value={contactData.email} class="value"></lightning-formatted-email>
+                    </div>
+                </template>
+
+                    <template if:true={contactData.leadSource}>
+                        <p class="info-line">
+                            <lightning-icon icon-name="utility:announcement" size="x-small" class="icon-left"></lightning-icon>
+                            <strong>Lead Source:</strong> {contactData.leadSource}
+                        </p>
+                    </template>
+
+                    <template if:true={contactData.recordType}>
+                        <p class="info-line">
+                            <lightning-icon icon-name="standard:record" size="x-small" class="icon-left"></lightning-icon>
+                            <strong>Record Type:</strong> {contactData.recordType}
+                        </p>
+                    </template>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <template if:false={contactData.name}>
+        <p>No contact attached to this inquiry.</p>
+    </template>
+</template>

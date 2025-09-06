@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_CIF_Type_is_AGENCY_BRIEFING</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISPICKVAL(CIF_Type__c, &quot;AGENCY BRIEFING&quot;),
+OR(
+(AND(
+ISBLANK( X3rd_Party_Agency_Name__c ),
+ISBLANK(  Client__c )
+)),
+(AND(
+ISBLANK( X3rd_Party_Agent_Email__c ),
+ISBLANK( X3rd_Party_Agent_Mobile__c )
+)),
+ISBLANK( X3rd_Party_Agent_Name__c )
+)
+)</errorConditionFormula>
+    <errorMessage>PLEASE FILL ALL THE FIELDS MENTIONED IN THE AGENCY REQUIRED DETAILS SECTION.</errorMessage>
+</ValidationRule>

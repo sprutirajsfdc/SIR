@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inquiry_Number__c</fullName>
+    <externalId>false</externalId>
+    <formula>HYPERLINK(&apos;/&apos; &amp; Id, 
+    CASE(
+        Region__c, 
+        &quot;Saudi&quot;, &quot;KSA-&quot; &amp; Name,
+        &quot;Red Sea Global&quot;, &quot;RSG-&quot; &amp; Name,
+         Name 
+    ),
+    &quot;_self&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Inquiry Number</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

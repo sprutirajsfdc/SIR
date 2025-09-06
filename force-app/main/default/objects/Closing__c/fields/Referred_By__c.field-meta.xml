@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Referred_By__c</fullName>
+    <label>Referred By</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Inbound Referral</fullName>
+                <default>false</default>
+                <label>Inbound Referral</label>
+            </value>
+            <value>
+                <fullName>Outbound Referral</fullName>
+                <default>false</default>
+                <label>Outbound Referral</label>
+            </value>
+            <value>
+                <fullName>International Referral</fullName>
+                <default>false</default>
+                <label>International Referral</label>
+            </value>
+            <value>
+                <fullName>3rd Party Agency Referral</fullName>
+                <default>false</default>
+                <label>3rd Party Agency Referral</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

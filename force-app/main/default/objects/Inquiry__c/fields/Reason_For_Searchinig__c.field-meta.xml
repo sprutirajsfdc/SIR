@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_For_Searchinig__c</fullName>
+    <label>Reason For Searchinig</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status__c</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Waiting for feedback</fullName>
+                <default>false</default>
+                <label>Waiting for feedback</label>
+            </value>
+            <value>
+                <fullName>Timeline is 3+ months</fullName>
+                <default>false</default>
+                <label>Timeline is 3+ months</label>
+            </value>
+            <value>
+                <fullName>Budget mismatch</fullName>
+                <default>false</default>
+                <label>Budget mismatch</label>
+            </value>
+            <value>
+                <fullName>Strongly Interested</fullName>
+                <default>false</default>
+                <label>Strongly Interested</label>
+            </value>
+            <value>
+                <fullName>Just exploring</fullName>
+                <default>false</default>
+                <label>Just exploring</label>
+            </value>
+            <value>
+                <fullName>Exploring financing</fullName>
+                <default>false</default>
+                <label>Exploring financing</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

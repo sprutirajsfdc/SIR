@@ -1,0 +1,128 @@
+/* Profile Card Styling */
+.profile-card {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    color: #000000;
+    margin: 0;
+    background: url('https://images.unsplash.com/photo-1524899559789-49e2fa115598?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjE0NTg5fQ') no-repeat center center;
+    background-size: cover;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Current Time of Day */
+.current-time-of-day h2 {
+    font-family: 'Sriracha', Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffc145;
+}
+
+/* User Info Section */
+.slds-p-horizontal_medium p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Footer Styling */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #5b5f97;
+    color: white;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    height: 30px;
+    padding: 0 20px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+footer p:first-child {
+    margin-right: 10px;
+    border-right: 4px solid white;
+    padding-right: 10px;
+}
+
+/* Hover Effects */
+.profile-card:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Button Styling */
+button {
+    width: 80%;
+    height: 60px;
+    font-size: 1.2rem;
+    margin: 20px auto;
+    color: #fffffb;
+    border: none;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    background: linear-gradient(45deg, #ff6b6c, #ffc145);
+    background-size: 300% 300%;
+    outline: none;
+    transition: all 200ms ease-in-out;
+}
+
+button:hover {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    transform: translateY(2px);
+    animation: gradientBG 1.5s ease-in-out forwards;
+    cursor: pointer;
+}
+
+/* Gradient Animation */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+/* Instagram-inspired Styles */
+.insta-main {
+    display: block;
+    padding: 50px 0;
+    position: relative;
+}
+
+.insta-name {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.insta-name h2 {
+    font-size: 20px;
+    color: #2d303a;
+    margin: 0;
+}
+
+.insta-name h2 span {
+    display: block;
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.insta-bio p {
+    font-size: 14px;
+    line-height: 20px;
+    color: #666;
+    text-align: left;
+}
+
+/* Hover Effects for Profile Picture */
+.insta-dp:hover {
+    transform: scale(1.1);
+    transform-origin: center;
+}

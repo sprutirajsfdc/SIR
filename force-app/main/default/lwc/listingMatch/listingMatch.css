@@ -1,0 +1,34 @@
+/* listingMatch.css */
+
+.custom-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.table-wrapper {
+    padding: 1rem;
+}
+
+.custom-table {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #d8dde6;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.record-count {
+    margin-top: 10px;
+    text-align: right;
+    font-weight: 500;
+    color: #3e3e3c;
+}
+
+.no-data {
+    color: #ec3f0f;
+    text-align: center;
+    font-size: 16px;
+}
+.wrap-text {
+    white-space: normal;
+    word-wrap: break-word;
+}

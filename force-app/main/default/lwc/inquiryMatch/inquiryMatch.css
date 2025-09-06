@@ -1,0 +1,26 @@
+/* listingTable.css */
+.thumbnail {
+    display: block;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 80px;
+    width: 100px;
+    object-fit: cover;
+}
+
+.lightning-card {
+    margin: 10px;
+}
+
+.slds-p-around_medium {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+}
+.address-cell {
+    white-space: normal;     /* Allows wrapping */
+    word-wrap: break-word;   /* Break long words if needed */
+    line-height: 1.4;
+    padding: 8px 12px;
+    vertical-align: top;
+}

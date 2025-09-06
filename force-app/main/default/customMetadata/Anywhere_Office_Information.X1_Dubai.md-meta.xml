@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>1 - Dubai</label>
+    <protected>false</protected>
+    <values>
+        <field>Currency_ISO_Code__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Is_Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>Location__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Office_Guid__c</field>
+        <value xsi:type="xsd:string">4e1f9e9f-5ea9-4e2f-acda-6e7c254a7bd7</value>
+    </values>
+    <values>
+        <field>Office_ID__c</field>
+        <value xsi:type="xsd:string">0001</value>
+    </values>
+    <values>
+        <field>Office_Name__c</field>
+        <value xsi:type="xsd:string">Dubai Sotheby&apos;s International Realty</value>
+    </values>
+</CustomMetadata>

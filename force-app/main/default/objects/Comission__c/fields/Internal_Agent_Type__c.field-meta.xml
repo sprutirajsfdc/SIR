@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Internal_Agent_Type__c</fullName>
+    <label>Internal Agent Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Exclusive Broker</fullName>
+                <default>false</default>
+                <label>Exclusive Broker</label>
+            </value>
+            <value>
+                <fullName>Resale Broker</fullName>
+                <default>false</default>
+                <label>Resale Broker</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

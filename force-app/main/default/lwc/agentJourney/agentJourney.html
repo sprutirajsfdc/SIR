@@ -1,0 +1,136 @@
+<template>
+    <lightning-card >
+        
+        <!-- Agent Info Section -->
+        <template if:true={agent}>
+            <div class="agent-header">
+                <div class="agent-info">
+                    <img src={agent.SmallPhotoUrl} alt="Agent Photo" class="agent-photo" />
+                    <div class="agent-details">
+                        <h2>{agent.Name}</h2>
+                        <p>Email:{agent.Email}</p>
+                        <p>Title:{agent.Title}</p>
+                       <p>Info: {profileName}</p>
+                        <p>Last Login: {formattedLastLoginDate}</p>
+                    </div>
+                </div>
+
+                <!-- Summary Grid -->
+                <div class="summary-table">
+    <div class="summary-item" data-status="All" onclick={handleSummaryClick}>
+         <span class="icon">📋</span> Total Inquiries: {totalInquiries}
+    </div>
+    <div class="summary-item" data-status="Not Yet Contacted" onclick={handleSummaryClick}>
+        <span class="icon">📞</span> Not Yet Contacted: {notYetContactedCount}
+    </div>
+    <div class="summary-item" data-status="Not Reachable" onclick={handleSummaryClick}>
+        <span class="icon">🚫</span> Not Reachable: {notReachableCount}
+    </div>
+    <div class="summary-item" data-status="Searching" onclick={handleSummaryClick}>
+        <span class="icon">🔍</span> Searching: {searchingCount}
+    </div>
+    <div class="summary-item" data-status="Viewing" onclick={handleSummaryClick}>
+        <span class="icon">👀</span> Viewing: {viewingCount}
+    </div>
+    <div class="summary-item" data-status="Offering" onclick={handleSummaryClick}>
+        <span class="icon">💼</span> Offering: {offeringCount}
+    </div>
+    <div class="summary-item" data-status="Won" onclick={handleSummaryClick}>
+        <span class="icon">🏆</span> Won: {wonCount}
+    </div>
+    <div class="summary-item total-amount">
+        <div class="summary-item" data-status="Won" onclick={handleSummaryClick}>
+            <span class="icon">📦</span> Total Closings (Won): {totalClosingsCountFormatted}
+        </div>
+        <span class="icon">💰</span>
+        <strong>Total Closing Amount: SAR {totalClosingAmountFormatted}</strong>
+    </div>
+    <div class="refresh-button-container"><lightning-button label="Refresh" icon-name="utility:refresh" variant="neutral" onclick={handleRefresh}></lightning-button></div>
+</div>
+
+            </div>
+        </template>
+
+        <!-- Inquiries Section -->
+        <template if:true={inquiries}>
+            <div class="timeline-container">
+                <template for:each={filteredInquiries} for:item="inq">
+                    <section key={inq.Id} class="inquiry-section">
+
+                        <!-- Accordion Header -->
+                        <div class="accordion-header" onclick={toggleInquiry} data-id={inq.Id}>
+                             <a href="javascript:void(0);" onclick={navigateToInquiry} data-id={inq.Id} class="inquiry-link">
+                                <h3>Inquiry: {inq.Name}</h3>
+                            </a>
+                           
+                            <span class="status">Status: {inq.Status__c}</span>
+                            <span class="toggle-icon">
+                                <template if:true={inq.isExpanded}>▼</template>
+                                <template if:false={inq.isExpanded}>▶</template>
+                            </span>
+                        </div>
+
+                        <!-- Accordion Body -->
+                        <template if:true={inq.isExpanded}>
+                            <div class="accordion-body">
+
+                                <p>Contact: {inq.ContactName}</p>
+                                <p>Lead Source: {inq.Lead_Source__c}</p>
+
+                                <div class="date-row">
+                                    <span class="date-label">🗓️ Created Date:</span>
+                                    <span class="date-value">{inq.CreatedDate}</span>
+                                </div>
+                                <div class="date-row">
+                                    <span class="date-label">✏️ Last Modified:</span>
+                                    <span class="date-value">{inq.LastModifiedDate}</span>
+                                </div>
+
+                                <!-- Tasks -->
+                                <template if:true={inq.relatedTasks.length}>
+                                    <h4>Tasks & Activities:</h4>
+                                    <ul>
+                                        <template for:each={inq.relatedTasks} for:item="task">
+                                            <li key={task.Id}>
+                                                <strong>{task.Subject}</strong> on {task.ActivityDate}
+                                                <template if:true={task.Call_Record_URL__c}>
+                                                    — <a href={task.Call_Record_URL__c} target="_blank">Call Recording</a>
+                                                </template>
+                                            </li>
+                                        </template>
+                                    </ul>
+                                </template>
+
+                                <!-- Closings -->
+                                <template if:true={inq.Closings.length}>
+                                    <h4>Closing Details:</h4>
+                                    <template for:each={inq.Closings} for:item="closing">
+                                        <div key={closing.Id} class="closing-info">
+                                            <div class="date-row">
+                                                <span class="date-label">📅 Closing Date:</span>
+                                                <span class="date-value">{closing.ClosingDate__c}</span>
+                                            </div>
+                                            <div class="date-row">
+                                                <span class="date-label">📘 Accounted Date:</span>
+                                                <span class="date-value">{closing.Accounted_Date__c}</span>
+                                            </div>
+                                            <p>💰 Amount: SAR {closing.Closing_Price_SAR__c}</p>
+                                            <p>🏢 Project: {closing.ProjectName}</p>
+                                            <p>🏘️ Unit: {closing.UnitName}</p>
+                                        </div>
+                                    </template>
+                                </template>
+
+                            </div>
+                        </template>
+                    </section>
+                </template>
+            </div>
+        </template>
+
+        <!-- Error Display -->
+        <template if:true={error}>
+            <p class="error">{error}</p>
+        </template>
+    </lightning-card>
+</template>

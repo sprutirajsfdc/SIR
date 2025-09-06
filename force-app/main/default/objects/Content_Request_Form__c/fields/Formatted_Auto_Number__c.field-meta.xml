@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Formatted_Auto_Number__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(
+    Listing__r.Listing_Region__c,  
+    &quot;Dubai Listing&quot;, Dubai_Region_Auto_number__c,
+    &quot;UK Listing&quot;, Uk_region_number__c,
+    &quot;Saudi Listing&quot;, Saudi_Arabia_Region_number__c,
+    &quot;CRF-&quot; &amp; (&apos;DXB_Content&apos;)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Formatted Auto Number</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

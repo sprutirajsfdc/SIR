@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Buyer_Solicitor_is_required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+OR(
+ISPICKVAL( Status__c , &apos;Contract Exchanged&apos;) ,
+ISPICKVAL( Status__c , &apos;Contract Completed&apos;)
+),
+ISBLANK( Buyer_Solicitor__c ),
+RecordType.Name != &apos;Rent&apos;
+)</errorConditionFormula>
+    <errorMessage>Required Buyer Solicitor When Status is Contract Exchanged or Contract Completed</errorMessage>
+</ValidationRule>

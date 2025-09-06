@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agents_cant_modify_offer_status</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISCHANGED( Status__c ),
+CONTAINS( $Profile.Name , &apos;UK Agent&apos;) ,
+
+OR( ISPICKVAL( Status__c , &apos;Under Offer&apos;),
+ISPICKVAL( Status__c , &apos;Contract Exchanged&apos;),
+ISPICKVAL( Status__c , &apos;Contract Completed&apos;),
+ISPICKVAL( Status__c , &apos;Fall Through&apos;)
+)
+)</errorConditionFormula>
+    <errorMessage>Further status changes is not allowed for your profile.</errorMessage>
+</ValidationRule>

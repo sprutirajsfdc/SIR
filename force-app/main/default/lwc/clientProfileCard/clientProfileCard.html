@@ -1,0 +1,62 @@
+<template>
+  <template if:true={callDetails}>
+    <div class="wrapper">
+
+      <!-- Title -->
+      <h2 class="title bracketed-title">Overview</h2>
+
+      <!-- Client Row -->
+      <div class="split-row">
+        <div class="left-side">
+          <img src={contactPhotoFallback} alt="Client" class="profile-pic" />
+          <div class="label">Client</div>
+        </div>
+        <div class="vertical-line"></div>
+        <div class="right-side">
+          <div>{contactName}</div>
+          <div>{contactEmail}</div>
+          <div>{contactPhone}</div>
+        </div>
+      </div>
+
+      <!-- Agent Row -->
+      <div class="split-row">
+        <div class="left-side">
+          <img src={agentPhotoFallback} alt="Agent" class="profile-pic" />
+          <div class="label">Agent</div>
+        </div>
+        <div class="vertical-line"></div>
+        <div class="right-side">
+          <div>{agentName}</div>
+          <div>{agentEmail}</div>
+        </div>
+      </div>
+
+      <!-- Grid Stats -->
+      <div class="grid-2x2">
+        <div class="box">
+          <div class="box-label">Sentiment</div>
+          <div>{dominantSentimentEmoji} {dominantSentimentLabel}</div>
+        </div>
+        <div class="box">
+          <div class="box-label">Duration</div>
+          <div>{callDetails.Duration__c}</div>
+        </div>
+        <div class="box">
+          <div class="box-label">Platform</div>
+          <div>{callDetails.Call_Platform__c}</div>
+        </div>
+        <div class="box">
+          <div class="box-label">Direction</div>
+          <div>{callDetails.Direction__c}</div>
+        </div>
+      </div>
+
+      <!-- Transcript Summary -->
+      <div class="summary">
+        <div class="box-label">Transcript Summary</div>
+        <div class="summary-text">{callDetails.Transcript_Summary__c}</div>
+      </div>
+    </div>
+  </template>
+</template>

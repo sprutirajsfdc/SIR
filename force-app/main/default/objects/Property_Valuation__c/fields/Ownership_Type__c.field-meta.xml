@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership_Type__c</fullName>
+    <label>Ownership Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Freehold</fullName>
+                <default>false</default>
+                <label>Freehold</label>
+            </value>
+            <value>
+                <fullName>Non Freehold</fullName>
+                <default>false</default>
+                <label>Non Freehold</label>
+            </value>
+            <value>
+                <fullName>Leasehold</fullName>
+                <default>false</default>
+                <label>Leasehold</label>
+            </value>
+            <value>
+                <fullName>Share of freehold</fullName>
+                <default>false</default>
+                <label>Share of freehold</label>
+            </value>
+            <value>
+                <fullName>Flying freehold</fullName>
+                <default>false</default>
+                <label>Flying freehold</label>
+            </value>
+            <value>
+                <fullName>Non Traditional</fullName>
+                <default>false</default>
+                <label>Non Traditional</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

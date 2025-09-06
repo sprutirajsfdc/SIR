@@ -1,0 +1,57 @@
+.agent-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    justify-content: flex-start;
+}
+
+.agent-card {
+    width: 250px;
+    background: #fff;
+    border: 1px solid #d8dde6;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.agent-photo {
+    max-width: 80px;
+    max-height: 80px;
+    width: auto;
+    height: auto;
+    margin-bottom: 0.75rem;
+    object-fit: contain;        /* Show whole image */
+    display: block;             /* Remove inline spacing */
+}
+
+.agent-info h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #16325c;
+}
+
+.agent-info p {
+    margin: 0.25rem 0;
+    font-size: 0.85rem;
+    color: #555;
+}
+.filter-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap; /* Optional: for small screens */
+}
+
+.filter-container lightning-input {
+    flex: 1; /* Make inputs take equal space */
+    min-width: 200px;
+}
+
+.reset-button {
+    white-space: nowrap;
+}

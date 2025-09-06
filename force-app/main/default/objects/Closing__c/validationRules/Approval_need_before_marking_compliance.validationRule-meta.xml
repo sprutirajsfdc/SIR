@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approval_need_before_marking_compliance</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( ISPICKVAL(Closing_Status__c, &apos;Pending Finance&apos;),
+RecordType.Name != &apos;Exclusive Project&apos;, One_Conveyancing_Fees_Received__c &lt;&gt; True, Conditional_Approval_by_COO__c &lt;&gt; True,
+Offplan_Rental_Closing__c &lt;&gt; True
+)</errorConditionFormula>
+    <errorDisplayField>One_Conveyancing_Fees_Received__c</errorDisplayField>
+    <errorMessage>One Conveyancing Fees Received or Conditional Approval by COO or Offplan/ Rental Closing must be checked by Finance or COO before marking the stage &apos;Compliance&apos;</errorMessage>
+</ValidationRule>

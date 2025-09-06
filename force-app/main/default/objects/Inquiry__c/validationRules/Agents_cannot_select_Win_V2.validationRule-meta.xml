@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agents_cannot_select_Win_V2</fullName>
+    <active>false</active>
+    <description>Agents and sales managers cannot select inquiries as &quot;won&quot;
+https://ksa-sotheby.lightning.force.com//lightning/setup/ObjectManager/01I1t0000004LMW/ValidationRules/03d1t0000006CtJ/view</description>
+    <errorConditionFormula>AND  (
+OR(
+$Profile.Name = &apos;PB Agent&apos;,
+$Profile.Name = &apos;DP_AGENT&apos;,
+$Profile.Name = &apos;UK Agent&apos;,
+$Profile.Name = &apos;PB Sales Management&apos;)
+
+,
+ISCHANGED(Status__c),
+TEXT(Status__c)=&quot;Won&quot;,
+NOT(PRIORVALUE(Status__c)=&quot;Won&quot;)
+
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>Agents cannot select &quot;Won&quot; as inquiry status. Status reserved for inquiries that have resulted in a logged transaction (closing).</errorMessage>
+</ValidationRule>

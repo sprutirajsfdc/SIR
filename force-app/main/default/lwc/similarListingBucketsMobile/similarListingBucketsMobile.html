@@ -1,0 +1,182 @@
+<template>
+  <section class="card-wrap">
+    <lightning-card title="SIMILAR LISTING">
+      <div slot="actions">
+        <lightning-button variant="base" label="View all" onclick={onViewAll}></lightning-button>
+      </div>
+
+      <lightning-tabset class="tabs" variant="standard" active-tab-value="community">
+        <lightning-tab label="COMMUNITY" value="community">
+          <template if:true={isLoadingCommunity}>
+            <div class="scroller">
+              <template for:each={skeletonItems} for:item="i">
+                <article key={i} class="tile skeleton">
+                  <div class="thumb skeleton-block"></div>
+                  <div class="meta">
+                    <div class="skeleton-line w80"></div>
+                    <div class="skeleton-line w60"></div>
+                    <div class="skeleton-line w40"></div>
+                  </div>
+                </article>
+              </template>
+            </div>
+          </template>
+
+          <template if:true={errorCommunity}>
+            <div class="error">{errorCommunity}</div>
+          </template>
+
+          <template if:true={hasCommunity}>
+            <div class="scroller">
+              <template for:each={communityListings} for:item="l">
+                <article
+                  key={l.Id}
+                  class="tile"
+                  onclick={navigateToListing}
+                  data-id={l.Id}
+                  title={l.Name}
+                >
+                  <div class="thumb">
+                    <img src={l.thumbnailUrl} alt={l.Name} />
+                  </div>
+
+                  <div class="meta">
+                    <div class="name" title={l.Name}>{l.Name}</div>
+                    <div class="community" title={l.CommunityName}>{l.CommunityName}</div>
+                    <div class="price" title={l.priceText}>{l.priceText}</div>
+                    <div class="badges">
+                      <span class="badge" title="Bedrooms">{l.bedrooms} BED</span>
+                      <span class="badge" title="Bathrooms">{l.bathrooms} BATH</span>
+                    </div>
+                  </div>
+                </article>
+              </template>
+            </div>
+          </template>
+
+          <template if:true={showEmptyCommunity}>
+            <div class="empty">
+              <lightning-icon icon-name="utility:search" size="small" class="empty-icon"></lightning-icon>
+              <div class="empty-title">No similar listings</div>
+              <div class="empty-sub">We couldn’t find matches in this community right now.</div>
+            </div>
+          </template>
+        </lightning-tab>
+
+        <lightning-tab label="PRICE" value="price">
+          <template if:true={isLoadingPrice}>
+            <div class="scroller">
+              <template for:each={skeletonItems} for:item="i">
+                <article key={i} class="tile skeleton">
+                  <div class="thumb skeleton-block"></div>
+                  <div class="meta">
+                    <div class="skeleton-line w80"></div>
+                    <div class="skeleton-line w60"></div>
+                    <div class="skeleton-line w40"></div>
+                  </div>
+                </article>
+              </template>
+            </div>
+          </template>
+
+          <template if:true={errorPrice}>
+            <div class="error">{errorPrice}</div>
+          </template>
+
+          <template if:true={hasPrice}>
+            <div class="scroller">
+              <template for:each={priceListings} for:item="l">
+                <article
+                  key={l.Id}
+                  class="tile"
+                  onclick={navigateToListing}
+                  data-id={l.Id}
+                  title={l.Name}
+                >
+                  <div class="thumb">
+                    <img src={l.thumbnailUrl} alt={l.Name} />
+                  </div>
+
+                  <div class="meta">
+                    <div class="name" title={l.Name}>{l.Name}</div>
+                    <div class="community" title={l.CommunityName}>{l.CommunityName}</div>
+                    <div class="price price--accent" title={l.priceText}>{l.priceText}</div>
+                    <div class="badges">
+                      <span class="badge" title="Bedrooms">{l.bedrooms} BED</span>
+                      <span class="badge" title="Bathrooms">{l.bathrooms} BATH</span>
+                    </div>
+                  </div>
+                </article>
+              </template>
+            </div>
+          </template>
+
+          <template if:true={showEmptyPrice}>
+            <div class="empty">
+              <lightning-icon icon-name="utility:search" size="small" class="empty-icon"></lightning-icon>
+              <div class="empty-title">No similar listings</div>
+              <div class="empty-sub">We couldn’t find matches in this price range right now.</div>
+            </div>
+          </template>
+        </lightning-tab>
+
+        <lightning-tab label="CITY" value="city">
+          <template if:true={isLoadingCity}>
+            <div class="scroller">
+              <template for:each={skeletonItems} for:item="i">
+                <article key={i} class="tile skeleton">
+                  <div class="thumb skeleton-block"></div>
+                  <div class="meta">
+                    <div class="skeleton-line w80"></div>
+                    <div class="skeleton-line w60"></div>
+                    <div class="skeleton-line w40"></div>
+                  </div>
+                </article>
+              </template>
+            </div>
+          </template>
+
+          <template if:true={errorCity}>
+            <div class="error">{errorCity}</div>
+          </template>
+
+          <template if:true={hasCity}>
+            <div class="scroller">
+              <template for:each={cityListings} for:item="l">
+                <article
+                  key={l.Id}
+                  class="tile"
+                  onclick={navigateToListing}
+                  data-id={l.Id}
+                  title={l.Name}
+                >
+                  <div class="thumb">
+                    <img src={l.thumbnailUrl} alt={l.Name} />
+                  </div>
+
+                  <div class="meta">
+                    <div class="name" title={l.Name}>{l.Name}</div>
+                    <div class="community" title={l.CommunityName}>{l.CommunityName}</div>
+                    <div class="price" title={l.priceText}>{l.priceText}</div>
+                    <div class="badges">
+                      <span class="badge" title="Bedrooms">{l.bedrooms} BED</span>
+                      <span class="badge" title="Bathrooms">{l.bathrooms} BATH</span>
+                    </div>
+                  </div>
+                </article>
+              </template>
+            </div>
+          </template>
+
+          <template if:true={showEmptyCity}>
+            <div class="empty">
+              <lightning-icon icon-name="utility:search" size="small" class="empty-icon"></lightning-icon>
+              <div class="empty-title">No similar listings</div>
+              <div class="empty-sub">We couldn’t find matches in this city right now.</div>
+            </div>
+          </template>
+        </lightning-tab>
+      </lightning-tabset>
+    </lightning-card>
+  </section>
+</template>

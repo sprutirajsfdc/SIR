@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Not_Reachable_Inquiries</fullName>
+    <columns>NAME</columns>
+    <columns>Contact__c</columns>
+    <columns>Status__c</columns>
+    <columns>City__c</columns>
+    <columns>Sub_Community_Propertyfinder__c</columns>
+    <columns>OWNER.FIRST_NAME</columns>
+    <columns>Bedrooms_max__c</columns>
+    <columns>Size_max__c</columns>
+    <columns>Price_max__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>LastActivityLoggedOn__c</columns>
+    <columns>Days_Since_Last_Activity_Logged_On__c</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Not Reachable</value>
+    </filters>
+    <label>My Not Reachable Inquiries</label>
+    <sharedTo>
+        <role>Sales_Agent</role>
+    </sharedTo>
+</ListView>

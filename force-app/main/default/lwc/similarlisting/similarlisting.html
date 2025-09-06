@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Similar Listings" icon-name="standard:home">
+        <template if:true={listings.length}>
+            <div class="listing-grid">
+                <template for:each={listings} for:item="listing">
+                    <div class="listing-tile" key={listing.Id}>
+                        <img src={listing.thumbnailUrl} alt="Listing Image" class="thumbnail" />
+                        <div class="details">
+                            <a href="javascript:void(0);" onclick={navigateToListing} data-id={listing.Id}>
+                                {listing.Name}
+                            </a>
+                            <p>Type: {listing.listingType}</p>
+                            <p>Ref ID: {listing.autoId}</p>
+                            <p>Community: {listing.CommunityName}</p>
+                            <p>{listing.Price}</p>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </template>
+        <template if:true={error}>
+            <p class="slds-text-color_error">{error}</p>
+        </template>
+    </lightning-card>
+</template>

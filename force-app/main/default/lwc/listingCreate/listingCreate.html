@@ -1,0 +1,108 @@
+<template>
+    <lightning-card title="New Listing" icon-name="standard:contact">
+      
+
+        <lightning-record-edit-form 
+            object-api-name="Listing__c" 
+            onsuccess={handleSuccess} 
+            oncancel={handleCancel}>
+
+            <div class="slds-p-around_medium">
+                <div class="form-grid slds-grid slds-wrap slds-gutters">
+                    <!-- Required fields -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Name" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="gsir_property_finder_title__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Completion_Status__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Listing_Category__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Listing_Type__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Property_Type__c" required></lightning-input-field>
+                    </div>
+
+                    <!-- Optional or default fields -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Property_Sub_Type__c"></lightning-input-field>
+                    </div>
+
+                    <!-- Continue marking required where necessary -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="os_ListingPrice_pb__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="os_TotalArea_pb__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Bedrooms__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Bathrooms__c" required></lightning-input-field>
+                    </div>
+
+                    <!-- Other fields -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Description__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Ownership_Type__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Status__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Address__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="City__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Country__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="os_Street_pb__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="os_State_pb__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="os_PostalCode_pb__c"></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Private_Amenities__c"></lightning-input-field>
+                    </div>
+
+                    <!-- Required Community fields -->
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Community__c" required></lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="Sub_Community__c" required></lightning-input-field>
+                    </div>
+
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-input-field field-name="gsir_tower__c"></lightning-input-field>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer with Submit and Cancel buttons -->
+            <div class="slds-card__footer slds-grid slds-grid_align-end slds-p-around_small">
+                <lightning-button type="submit" label="Submit" variant="brand"></lightning-button>
+                <lightning-button label="Cancel" onclick={handleCancel} variant="destructive" ></lightning-button>
+            </div>
+        </lightning-record-edit-form>
+
+        <footer class="custom-footer slds-p-around_small slds-text-align_center">
+            <p class="change">© 2025 Sotheby's International Realty LLC. All rights reserved.</p>
+        </footer>
+    </lightning-card>
+</template>

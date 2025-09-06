@@ -1,0 +1,25 @@
+<template>
+  <div class="header-tile">
+    <!-- Call Icon and Info -->
+    <div class="icon-box">
+      <lightning-icon icon-name="utility:call" alternative-text="Call" size="small" variant="inverse"></lightning-icon>
+    </div>
+    <div class="info">
+      <div class="label">Call Detail</div>
+      <div class="name">{callName}</div>
+    </div>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Minimal Transcription Indicator -->
+    <div class="transcription">
+      <span class="status-text">Transcription</span>
+      <div class="waveform">
+        <span class="bar bar1"></span>
+        <span class="bar bar2"></span>
+        <span class="bar bar3"></span>
+      </div>
+    </div>
+  </div>
+</template>

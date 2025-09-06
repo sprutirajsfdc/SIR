@@ -1,0 +1,49 @@
+<template>
+    <lightning-card>
+        <div class="slds-p-around_medium">
+            <div class="slds-grid slds-wrap slds-gutters">   
+                <div class="slds-col slds-size_1-of-5">
+                    <div class="count-box">
+                        <h2>Total Payable Amount</h2>
+                        <p>AED {totalAmount}</p>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-5">
+                    <div class="count-box">
+                        <h2>Received Amount</h2>
+                        <p>AED {receivedAmount}</p>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-5">
+                    <div class="count-box">
+                        <h2>Pending Amount</h2>
+                        <p>AED {pendingAmount}</p>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-5">
+                    <div class="count-box">
+                        <h2>Paid Percentage</h2>
+                        <p>{paidPercentage}%</p>
+                    </div>
+                </div>
+                <div class="slds-col slds-size_1-of-5">
+                    <div class="count-box">
+                        <h2>Pending Percentage</h2>
+                        <p>{pendingPercentage}%</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Lightning Progress Bar Component -->
+            <div class="slds-m-top_large">
+                <lightning-progress-bar 
+                    value={paidPercentage} 
+                    size="large">
+                </lightning-progress-bar>
+                <p class="slds-text-align_center slds-m-top_small">
+                    {paidPercentage}% Paid | {pendingPercentage}% Pending
+                </p>
+            </div>
+            
+        </div>
+    </lightning-card>
+</template>

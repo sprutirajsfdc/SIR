@@ -1,0 +1,110 @@
+.custom-container {
+    background: linear-gradient(135deg, #f4f6f9, #ffffff);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 300px; /* Compact size */
+    margin: auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile Image Styling */
+.profile-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #0176d3; 
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.circle{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Info Section */
+.info-section {
+    width: 100%;
+}
+
+/* Field Row */
+.field-row {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 8px;
+    padding: 6px 8px;
+    margin-bottom: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover Effect */
+.field-row:hover {
+    background: #eaf4ff;
+    transform: scale(1.01);
+}
+
+/* Icons */
+.icon {
+    margin-right: 10px;
+    fill: #0176d3; /* Salesforce Blue */
+}
+
+/* Output Fields */
+.field-text lightning-output-field {
+    font-weight: 600;
+    color: #333;
+}
+.field {
+    background-color: #d8dfeb; /* Light blue background */
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 300px;
+    margin: 10px auto; /* Center the field */
+}
+
+/* Try targeting images inside the field using SLDS classes */
+.slds-form-element__static img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+.verified-icon {
+    margin-left: 5px;
+    fill: green;
+}
+.not-verified-icon {
+   
+    margin-left: 5px;
+    fill: red;
+}
+.field-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.high-profile-icon{
+    position: absolute;
+    top: 10px; 
+    right: 10px;
+}
+.green-icon {
+    --slds-c-icon-color-foreground-default: green;
+}
+
+.red-icon {
+    --slds-c-icon-color-foreground-default: red;
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agency_Fee_Payer__c</fullName>
+    <label>Agency Fee Payer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Seller Direct</fullName>
+                <default>false</default>
+                <label>Seller Direct</label>
+            </value>
+            <value>
+                <fullName>Seller Solicitor</fullName>
+                <default>false</default>
+                <label>Seller Solicitor</label>
+            </value>
+            <value>
+                <fullName>Buyer Direct</fullName>
+                <default>false</default>
+                <label>Buyer Direct</label>
+            </value>
+            <value>
+                <fullName>Buyer Solicitor</fullName>
+                <default>false</default>
+                <label>Buyer Solicitor</label>
+            </value>
+            <value>
+                <fullName>Third Party Agency</fullName>
+                <default>false</default>
+                <label>Third Party Agency</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

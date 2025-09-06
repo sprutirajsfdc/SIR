@@ -1,0 +1,25 @@
+<template>
+    <lightning-card title="Phone Number Validator" icon-name="utility:call">
+        <div class="slds-p-around_medium">
+
+            <p><strong>Phone Number (from Contact):</strong> {phoneNumber}</p>
+
+            <lightning-button 
+                label="Validate & Update Contact" 
+                onclick={validateNumber} 
+                class="slds-m-top_medium">
+            </lightning-button>
+
+            <template if:true={validationResponse}>
+                <div class="slds-box slds-theme_default slds-m-top_medium">
+                    <p><strong>Valid:</strong> {validationResponse.valid}</p>
+                    <p><strong>International Format:</strong> {validationResponse.international_format}</p>
+                    <p><strong>Country:</strong> {validationResponse.country_name}</p>
+                    <p><strong>Country Code:</strong> {validationResponse.countryCode}</p>
+                    <p><strong>Carrier:</strong> {validationResponse.carrier}</p>
+                    <p><strong>Line Type:</strong> {validationResponse.line_type}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

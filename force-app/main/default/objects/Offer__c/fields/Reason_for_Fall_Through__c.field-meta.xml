@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_for_Fall_Through__c</fullName>
+    <label>Reason for Fall Through</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Tenant pulled out</fullName>
+                <default>false</default>
+                <label>Tenant pulled out</label>
+            </value>
+            <value>
+                <fullName>LL pulled out</fullName>
+                <default>false</default>
+                <label>LL pulled out</label>
+            </value>
+            <value>
+                <fullName>Tenant failed referencing</fullName>
+                <default>false</default>
+                <label>Tenant failed referencing</label>
+            </value>
+            <value>
+                <fullName>LL sold</fullName>
+                <default>false</default>
+                <label>LL sold</label>
+            </value>
+            <value>
+                <fullName>Tenant not processable</fullName>
+                <default>false</default>
+                <label>Tenant not processable</label>
+            </value>
+            <value>
+                <fullName>Buyer / Tenant withdrew</fullName>
+                <default>false</default>
+                <label>Buyer / Tenant withdrew</label>
+            </value>
+            <value>
+                <fullName>Vendor / LL withdrew</fullName>
+                <default>false</default>
+                <label>Vendor / LL withdrew</label>
+            </value>
+            <value>
+                <fullName>Change in buyer circumstances</fullName>
+                <default>false</default>
+                <label>Change in buyer circumstances</label>
+            </value>
+            <value>
+                <fullName>Change in seller circumstances</fullName>
+                <default>false</default>
+                <label>Change in seller circumstances</label>
+            </value>
+            <value>
+                <fullName>Failed renegotiation of price</fullName>
+                <default>false</default>
+                <label>Failed renegotiation of price</label>
+            </value>
+            <value>
+                <fullName>Legal issue</fullName>
+                <default>false</default>
+                <label>Legal issue</label>
+            </value>
+            <value>
+                <fullName>Mistake (by broker)</fullName>
+                <default>false</default>
+                <label>Mistake (by broker)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

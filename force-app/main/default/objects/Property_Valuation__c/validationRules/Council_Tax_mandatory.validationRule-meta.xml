@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Council_Tax_mandatory</fullName>
+    <active>true</active>
+    <description>Listing cannot be set to &quot;Instructing&quot; if council tax is not present.</description>
+    <errorConditionFormula>AND(ISCHANGED(Status__c) &amp;&amp; ISPICKVAL((Status__c), &apos;Instructing&apos;),
+ISBLANK(TEXT(Council_Tax__c))
+)</errorConditionFormula>
+    <errorMessage>Please provide Council Tax information before changing the status to &apos;Instructing&apos;.</errorMessage>
+</ValidationRule>

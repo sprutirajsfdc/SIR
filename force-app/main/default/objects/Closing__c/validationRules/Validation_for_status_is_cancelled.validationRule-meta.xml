@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validation_for_status_is_cancelled</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISBLANK(TEXT(Reason_for_Cancelled__c)),
+ISPICKVAL( Closing_Status__c , &apos;Canceled&apos;))</errorConditionFormula>
+    <errorDisplayField>Reason_for_Cancelled__c</errorDisplayField>
+    <errorMessage>Please fill this field - Reason for Cancelled</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership_type_cannot_be_empty_for_Sale</fullName>
+    <active>true</active>
+    <description>Ownership type (tenure information) needs to be filled out for Sale record type on Listing.</description>
+    <errorConditionFormula>AND(
+$Profile.Name = &apos;UK Agent&apos;,
+AND( ISCHANGED(Status__c),ISPICKVAL(Status__c,&apos;Instructing&apos;)),
+ISPICKVAL(Ownership_Type__c, &apos;None&apos;)
+)</errorConditionFormula>
+    <errorMessage>Ownership type needs to be filled out before Status is &apos;Instructing&apos;.</errorMessage>
+</ValidationRule>

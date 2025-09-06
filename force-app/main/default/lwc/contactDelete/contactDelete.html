@@ -1,0 +1,12 @@
+<template>
+    <template if:true={showDeleteIcon}>
+        <lightning-button-icon 
+            icon-name="utility:delete" 
+            alternative-text="Delete"
+            title="Delete Contact"
+            onclick={handleDelete}
+            size="medium"
+            variant="destructive">
+        </lightning-button-icon>
+    </template>
+</template>

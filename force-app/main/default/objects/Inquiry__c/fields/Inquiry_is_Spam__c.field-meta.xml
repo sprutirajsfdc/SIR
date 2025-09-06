@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inquiry_is_Spam__c</fullName>
+    <label>Inquiry is Spam</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Phishing</fullName>
+                <default>false</default>
+                <label>Phishing</label>
+            </value>
+            <value>
+                <fullName>Window Shopping</fullName>
+                <default>false</default>
+                <label>Window Shopping</label>
+            </value>
+            <value>
+                <fullName>Incorrect or Missing Contract Information</fullName>
+                <default>false</default>
+                <label>Incorrect or Missing Contract Information</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

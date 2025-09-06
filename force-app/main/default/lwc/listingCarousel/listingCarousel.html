@@ -1,0 +1,82 @@
+<template>
+    <div class="listing-wrapper">
+        <!-- Datatable -->
+        <lightning-datatable
+            data={data}
+            columns={columns}
+            key-field="Id"
+            class="datatable-margin">
+        </lightning-datatable>
+
+        <!-- Listing Details Section -->
+        <template if:true={listing}>
+            <div class="container">
+                <!-- Custom Image Slider -->
+                <div class="carousel carousel-margin">
+                    <template if:true={media.length}>
+                        <div class="image-container">
+                            <button class="nav-button left" onclick={previousImage}>&lt;</button>
+                            <img src={currentImageUrl} alt="Property Image" class="slider-image" />
+                            <button class="nav-button right" onclick={nextImage}>&gt;</button>
+                        </div>
+                    </template>
+                    <template if:false={media.length}>
+                        <p>No media found.</p>
+                    </template>
+                </div>
+
+                <!-- Listing Info -->
+                <div class="info info-margin">
+                    <lightning-card>
+                        <div class="listing-header slds-p-top_xx-small slds-p-bottom_xx-small">
+                            <div class="listing-title">
+                                <h2 class="listing-name">{listing.Name}</h2>
+                                <span class="listing-status">{listing.Status__c}</span>
+                            </div>
+                            <div class="features-row">
+                                <div class="feature">
+                                    <span class="emoji">🛏️</span>
+                                    <span>{listing.Bedrooms__c} Bedrooms</span>
+                                </div>
+                                <div class="feature">
+                                    <span class="emoji">🚿</span>
+                                    <span>{listing.Bathrooms__c} Bathrooms</span>
+                                </div>
+                                <div class="feature">
+                                    <strong>Total Area:</strong> {listing.os_TotalArea_pb__c} sq ft
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="listing-details slds-p-top_xx-small">
+                            <div class="details-grid">
+                                <div class="detail-item">
+                                    <strong>Reference Number:</strong> {listing.Auto_Generated_broker_reference_ID__c}
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Location:</strong> {listing.Listing_Address__c}
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Property Type:</strong> {listing.Property_Type__c}
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Mandate:</strong> {listing.Mandate__c}
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Listing Type:</strong> {listing.Listing_Type__c}
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Owner:</strong> {listing.Owner.Name}
+                                </div>
+                            </div>
+                        </div>
+                    </lightning-card>
+                </div>
+            </div>
+        </template>
+
+        <template if:true={error}>
+            <p>Error loading data: {error.body.message}</p>
+        </template>
+    </div>
+</template>

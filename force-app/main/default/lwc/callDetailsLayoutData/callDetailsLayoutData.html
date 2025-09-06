@@ -1,0 +1,85 @@
+<template>
+    <div class="card-tile">
+        <!-- Vertical Tab Navigation -->
+        <div class="tab-container">
+            <div class={transcriptClass} onclick={showTranscript}>
+                <i class="fas fa-file-alt"></i> Transcript
+            </div>
+            <div class={btClass} onclick={showBT}>
+                <i class="fas fa-info-circle"></i> Details
+            </div>
+            <div class={sentimentClass} onclick={showSentiment}>
+                <i class="fas fa-smile"></i> Sentiment
+            </div>
+            <div class={questionsClass} onclick={showQuestions}>
+                <i class="fas fa-question-circle"></i> Questions
+            </div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content-container">
+            <template if:true={record}>
+
+                <!-- TRANSCRIPT SECTION -->
+                <template if:true={showTranscriptSection}>
+                    <div class="section-title">Transcript</div>
+                    <div class="transcript-tile">
+                        <pre class="transcript-content">{transcript}</pre>
+                    </div>
+                <!-- Arabic Transcript Section -->
+<div class="arabic">
+    <div class="arabic-header">Arabic Transcript</div>
+    <div class="transcript-tile">
+        <pre class="transcript-content">{Arabictranscript}</pre>
+    </div>
+</div>
+
+                </template>
+
+                <!-- BT DETAILS SECTION -->
+                <template if:true={showBTSection}>
+                    <div class="section-title">Details</div>
+                    <div class="bt-tile">
+                        <template for:each={btDetails} for:item="item">
+                            <div key={item.label} class={item.className}>
+                                <span class="q-label">{item.label}</span>
+                                <span class="q-value" style={item.style}>{item.value}</span>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+                <!-- SENTIMENT SECTION -->
+                <template if:true={showSentimentSection}>
+                    <div class="section-title">Sentiment</div>
+                    <div class="sentiment-tile">
+                        <template for:each={sentiments} for:item="s">
+                            <div key={s.label} class="sentiment-item">
+                                <span class="q-label">{s.label}</span>
+                                <span class="q-value">{s.value}</span>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+                <!-- QUESTIONS SECTION -->
+                <template if:true={showQuestionsSection}>
+                    <div class="section-title">Questions</div>
+                    <div class="questions-tile">
+                        <template for:each={questions} for:item="q">
+                            <div key={q.label} class="q-item">
+                                <span class="q-label">{q.label}</span>
+                                <span class="q-value">{q.value}</span>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </template>
+
+            <!-- Error Message -->
+            <template if:true={error}>
+                <p class="slds-text-color_error">Error loading data</p>
+            </template>
+        </div>
+    </div>
+</template>

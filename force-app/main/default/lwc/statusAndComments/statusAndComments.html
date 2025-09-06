@@ -1,0 +1,36 @@
+<template>
+    <!-- Outer Tile Container -->
+    <div class="outer-tile">
+        <!-- STATUS TILE -->
+        <div class="info-tile">
+            <label class="section-title">Status</label>
+            <lightning-combobox
+                name="status"
+                value={status}
+                placeholder="Select Status"
+                options={statusOptions}
+                onchange={handleChange}>
+            </lightning-combobox>
+        </div>
+
+        <!-- COMMENT TILE -->
+        <div class="info-tile">
+            <label class="section-title">Resolution Comment</label>
+            <lightning-textarea
+                name="comment"
+                value={comment}
+                onchange={handleChange}>
+            </lightning-textarea>
+        </div>
+
+        <!-- SAVE BUTTON -->
+        <button class="save-btn" onclick={handleSave}>Save</button>
+
+        <!-- SUCCESS TOAST -->
+        <template if:true={showSuccess}>
+            <div class="success-toast">
+                Status and comment saved successfully.
+            </div>
+        </template>
+    </div>
+</template>

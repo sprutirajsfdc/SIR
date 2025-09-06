@@ -1,0 +1,64 @@
+<template>
+    <lightning-card>
+        <template if:true={unit}>
+            <div class="slds-p-around_medium brochure-wrapper">
+                <!-- 🔷 Logo Top Right -->
+                <div class="logo-section">
+                    <img src='https://my-dubai-real-estate.s3.eu-north-1.amazonaws.com/Dubai_SIR_Horz_BLU+(2).jpg' alt="Company Logo" class="logo-img" />
+                </div>
+                  <!-- 🔷 Title -->
+                <h1 class="unit-title">{unit.CD_Title__c}</h1>
+
+                
+                <!-- 🔷 Hero Image -->
+                <template if:true={heroImage}>
+                    <div class="hero-image-container">
+                        <img src={heroImage} alt="Main Thumbnail" class="hero-image" />
+                    </div>
+                </template>
+
+                <!-- 🔷 Main Info Section (2 Columns) -->
+                <div class="unit-info-grid">
+                    <div class="left-info">
+                        <p><strong>Price:</strong> AED {unit.CD_Sales_Price__c}</p>
+                        <p><strong>Internal Area:</strong> {unit.Internal_Area__c} sq ft</p>
+                        <p><strong>External Area:</strong> {unit.Balcony_Area__c} sq ft</p>
+                        <p><strong>Total Area:</strong> {unit.Total_Area__c} sq ft</p>
+                        <p><strong>Location:</strong> {unit.CD_Area__c}</p>
+                        <p><strong>Bedrooms:</strong> {unit.CD_Bedrooms__c}</p>
+                        <p><strong>Bathrooms:</strong> {unit.CD_Bathrooms_US__c}</p>
+                    </div>
+                    <div class="right-info">
+                        <p><strong>Description:</strong></p>
+                        <p>{unit.CD_Description_pb__c}</p>
+                    </div>
+                </div>
+
+                <!-- 🔷 Additional Images (Grid Gallery) -->
+                <template if:true={otherImages}>
+                    <div class="gallery-section">
+                        <template for:each={otherImages} for:item="imgUrl">
+                            <div key={imgUrl} class="gallery-item">
+                                <img src={imgUrl} alt="Gallery Image" />
+                            </div>
+                        </template>
+                    </div>
+                </template>
+
+                <!-- 🔷 PDF Button -->
+                <div class="btn-section">
+                    <lightning-button label="Generate PDF" onclick={generatePDF} variant="brand"></lightning-button>
+                </div>
+
+                <!-- 🔷 Footer -->
+                <div class="footer-section">
+                    <p>© 2025 Real Estate Company. All rights reserved.</p>
+                </div>
+            </div>
+        </template>
+
+        <template if:false={unit}>
+            <lightning-spinner alternative-text="Loading..."></lightning-spinner>
+        </template>
+    </lightning-card>
+</template>

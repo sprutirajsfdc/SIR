@@ -1,0 +1,116 @@
+<template>
+  <section class="wrap">
+    <header class="head">
+      <button class={tileBtnClass}
+              onclick={onToggle}
+              aria-expanded={ariaExpanded}
+              aria-controls="details-panel">
+        <span class="tile-title">Details</span>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2"
+                fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+    </header>
+
+    <template if:true={expanded}>
+      <div id="details-panel" class={panelClass} role="region" aria-label="Record details">
+        <template if:true={loading}>
+          <div class="skeleton">
+            <div class="skl-line"></div>
+            <div class="skl-line short"></div>
+            <div class="skl-line"></div>
+          </div>
+        </template>
+
+        <template if:true={ready}>
+          <template if:true={rows.length}>
+            <ul class="kv">
+              <template for:each={rows} for:item="r">
+                <li key={r.key} class="kv-row">
+                  <span class="kv-label" title={r.label}>{r.label}</span>
+
+                  <template if:true={r.isPhone}>
+                    <a class="kv-value link" href={r.telHref}>{r.value}</a>
+                  </template>
+
+                  <template if:true={r.isEmail}>
+                    <a class="kv-value link" href={r.mailHref}>{r.value}</a>
+                  </template>
+
+                  <template if:true={r.isUrl}>
+                    <a class="kv-value link"
+                       href={r.urlHref}
+                       target="_blank"
+                       rel="noopener noreferrer">{r.value}</a>
+                  </template>
+
+                  <template if:true={r.isDate}>
+                    <lightning-formatted-date-time
+                      class="kv-value"
+                      value={r.value}
+                      year="numeric"
+                      month="short"
+                      day="2-digit">
+                    </lightning-formatted-date-time>
+                  </template>
+
+                  <template if:true={r.isDateTime}>
+                    <lightning-formatted-date-time
+                      class="kv-value"
+                      value={r.value}
+                      year="numeric"
+                      month="short"
+                      day="2-digit"
+                      hour="2-digit"
+                      minute="2-digit">
+                    </lightning-formatted-date-time>
+                  </template>
+
+                  <template if:true={r.isCurrency}>
+                    <lightning-formatted-number
+                      class="kv-value"
+                      value={r.value}
+                      format-style="currency"
+                      currency-code={currencyIsoCode}>
+                    </lightning-formatted-number>
+                  </template>
+
+                  <template if:true={r.isPercent}>
+                    <span class="kv-value">{r.value}</span>
+                  </template>
+
+                  <template if:true={r.isNumber}>
+                    <lightning-formatted-number
+                      class="kv-value"
+                      value={r.value}>
+                    </lightning-formatted-number>
+                  </template>
+
+                  <template if:true={r.isBoolean}>
+                    <lightning-formatted-text
+                      class="kv-value"
+                      value={r.value}>
+                    </lightning-formatted-text>
+                  </template>
+
+                  <template if:true={r.isText}>
+                    <span class="kv-value">{r.value}</span>
+                  </template>
+
+                  <template if:true={r.isEmpty}>
+                    <span class="kv-value empty"></span>
+                  </template>
+                </li>
+              </template>
+            </ul>
+          </template>
+
+          <template if:false={rows.length}>
+            <div class="empty-state">No fields to show.</div>
+          </template>
+        </template>
+      </div>
+    </template>
+  </section>
+</template>

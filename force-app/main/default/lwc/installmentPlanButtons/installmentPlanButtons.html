@@ -1,0 +1,183 @@
+<template>
+    <lightning-card >
+        
+            <!-- Buttons in a single row -->
+            <div class="slds-grid slds-wrap slds-gutters">
+                <!-- Standard Installment Plan Button -->
+                <div class="slds-col">
+                    <lightning-button
+                        label="Standard Installment Plan"
+                        variant="brand"
+                        onclick={handleStandardPlan}
+                        class="slds-m-around_x-small"
+                    ></lightning-button>
+                </div>
+
+                <!-- Custom Installment Plan Button -->
+                <div class="slds-col">
+                    <lightning-button
+                        label="Custom Installment Plan"
+                        variant="brand"
+                        onclick={handleCustomPlan}
+                        class="slds-m-around_x-small"
+                    ></lightning-button>
+                </div>
+            </div>
+
+            <!-- Custom Installment Plan Modal -->
+            <template if:true={isCustomModalOpen}>
+                <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                    <div class="slds-modal__container slds-modal_large">
+                        <!-- Modal Header -->
+                        <header class="slds-modal__header">
+                            <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={closeModal}>
+                                <lightning-icon icon-name="utility:close" alternative-text="Close" size="small"></lightning-icon>
+                            </button>
+                            <h2 class="slds-text-heading_medium">Create Custom Installment Plan</h2>
+                        </header>
+        
+                        <!-- Modal Body -->
+                        <div class="slds-modal__content slds-p-around_medium">
+                            <lightning-card>
+                                <div class="slds-p-around_medium">
+                                    <div class="slds-grid slds-wrap slds-gutters">
+                                        <div class="slds-col slds-size_1-of-2 slds-text-align_center">
+                                            <p><b>Payment Number: </b> {paymentName}</p>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-2  slds-text-align_center">
+                                            <p><b>Total Payable Amount: </b> {TotalAmount}</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <br/>
+                                    <template for:each={Installments} for:item="installment" for:index="index">
+                                        <div key={installment.id} class="slds-box slds-m-bottom_medium">
+                                            <div class="slds-grid slds-gutters">
+                                                <!-- Name Input -->
+                                                <div class="slds-col slds-size_1-of-3">
+                                                    <lightning-input 
+                                                        label="Name"
+                                                        type="text"
+                                                        value={installment.name}
+                                                        data-id={installment.id}
+                                                        onchange={handleNameChange}>
+                                                    </lightning-input>
+                                                </div>
+
+                                                <!-- Installment % Input -->
+                                                <div class="slds-col slds-size_1-of-3">
+                                                    <lightning-input 
+                                                        label="Installment %"
+                                                        type="number"
+                                                        value={installment.percent}
+                                                        data-id={installment.id}
+                                                        onchange={handlePercentageChange}>
+                                                    </lightning-input>
+                                                </div>
+
+                                                <!-- Due Date Input -->
+                                                <div class="slds-col slds-size_1-of-3">
+                                                    <lightning-input 
+                                                        label="Due Date"
+                                                        type="date"
+                                                        value={installment.dueDate}
+                                                        data-id={installment.id}
+                                                        onchange={handleDueDateChange}>
+                                                    </lightning-input>
+                                                </div>
+                                            </div>
+                                            <div class="slds-grid slds-gutters">
+                                            </div>
+                                            <div class="slds-m-top_small">
+                                                <button  class="slds-button slds-button_destructive" data-id={installment.id} onclick={removeInstallment} disabled={disableRemoveButton}>  Remove
+                                                </button>
+                                                <button class="slds-button slds-button_neutral" onclick={addInstallment}>Add Installment</button>
+                                            </div>
+                                        </div>
+                                    </template>
+                                    
+                                </div>
+                            </lightning-card>
+                        </div>
+        
+                        <!-- Modal Footer -->
+                        <footer class="slds-modal__footer">
+                            <button class="slds-button slds-button_neutral" onclick={closeModal}>Cancel</button>
+                            <button class="slds-button slds-button_brand" onclick={submitCustomInstallments}>Submit</button>
+                        </footer>
+                    </div>
+                </section>
+                
+            </template>
+
+            <!-- Standard Installment Plan Modal -->
+            <template if:true={isStandardModalOpen}>
+                <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                    <div class="slds-modal__container slds-modal_large">
+                        <!-- Modal Header -->
+                        <header class="slds-modal__header">
+                            <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={closeStandardModal}>
+                                <lightning-icon icon-name="utility:close" alternative-text="Close" size="small"></lightning-icon>
+                            </button>
+                            <h2 class="slds-text-heading_medium">Create Standard Installment Plan</h2>
+                        </header>
+        
+                        <!-- Modal Body -->
+                        <div class="slds-modal__content slds-p-around_medium">
+                            <lightning-card>
+                                <div class="slds-m-around_medium">
+
+                                    
+                                    <div class="slds-grid slds-wrap slds-gutters">
+                                        
+                                        <div class="slds-col slds-size_1-of-5 ">
+                                            <div class="count-box">
+                                                <h2>Booking</h2>
+                                                <p>{booking}</p>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-5 ">
+                                            <div class="count-box">
+                                                <h2>SPA</h2>
+                                                <p>{spa}</p>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-5 ">
+                                            <div class="count-box">
+                                                <h2>6 Months After SPA</h2>
+                                                <p>{sixMonthsAfterSpa}</p>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-5 ">
+                                            <div class="count-box">
+                                                <h2>12 Months After SPA</h2>
+                                                <p>{twelveMonthsAfterSpa}</p>
+                                            </div>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-5 ">
+                                            <div class="count-box">
+                                                <h2>Upon Handover</h2>
+                                                <p>{uponHandover}</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                   
+                                    
+                                </div>
+                            </lightning-card>
+                        </div>
+        
+                        <!-- Modal Footer -->
+                        <footer class="slds-modal__footer">
+                            <button class="slds-button slds-button_neutral" onclick={closeStandardModal}>Cancel</button>
+                            <button class="slds-button slds-button_brand" onclick={submitStandardInstallments}>Submit</button>
+                        </footer>
+                    </div>
+                </section>
+                
+            </template>
+       
+    </lightning-card>
+</template>

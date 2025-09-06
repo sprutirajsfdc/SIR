@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agents_cannot_select_to_check_status_v2</fullName>
+    <active>true</active>
+    <description>https://ksa-sotheby.lightning.force.com//lightning/setup/ObjectManager/01I1t0000004LMW/ValidationRules/03d1t000000vhlEAAQ/view</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status__c, &quot;To Check&quot;),
+  OR(
+    $User.ProfileId = &quot;00e1t000000HkGa&quot;,
+    $User.ProfileId = &quot;00e7T000001A6dg&quot;
+  )
+)</errorConditionFormula>
+    <errorMessage>Agents cannot set inquiry status to check. Please contact your administrator.</errorMessage>
+</ValidationRule>

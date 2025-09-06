@@ -1,0 +1,77 @@
+/* Custom styles for the activity tracking component */
+
+.slds-card__header {
+  background-color: #f4f6f9;
+}
+
+h2 {
+  color: #0070d2;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+h3 {
+  color: #0064a1;
+  font-size: 20px;
+}
+
+p {
+  font-size: 16px;
+  color: #333;
+}
+
+.footer {
+  background-color: #f4f6f9;
+  padding: 10px;
+}
+
+footer a {
+  color: #0070d2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Button Styling */
+lightning-button {
+  margin-top: 10px;
+}
+/* Style to position the image in the top-right corner */
+.top-right-image {
+    position: absolute;
+    top: 10px; /* Adjust the top distance */
+    right: 10px; /* Adjust the right distance */
+    z-index: 1000; /* Ensure the image stays on top of other elements */
+}
+
+.top-right-image img {
+    width: 100px; /* Adjust the size of the image */
+    height: auto;
+}
+.mainclass{
+	padding-left: 10px;
+	font-family: 'Times New Roman', Times, serif;
+	font-weight: bold;
+	color: rgb(40, 149, 6);
+	justify-content: center;
+}
+.change{
+	font-size: 8px;
+}
+.form-grid > .slds-col {
+    margin-bottom: 1rem;
+}
+
+.top-right-image {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 120px;
+}
+
+.custom-footer {
+    background-color: #f3f2f2;
+    font-size: 0.75rem;
+}

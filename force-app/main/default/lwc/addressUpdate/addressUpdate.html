@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Update Address & Geolocation">
+        <div class="slds-p-around_medium">
+            <lightning-input-address
+                address-label="Address"
+                street-label="Street"
+                city-label="City"
+                country-label="Country"
+                province-label="State"
+                postal-code-label="Postal Code"
+                street={address.street}
+                city={address.city}
+                country={address.country}
+                province={address.state}
+                postal-code={address.postalCode}
+                onchange={handleAddressChange}
+                show-address-lookup>
+            </lightning-input-address>
+
+            <lightning-button
+                label="Update Address"
+                variant="brand"
+                class="slds-m-top_medium"
+                onclick={updateAddress}>
+            </lightning-button>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agent_should_fill_the_below_Fields</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISCHANGED(Status__c)&amp;&amp; ISPICKVAL((Status__c), &apos;Instructing&apos;),
+$Profile.Name = &apos;UK Agent&apos;,OR(ISBLANK(TEXT(Tenure__c)),ISBLANK(Annual_Service_Charge__c),ISBLANK(TEXT(Council_Tax__c))))</errorConditionFormula>
+    <errorMessage>When the Status is transferred to &quot;Instructing&quot; then the &quot;Tenure &quot;,&quot;Annual Service Charge&quot; and &quot;Council Tax&quot; is mandatory to fill.</errorMessage>
+</ValidationRule>

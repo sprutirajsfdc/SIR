@@ -1,0 +1,52 @@
+.contact-tile {
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    max-width: 600px;
+    margin: auto;
+    background-color: #ffffff;
+}
+
+.tile-header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2e2e2e;
+}
+
+.contact-photo {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+}
+
+.info-line,
+.detail-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    color: #444;
+}
+
+.info-line strong {
+    margin-right: 0.25rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.icon-left {
+    margin-right: 0.5rem;
+    fill: #0176d3;
+}
+
+.slds-media__body a.slds-text-link {
+    font-weight: 500;
+    color: #0176d3;
+    text-decoration: none;
+}
+
+.slds-media__body a.slds-text-link:hover {
+    text-decoration: underline;
+}

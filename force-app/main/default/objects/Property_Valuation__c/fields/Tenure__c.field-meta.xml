@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tenure__c</fullName>
+    <label>Tenure</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Freehold</fullName>
+                <default>false</default>
+                <label>Freehold</label>
+            </value>
+            <value>
+                <fullName>Leasehold</fullName>
+                <default>false</default>
+                <label>Leasehold</label>
+            </value>
+            <value>
+                <fullName>Share of Freehold</fullName>
+                <default>false</default>
+                <label>Share of Freehold</label>
+            </value>
+            <value>
+                <fullName>Commonhold</fullName>
+                <default>false</default>
+                <label>Commonhold</label>
+            </value>
+            <value>
+                <fullName>Non Traditional</fullName>
+                <default>false</default>
+                <label>Non Traditional</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

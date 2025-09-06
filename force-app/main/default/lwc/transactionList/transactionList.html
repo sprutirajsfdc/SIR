@@ -1,0 +1,248 @@
+<template>
+    <lightning-card title="Transaction List" icon-name="custom:custom63">
+        <div class="slds-p-around_medium">
+            
+                <!-- Button to Create Transaction -->
+                <div style="text-align: end;">
+                    <lightning-button
+                        label="New Transaction"
+                        variant="brand"
+                        onclick={handleTransactionCreation}
+                        class="slds-m-around_x-medium"
+                        icon-name="utility:add"
+                        icon-position="left"
+                    ></lightning-button>
+                </div> 
+           
+            
+        </div>
+
+        <lightning-datatable
+                key-field="Id"
+                data={data}
+                columns={columns}
+                hide-checkbox-column="true"
+                onrowaction={handleRowAction}>
+        </lightning-datatable>
+    </lightning-card>
+
+    <!-- Transaction Modal -->
+    <template if:true={isTransactionModalOpen}>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+        <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container slds-modal_large">
+                
+                <!-- Modal Header -->
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                        title="Close" onclick={closeModal}>
+                        <lightning-icon icon-name="utility:close" alternative-text="Close" size="small"></lightning-icon>
+                    </button>
+                    <h2 class="slds-text-heading_medium">Create Transaction</h2>
+                </header>
+
+                <!-- Modal Body -->
+                <div class="slds-modal__content slds-p-around_medium">
+                    <lightning-card>
+                        <div class="slds-p-around_medium">
+                            <div class="slds-grid slds-wrap slds-gutters">
+                                <!-- Transaction Amount -->
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input 
+                                        label="Transaction Amount"
+                                        placeholder="AED 10000"
+                                        type="number"
+                                        name="amount"
+                                        data-id='amount'
+                                        value={amount}
+                                        onchange={handleInputChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <!-- Transaction Date -->
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input 
+                                        label="Transaction Date"
+                                        type="date"
+                                        name="date"
+                                        data-id='date'
+                                        value={date}
+                                        onchange={handleInputChange}>
+                                    </lightning-input>
+                                </div>
+                            </div>
+
+                            <br/>
+
+                            <div class="slds-grid slds-wrap slds-gutters">
+                                <!-- Transaction Method -->
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-input 
+                                        label="Transaction Method"
+                                        placeholder="e.g. Cash, Cheque, Wire Transfer, etc."
+                                        type="text"
+                                        name="method"
+                                        data-id='method'
+                                        value={method}
+                                        onchange={handleInputChange}>
+                                    </lightning-input>
+                                </div>
+
+                                <!-- Transaction Status -->
+                                <div class="slds-col slds-size_1-of-2">
+                                    <lightning-combobox
+                                        label="Status"
+                                        name="status"
+                                        placeholder="--None--"
+                                        options={StatusOptions}
+                                        data-id='status'
+                                        value={status}
+                                        onchange={handleInputChange}>
+                                    </lightning-combobox>
+                                </div>
+                            </div>
+                        </div>
+                    </lightning-card>
+                </div>
+
+                <!-- Modal Footer -->
+                <footer class="slds-modal__footer slds-text-align_center">
+                    <button class="slds-button slds-button_neutral" onclick={closeModal}>Cancel</button>
+                    <button class="slds-button slds-button_brand" onclick={submitTransaction}>Submit</button>
+                </footer>
+            </div>
+        </section>
+    </template>
+
+    <!-- Transaction Details Modal -->
+    <template if:true={isViewModalOpen}>
+        <div class="slds-backdrop slds-backdrop_open"></div>
+        <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container slds-modal_large">
+                
+                <!-- Modal Header -->
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                        title="Close" onclick={closeDetailsModal}>
+                        <lightning-icon icon-name="utility:close" alternative-text="Close" size="small"></lightning-icon>
+                    </button>
+                    <h2 class="slds-text-heading_medium">Transaction Details</h2>
+                </header>
+
+                <!-- Modal Body -->
+                <div class="slds-modal__content slds-p-around_medium">
+                    <lightning-card>
+                        <div class="slds-p-around_medium">
+                            <lightning-record-edit-form record-id={TransactionRecordId} object-api-name="Transaction__c">
+                            <lightning-messages> </lightning-messages>
+                            
+            
+                            <!-- Start Time, End Time, and Duration Fields -->
+                            <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="Name" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:clock" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Transaction No
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="Transaction_Amount__c" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:clock" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Transaction Amount
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="Transaction_Date__c" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:stopwatch" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Transaction Date
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                
+                            </div>
+            
+                            <!-- Branch, Department, Approved By Manager, and Manager Fields -->
+                            <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="Installment__c" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:location" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Installment Name
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-input-field field-name="Status__c" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:groups" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Status
+                                        </span>
+                                    </lightning-input-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="Transaction_Method__c" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:approval" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Transaction Method 
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                
+                            </div>
+            
+                            <!-- Created Date, Created By, and Last Modified Date Fields -->
+                            <div class="slds-grid slds-gutters slds-m-bottom_medium">
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="CreatedDate" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:date_input" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Created Date
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="CreatedById" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:user" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Created By
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                                <div class="slds-col slds-size_1-of-3">
+                                    <lightning-output-field field-name="LastModifiedDate" class="custom-input">
+                                        <span slot="label">
+                                            <lightning-icon icon-name="utility:date_input" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                                            Last Modified Date
+                                        </span>
+                                    </lightning-output-field>
+                                </div>
+                            </div>
+            
+                            <!-- Action Buttons -->
+                            <!-- <div class="slds-m-top_medium slds-align_absolute-center">
+                                <lightning-button type="submit" label="Save" variant="brand" class="slds-m-right_small"></lightning-button>
+                          
+                            </div> -->
+                        </lightning-record-edit-form>
+                        </div>
+                    </lightning-card>
+
+
+
+                    
+                </div>
+
+                <!-- Modal Footer -->
+                <footer class="slds-modal__footer slds-text-align_center">
+                    <button class="slds-button slds-button_neutral" onclick={closeDetailsModal}>Cancel</button>
+                   
+                </footer>
+            </div>
+        </section>
+    </template>
+</template>

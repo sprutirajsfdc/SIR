@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CIF_Type__c</fullName>
+    <label>CIF Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AGENCY BRIEFING</fullName>
+                <default>false</default>
+                <label>AGENCY BRIEFING</label>
+            </value>
+            <value>
+                <fullName>AGENCY BUYER</fullName>
+                <default>false</default>
+                <label>AGENCY BUYER</label>
+            </value>
+            <value>
+                <fullName>DIRECT BUYER</fullName>
+                <default>false</default>
+                <label>DIRECT BUYER</label>
+            </value>
+            <value>
+                <fullName>CONTACT REQUEST</fullName>
+                <default>false</default>
+                <label>CONTACT REQUEST</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

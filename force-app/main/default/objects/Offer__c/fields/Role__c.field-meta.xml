@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role__c</fullName>
+    <label>Role</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Managed Tenancy</fullName>
+                <default>false</default>
+                <label>Managed Tenancy</label>
+            </value>
+            <value>
+                <fullName>Rent Collection</fullName>
+                <default>false</default>
+                <label>Rent Collection</label>
+            </value>
+            <value>
+                <fullName>Collect First Rent payment</fullName>
+                <default>false</default>
+                <label>Collect First Rent payment</label>
+            </value>
+            <value>
+                <fullName>Collect Rent Up To Date</fullName>
+                <default>false</default>
+                <label>Collect Rent Up To Date</label>
+            </value>
+            <value>
+                <fullName>Letting Only</fullName>
+                <default>false</default>
+                <label>Letting Only</label>
+            </value>
+            <value>
+                <fullName>Introducing Tenant</fullName>
+                <default>false</default>
+                <label>Introducing Tenant</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

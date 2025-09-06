@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Assign Agent to Communities">
+        <div class="slds-p-horizontal_medium">
+            <!-- Picklist to select Type -->
+            <lightning-combobox 
+                label="Select Type" 
+                value={selectedType} 
+                options={typeOptions} 
+                onchange={handleTypeChange} 
+                class="slds-m-bottom_medium">
+            </lightning-combobox>
+            
+            <!-- Button to assign agent -->
+            <template if:true={filteredCommunities}>
+                <lightning-button variant="brand" label="Assign Agent" onclick={handleAssignAgent} class="slds-m-bottom_medium"></lightning-button>
+
+                <!-- Grid Layout for Communities -->
+                <div class="community-grid">
+                    <template for:each={filteredCommunities} for:item="community">
+                        <div key={community.Id} class="community-grid-item">
+                            <lightning-input type="checkbox"
+                                             label={community.Name}
+                                             value={community.Id}
+                                             onchange={handleCheckboxChange}>
+                            </lightning-input>
+                        </div>
+                    </template>
+                </div>
+            </template>
+            
+            <!-- Error handling -->
+            <template if:true={error}>
+                <p>Error loading communities: {error}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

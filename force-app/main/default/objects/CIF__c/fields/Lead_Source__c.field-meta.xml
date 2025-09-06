@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead_Source__c</fullName>
+    <label>Lead Source</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Walkin</fullName>
+                <default>false</default>
+                <label>Walkin</label>
+            </value>
+            <value>
+                <fullName>3rd Party Agency</fullName>
+                <default>false</default>
+                <label>3rd Party Agency</label>
+            </value>
+            <value>
+                <fullName>Developer</fullName>
+                <default>false</default>
+                <label>Developer</label>
+            </value>
+            <value>
+                <fullName>Word of Mouth</fullName>
+                <default>false</default>
+                <label>Word of Mouth</label>
+            </value>
+            <value>
+                <fullName>Google Search</fullName>
+                <default>false</default>
+                <label>Google Search</label>
+            </value>
+            <value>
+                <fullName>Billboard</fullName>
+                <default>false</default>
+                <label>Billboard</label>
+            </value>
+            <value>
+                <fullName>Sales Centre</fullName>
+                <default>false</default>
+                <label>Sales Centre</label>
+            </value>
+            <value>
+                <fullName>Agent Internal Referral</fullName>
+                <default>false</default>
+                <label>Agent Internal Referral</label>
+            </value>
+            <value>
+                <fullName>CCE - Did not probe</fullName>
+                <default>false</default>
+                <label>CCE - Did not probe</label>
+            </value>
+            <value>
+                <fullName>Client doenst want to provide</fullName>
+                <default>false</default>
+                <label>Client doenst want to provide</label>
+            </value>
+            <value>
+                <fullName>Commversion</fullName>
+                <default>false</default>
+                <label>Commversion</label>
+            </value>
+            <value>
+                <fullName>Crimtan</fullName>
+                <default>false</default>
+                <label>Crimtan</label>
+            </value>
+            <value>
+                <fullName>DIFC Office - Walkin</fullName>
+                <default>false</default>
+                <label>DIFC Office - Walkin</label>
+            </value>
+            <value>
+                <fullName>Dubizzle</fullName>
+                <default>false</default>
+                <label>Dubizzle</label>
+            </value>
+            <value>
+                <fullName>Existing Client</fullName>
+                <default>false</default>
+                <label>Existing Client</label>
+            </value>
+            <value>
+                <fullName>External Agent Referral</fullName>
+                <default>false</default>
+                <label>External Agent Referral</label>
+            </value>
+            <value>
+                <fullName>Four Season Sales centre</fullName>
+                <default>false</default>
+                <label>Four Season Sales centre</label>
+            </value>
+            <value>
+                <fullName>Four seasons Retail</fullName>
+                <default>false</default>
+                <label>Four seasons Retail</label>
+            </value>
+            <value>
+                <fullName>GSIR - Edm</fullName>
+                <default>false</default>
+                <label>GSIR - Edm</label>
+            </value>
+            <value>
+                <fullName>GSIR - Events &amp; Road Shows</fullName>
+                <default>false</default>
+                <label>GSIR - Events &amp; Road Shows</label>
+            </value>
+            <value>
+                <fullName>GSIR - Facebook</fullName>
+                <default>false</default>
+                <label>GSIR - Facebook</label>
+            </value>
+            <value>
+                <fullName>GSIR - Instagram</fullName>
+                <default>false</default>
+                <label>GSIR - Instagram</label>
+            </value>
+            <value>
+                <fullName>GSIR - Instapage</fullName>
+                <default>false</default>
+                <label>GSIR - Instapage</label>
+            </value>
+            <value>
+                <fullName>GSIR - LinkedIn</fullName>
+                <default>false</default>
+                <label>GSIR - LinkedIn</label>
+            </value>
+            <value>
+                <fullName>GSIR - Magazine</fullName>
+                <default>false</default>
+                <label>GSIR - Magazine</label>
+            </value>
+            <value>
+                <fullName>GSIR - YouTube</fullName>
+                <default>false</default>
+                <label>GSIR - YouTube</label>
+            </value>
+            <value>
+                <fullName>GulfSIR.com</fullName>
+                <default>false</default>
+                <label>GulfSIR.com</label>
+            </value>
+            <value>
+                <fullName>Gulf SIR Kiosk</fullName>
+                <default>false</default>
+                <label>Gulf SIR Kiosk</label>
+            </value>
+            <value>
+                <fullName>Hash Digital</fullName>
+                <default>false</default>
+                <label>Hash Digital</label>
+            </value>
+            <value>
+                <fullName>Inbound Referral</fullName>
+                <default>false</default>
+                <label>Inbound Referral</label>
+            </value>
+            <value>
+                <fullName>James Edition</fullName>
+                <default>false</default>
+                <label>James Edition</label>
+            </value>
+            <value>
+                <fullName>Lead Farming - External Data</fullName>
+                <default>false</default>
+                <label>Lead Farming - External Data</label>
+            </value>
+            <value>
+                <fullName>Lead Farming - Internal Data</fullName>
+                <default>false</default>
+                <label>Lead Farming - Internal Data</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - AdWords</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - AdWords</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Affiliate</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Affiliate</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Blogs</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Blogs</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - DataSource</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - DataSource</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Edm</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Edm</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Event</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Event</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Lead Farming</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Lead Farming</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Mapto Media</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Mapto Media</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Networking</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Networking</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - PR</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - PR</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Printed Media</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Printed Media</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - PropertyFinder</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - PropertyFinder</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Referral</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Referral</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Signboards</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Signboards</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - SMS Campaign</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - SMS Campaign</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Social Media</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Social Media</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Website Organic</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Website Organic</label>
+            </value>
+            <value>
+                <fullName>Luxuryestate.com</fullName>
+                <default>false</default>
+                <label>Luxuryestate.com</label>
+            </value>
+            <value>
+                <fullName>Mansion Global</fullName>
+                <default>false</default>
+                <label>Mansion Global</label>
+            </value>
+            <value>
+                <fullName>one100palm.com</fullName>
+                <default>false</default>
+                <label>one100palm.com</label>
+            </value>
+            <value>
+                <fullName>Open House</fullName>
+                <default>false</default>
+                <label>Open House</label>
+            </value>
+            <value>
+                <fullName>Outbound Referral</fullName>
+                <default>false</default>
+                <label>Outbound Referral</label>
+            </value>
+            <value>
+                <fullName>Personal</fullName>
+                <default>false</default>
+                <label>Personal</label>
+            </value>
+            <value>
+                <fullName>Propertyfinder.ae</fullName>
+                <default>false</default>
+                <label>Propertyfinder.ae</label>
+            </value>
+            <value>
+                <fullName>Propertywifi.com</fullName>
+                <default>false</default>
+                <label>Propertywifi.com</label>
+            </value>
+            <value>
+                <fullName>Rera App</fullName>
+                <default>false</default>
+                <label>Rera App</label>
+            </value>
+            <value>
+                <fullName>Rezora.com</fullName>
+                <default>false</default>
+                <label>Rezora.com</label>
+            </value>
+            <value>
+                <fullName>Rightmove</fullName>
+                <default>false</default>
+                <label>Rightmove</label>
+            </value>
+            <value>
+                <fullName>Signboard</fullName>
+                <default>false</default>
+                <label>Signboard</label>
+            </value>
+            <value>
+                <fullName>SIR.com</fullName>
+                <default>false</default>
+                <label>SIR.com</label>
+            </value>
+            <value>
+                <fullName>Sotheby&apos;s Catalogue</fullName>
+                <default>false</default>
+                <label>Sotheby&apos;s Catalogue</label>
+            </value>
+            <value>
+                <fullName>Zoopla</fullName>
+                <default>false</default>
+                <label>Zoopla</label>
+            </value>
+            <value>
+                <fullName>LSIR - EDM</fullName>
+                <default>false</default>
+                <label>LSIR - EDM</label>
+            </value>
+            <value>
+                <fullName>Properstar</fullName>
+                <default>false</default>
+                <label>Properstar</label>
+            </value>
+            <value>
+                <fullName>RE Talk Mena</fullName>
+                <default>false</default>
+                <label>RE Talk Mena</label>
+            </value>
+            <value>
+                <fullName>FT Property Listings</fullName>
+                <default>false</default>
+                <label>FT Property Listings</label>
+            </value>
+            <value>
+                <fullName>Agent to Agent deal</fullName>
+                <default>false</default>
+                <label>Agent to Agent deal</label>
+            </value>
+            <value>
+                <fullName>PropGoLuxury</fullName>
+                <default>false</default>
+                <label>PropGoLuxury</label>
+            </value>
+            <value>
+                <fullName>Greens Office - Walk in</fullName>
+                <default>false</default>
+                <label>Greens Office - Walk in</label>
+            </value>
+            <value>
+                <fullName>Internal New Data</fullName>
+                <default>false</default>
+                <label>Internal New Data</label>
+            </value>
+            <value>
+                <fullName>ActivePipe</fullName>
+                <default>false</default>
+                <label>ActivePipe</label>
+            </value>
+            <value>
+                <fullName>Propertyfinder.ae - EDM</fullName>
+                <default>false</default>
+                <label>Propertyfinder.ae - EDM</label>
+            </value>
+            <value>
+                <fullName>Zoom Property</fullName>
+                <default>false</default>
+                <label>Zoom Property</label>
+            </value>
+            <value>
+                <fullName>Atlantis the Royal - Sales Suite</fullName>
+                <default>false</default>
+                <label>Atlantis the Royal - Sales Suite</label>
+            </value>
+            <value>
+                <fullName>Atlantis the Royal - Landline</fullName>
+                <default>false</default>
+                <label>Atlantis the Royal - Landline</label>
+            </value>
+            <value>
+                <fullName>ICD Referral</fullName>
+                <default>false</default>
+                <label>ICD Referral</label>
+            </value>
+            <value>
+                <fullName>Atlantis the Royal - Website</fullName>
+                <default>false</default>
+                <label>Atlantis the Royal - Website</label>
+            </value>
+            <value>
+                <fullName>Nakheel Center</fullName>
+                <default>false</default>
+                <label>Nakheel Center</label>
+            </value>
+            <value>
+                <fullName>luxhabitat.ae - Chat</fullName>
+                <default>false</default>
+                <label>luxhabitat.ae - Chat</label>
+            </value>
+            <value>
+                <fullName>MediaVantage ATR</fullName>
+                <default>false</default>
+                <label>MediaVantage ATR</label>
+            </value>
+            <value>
+                <fullName>Xentrix ATR</fullName>
+                <default>false</default>
+                <label>Xentrix ATR</label>
+            </value>
+            <value>
+                <fullName>Mr. C Kiosk</fullName>
+                <default>false</default>
+                <label>Mr. C Kiosk</label>
+            </value>
+            <value>
+                <fullName>One &amp; Only Sales Center</fullName>
+                <default>false</default>
+                <label>One &amp; Only Sales Center</label>
+            </value>
+            <value>
+                <fullName>One &amp; Only Royal Mirage Retail</fullName>
+                <default>false</default>
+                <label>One &amp; Only Royal Mirage Retail</label>
+            </value>
+            <value>
+                <fullName>Ithra Dubai</fullName>
+                <default>false</default>
+                <label>Ithra Dubai</label>
+            </value>
+            <value>
+                <fullName>ALTA Website</fullName>
+                <default>false</default>
+                <label>ALTA Website</label>
+            </value>
+            <value>
+                <fullName>ALTA - Mr. C Website</fullName>
+                <default>false</default>
+                <label>ALTA - Mr. C Website</label>
+            </value>
+            <value>
+                <fullName>ALTA - Mr. C App</fullName>
+                <default>false</default>
+                <label>ALTA - Mr. C App</label>
+            </value>
+            <value>
+                <fullName>Kerzner</fullName>
+                <default>false</default>
+                <label>Kerzner</label>
+            </value>
+            <value>
+                <fullName>1 Residences - Sales Centre</fullName>
+                <default>false</default>
+                <label>1 Residences - Sales Centre</label>
+            </value>
+            <value>
+                <fullName>Wasl Developer</fullName>
+                <default>false</default>
+                <label>Wasl Developer</label>
+            </value>
+            <value>
+                <fullName>OneandOnlyOneZaabeel Website</fullName>
+                <default>false</default>
+                <label>OneandOnlyOneZaabeel Website</label>
+            </value>
+            <value>
+                <fullName>Propertyfinder - Offplan</fullName>
+                <default>false</default>
+                <label>Propertyfinder - Offplan</label>
+            </value>
+            <value>
+                <fullName>1 Residences PC</fullName>
+                <default>false</default>
+                <label>1 Residences PC</label>
+            </value>
+            <value>
+                <fullName>OZ Residences PC</fullName>
+                <default>false</default>
+                <label>OZ Residences PC</label>
+            </value>
+            <value>
+                <fullName>OO Private Homes PC</fullName>
+                <default>false</default>
+                <label>OO Private Homes PC</label>
+            </value>
+            <value>
+                <fullName>SignifiMedia PC</fullName>
+                <default>false</default>
+                <label>SignifiMedia PC</label>
+            </value>
+            <value>
+                <fullName>Criteo PC</fullName>
+                <default>false</default>
+                <label>Criteo PC</label>
+            </value>
+            <value>
+                <fullName>One Zaabeel One&amp;Only Youtube</fullName>
+                <default>false</default>
+                <label>One Zaabeel One&amp;Only Youtube</label>
+            </value>
+            <value>
+                <fullName>SMS Marketing - 1 Residences</fullName>
+                <default>false</default>
+                <label>SMS Marketing - 1 Residences</label>
+            </value>
+            <value>
+                <fullName>Tiktok Marketing - 1 Residences</fullName>
+                <default>false</default>
+                <label>Tiktok Marketing - 1 Residences</label>
+            </value>
+            <value>
+                <fullName>Seaside Hills PC</fullName>
+                <default>false</default>
+                <label>Seaside Hills PC</label>
+            </value>
+            <value>
+                <fullName>Yandex Direct Campaign</fullName>
+                <default>false</default>
+                <label>Yandex Direct Campaign</label>
+            </value>
+            <value>
+                <fullName>Krisha.Kz Portal</fullName>
+                <default>false</default>
+                <label>Krisha.Kz Portal</label>
+            </value>
+            <value>
+                <fullName>Journal Organic</fullName>
+                <default>false</default>
+                <label>Journal Organic</label>
+            </value>
+            <value>
+                <fullName>Al Zorah WA Marketing</fullName>
+                <default>false</default>
+                <label>Al Zorah WA Marketing</label>
+            </value>
+            <value>
+                <fullName>Le Figaro</fullName>
+                <default>false</default>
+                <label>Le Figaro</label>
+            </value>
+            <value>
+                <fullName>1 Residences East Tower</fullName>
+                <default>false</default>
+                <label>1 Residences East Tower</label>
+            </value>
+            <value>
+                <fullName>Gulfnews</fullName>
+                <default>false</default>
+                <label>Gulfnews</label>
+            </value>
+            <value>
+                <fullName>ListGlobally</fullName>
+                <default>false</default>
+                <label>ListGlobally</label>
+            </value>
+            <value>
+                <fullName>Facebook Ads</fullName>
+                <default>false</default>
+                <label>Facebook Ads</label>
+            </value>
+            <value>
+                <fullName>Instagram Ads</fullName>
+                <default>false</default>
+                <label>Instagram Ads</label>
+            </value>
+            <value>
+                <fullName>Linkedin Ads</fullName>
+                <default>false</default>
+                <label>Linkedin Ads</label>
+            </value>
+            <value>
+                <fullName>Google Ads</fullName>
+                <default>false</default>
+                <label>Google Ads</label>
+            </value>
+            <value>
+                <fullName>Canal Front Residences -Sales Center</fullName>
+                <default>false</default>
+                <label>Canal Front Residences -Sales Center</label>
+            </value>
+            <value>
+                <fullName>Canal Front Residences - WhatsApp Agency Group</fullName>
+                <default>false</default>
+                <label>Canal Front Residences - WhatsApp Agency Group</label>
+            </value>
+            <value>
+                <fullName>Google AdWords</fullName>
+                <default>false</default>
+                <label>Google AdWords</label>
+            </value>
+            <value>
+                <fullName>Arts Night 2024</fullName>
+                <default>false</default>
+                <label>Arts Night 2024</label>
+            </value>
+            <value>
+                <fullName>F1 Jeddah 2024</fullName>
+                <default>false</default>
+                <label>F1 Jeddah 2024</label>
+            </value>
+            <value>
+                <fullName>Solidere Newsletter</fullName>
+                <default>false</default>
+                <label>Solidere Newsletter</label>
+            </value>
+            <value>
+                <fullName>Harrods stand</fullName>
+                <default>false</default>
+                <label>Harrods stand</label>
+            </value>
+            <value>
+                <fullName>Cityscape Riyadh 2024</fullName>
+                <default>false</default>
+                <label>Cityscape Riyadh 2024</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

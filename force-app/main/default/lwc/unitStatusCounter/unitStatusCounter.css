@@ -1,0 +1,30 @@
+.status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 1rem;
+  }
+  
+  .status-box {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .status-box.sold {
+    background-color: #e74c3c;
+  }
+  
+  .status-box.available {
+    background-color: #27ae60;
+  }
+  
+  .status-box.hold {
+    background-color: #f39c12;
+  }
+  
+  .status-box.total {
+    background-color: #035b32;
+  }

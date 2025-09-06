@@ -1,0 +1,101 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 05-02-2025
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+  <lightning-card title="Listing Information">
+    <template if:true={listingData}>
+      <div class="listing-card">
+        <!-- Thumbnail Image -->
+        <template if:true={thumbnailUrl}>
+          <img src={thumbnailUrl} alt="Listing Thumbnail" class="thumbnail" onclick={openModal}/>
+        </template>
+
+        <!-- Listing Info -->
+        <div class="listing-info">
+          <!-- Price -->
+          <template if:true={listingData.fields.os_ListingPrice_pb__c}>
+            <h2>{listingData.fields.os_ListingPrice_pb__c.displayValue}</h2>
+          </template>
+
+          <!-- Address with Icon -->
+          <template if:true={listingData.fields.Listing_Address__c}>
+            <p class="highlight-line">
+              <lightning-icon
+                icon-name="utility:location"
+                size="x-small"
+                class="slds-icon-text-default icon-pad"
+              ></lightning-icon>
+              <strong>{listingData.fields.Listing_Address__c.value}</strong>
+            </p>
+          </template>
+
+          <!-- Beds & Baths -->
+          <p>
+            <template if:true={listingData.fields.Bedrooms__c}>
+              🛏️{listingData.fields.Bedrooms__c.value} Beds
+            </template>
+            •
+            <template if:true={listingData.fields.Bathrooms__c}>
+              🛁{listingData.fields.Bathrooms__c.value} Baths
+            </template>
+          </p>
+
+          <!-- Amenities -->
+          <template if:true={listingData.fields.Private_Amenities__c}>
+            <p>Amenities: {listingData.fields.Private_Amenities__c.value}</p>
+          </template>
+
+          <!-- Agent Name with Icon -->
+          <template if:true={listingData.fields.os_ListingAgentName__c}>
+            <p class="highlight-line">
+              <lightning-icon
+                icon-name="standard:user"
+                size="x-small"
+                class="slds-icon-text-default icon-pad"
+              ></lightning-icon>
+              <strong>{listingData.fields.os_ListingAgentName__c.value}</strong>
+            </p>
+          </template>
+        </div>
+      </div>
+    </template>
+
+    <!-- Error Message -->
+    <template if:true={error}>
+      <p class="slds-text-color_error">Error: {error}</p>
+    </template>
+ <!-- Modal Section -->
+<template if:true={isModalOpen}>
+  <section role="dialog" class="slds-modal slds-fade-in-open image-preview-modal">
+    <div class="slds-modal__container">
+      <header class="slds-modal__header">
+        <h2 class="slds-modal__title">Listing Image Gallery</h2>
+        <button class="slds-button slds-modal__close" onclick={closeModal}>×</button>
+      </header>
+
+      <div class="slds-modal__content slds-p-around_medium">
+        <template if:true={imageUrls}>
+          <div class="carousel-container">
+            <button class="carousel-arrow left" onclick={showPreviousImage}>‹</button>
+
+            <img src={currentImageUrl} class="carousel-image" alt="Listing Image" />
+
+            <button class="carousel-arrow right" onclick={showNextImage}>›</button>
+          </div>
+        </template>
+        <template if:true={error}>
+          <p class="slds-text-color_error">{error}</p>
+        </template>
+      </div>
+    </div>
+  </section>
+  <div class="slds-backdrop slds-backdrop_open"></div>
+</template>
+
+
+  </lightning-card>
+</template>

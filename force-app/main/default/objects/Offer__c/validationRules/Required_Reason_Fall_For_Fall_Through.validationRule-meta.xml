@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Required_Reason_Fall_For_Fall_Through</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+TEXT(Status__c ) = &apos;Fall Through&apos;,
+ISCHANGED(Status__c),
+ISBLANK(TEXT( Reason_for_Fall_Through__c ))
+)</errorConditionFormula>
+    <errorMessage>Reason For Fall Through Should Be Required Before Changing Staus to Fall Through.</errorMessage>
+</ValidationRule>

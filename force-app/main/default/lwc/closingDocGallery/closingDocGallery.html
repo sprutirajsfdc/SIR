@@ -1,0 +1,47 @@
+<template>
+    <lightning-card title="File Upload">
+        <template if:true={recordId}>
+            <div class="slds-p-around_medium">
+                <lightning-input 
+                    type="file" 
+                    label="Upload Files" 
+                    accept=".pdf, .doc, .docx, .jpg, .jpeg, .png" 
+                    multiple 
+                    onchange={handleFileChange}>
+                </lightning-input>
+
+                <template if:true={images.length}>
+                    <div class="slds-grid slds-wrap slds-m-top_small" style="gap: 1rem;" ondragover={allowDrop}>
+                        <template for:each={images} for:item="image" for:index="index">
+                            <div key={image.id}
+                                class="slds-col slds-size_1-of-6"
+                                draggable="true"
+                                data-index={index}
+                                ondragstart={handleDragStart}
+                                ondrop={handleDrop}
+                                style="border: 1px solid #ccc; border-radius: 0.5rem; padding: 1rem; background: #f9f9f9;">
+                                
+                                <lightning-icon 
+                                    icon-name="doctype:attachment" 
+                                    alternative-text="File" 
+                                    size="medium"
+                                    class="slds-m-bottom_small">
+                                </lightning-icon>
+
+                                <p class="slds-truncate" title={image.name}>
+                                    {image.serialNumber}. {image.name}
+                                </p>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </div>
+        </template>
+
+        <template if:false={recordId}>
+            <p class="slds-text-color_error slds-p-around_medium">
+                ⚠️ Error: Record ID is missing. Please use this component inside a record page.
+            </p>
+        </template>
+    </lightning-card>
+</template>

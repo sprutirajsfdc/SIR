@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inquiry_ID__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(Region__c, 
+    &quot;Dubai&quot;, &quot;DU-&quot;, 
+    &quot;UK&quot;, &quot;UK-&quot;, 
+    &quot;Saudi Arabia&quot;, &quot;KSA-&quot;, 
+    &quot;Other&quot;, &quot;OTH-&quot;, 
+    &quot;UNKNOWN-&quot;
+) &amp; Name</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Inquiry ID</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

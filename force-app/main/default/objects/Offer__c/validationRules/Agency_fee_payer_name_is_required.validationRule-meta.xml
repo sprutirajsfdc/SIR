@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agency_fee_payer_name_is_required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL( Agency_Fee_Payer__c , &apos;Third Party Agency&apos;) ,ISBLANK( Name_of_the_Agency_Fee_Payer__c ))</errorConditionFormula>
+    <errorMessage>If Agency Fee Payer is selected as &apos;Third Party Agency&apos;, you must fill in name of the fees payer here.</errorMessage>
+</ValidationRule>

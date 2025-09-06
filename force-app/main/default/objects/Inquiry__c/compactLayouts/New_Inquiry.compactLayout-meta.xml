@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Inquiry</fullName>
+    <fields>Inquiry_Number__c</fields>
+    <fields>Lead_Source__c</fields>
+    <fields>Community_Propertyfinder__c</fields>
+    <fields>Sub_Community_Propertyfinder__c</fields>
+    <fields>Contact__c</fields>
+    <fields>Project__c</fields>
+    <fields>Initial_Inquiry_Listing__c</fields>
+    <label>New Inquiry</label>
+</CompactLayout>

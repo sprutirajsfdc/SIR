@@ -1,0 +1,132 @@
+/* Main card layout */
+.listing-card {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Image Styling */
+.thumbnail {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Info section */
+.listing-info {
+    flex: 1;
+    font-family: "Salesforce Sans", Arial, sans-serif;
+}
+
+/* Headline price */
+.listing-info h2 {
+    font-size: 1.75rem;
+    color: #0070d2;
+    margin: 0 0 0.5rem 0;
+}
+
+/* Paragraphs and text */
+.listing-info p {
+    font-size: 0.95rem;
+    color: #333;
+    margin: 0.25rem 0;
+    line-height: 1.4;
+}
+
+/* Error styling */
+.slds-text-color_error {
+    color: #c23934;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+.listing-card {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.thumbnail {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.listing-info {
+    flex: 1;
+    font-family: "Salesforce Sans", Arial, sans-serif;
+}
+
+.listing-info h2 {
+    font-size: 1.75rem;
+    color: #0070d2;
+    margin: 0 0 0.5rem 0;
+}
+
+.listing-info p {
+    font-size: 0.95rem;
+    color: #333;
+    margin: 0.25rem 0;
+    line-height: 1.4;
+}
+
+/* Highlighted lines (address, agent) */
+.highlight-line {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+/* Icon spacing */
+.icon-pad {
+    margin-right: 0.4rem;
+}
+.carousel-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-image {
+  max-width: 100%;
+  max-height: 70vh;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-arrow {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #333;
+  z-index: 10;
+}
+
+.carousel-arrow.left {
+  left: 10px;
+}
+
+.carousel-arrow.right {
+  right: 10px;
+}

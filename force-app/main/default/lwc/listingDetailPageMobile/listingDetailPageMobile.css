@@ -1,0 +1,147 @@
+:host {
+  color-scheme: light;
+
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --fg: #0f172a;                       
+  --muted: #64748b;                    
+  --card: rgba(255, 255, 255, 0.92);   
+  --shadow: 0 6px 22px rgba(2, 6, 23, 0.08);
+  --radius: 14px;
+  --blue: #0c2340;                     
+  --blue-border: rgba(12, 35, 64, 0.28); 
+  --border: var(--blue-border);
+
+  display: block;
+  color: var(--fg);
+  font-family: var(--font);
+}
+
+.wrap { padding: 8px; background: transparent; }
+
+.head { margin: 0 0 10px 0; padding: 0; position: relative; }
+.head::before, .head::after { display: none !important; } 
+
+.tile-btn {
+  position: relative;                
+  width: 100%;
+  display: flex;
+  justify-content: center;           
+  align-items: center;
+
+  padding: 12px 44px 12px 14px;      
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);   
+  background: var(--card);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px) saturate(1.05);
+  -webkit-backdrop-filter: blur(10px) saturate(1.05);
+
+  cursor: pointer;
+  transition: transform 140ms ease, background-color 140ms ease,
+              border-color 140ms ease, box-shadow 140ms ease;
+}
+.tile-btn:hover   { transform: translateY(-1px); }
+.tile-btn:active  { transform: translateY(0); }
+.tile-btn:focus-visible { outline: 2px solid rgba(59,130,246,0.5); outline-offset: 2px; }
+
+.tile-title {
+  width: 100%;
+  text-align: center;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--blue);                
+}
+
+.tile-btn .chev {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--blue);
+  opacity: 0.95;
+  transition: transform 180ms ease;
+}
+.tile-btn.expanded {
+  border-color: rgba(12, 35, 64, 0.38);
+  box-shadow: 0 8px 24px rgba(12, 35, 64, 0.12);
+}
+.tile-btn.expanded .chev { transform: translateY(-50%) rotate(180deg); }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.card.compact { padding: 8px 10px; }
+
+.panel {
+  background: var(--card) !important;
+  border: 1px solid var(--border) !important;
+  border-top: 0 !important;          
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px) saturate(1.05);
+  -webkit-backdrop-filter: blur(10px) saturate(1.05);
+  animation: drop-in 200ms ease-out;
+}
+@keyframes drop-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.kv {
+  margin: 0; padding: 0; list-style: none;
+  display: grid; grid-template-columns: 1fr;
+  row-gap: 6px; 
+}
+.kv-row {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  align-items: center;
+}
+.kv-label {
+  font-size: 11px; line-height: 1.2;
+  color: var(--muted) !important;
+  padding-right: 8px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.kv-value {
+  font-size: 13px; line-height: 1.25;
+  color: var(--fg) !important;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.kv-value.link { text-decoration: none; }
+.kv-value.link:hover, .kv-value.link:focus-visible { text-decoration: underline; }
+.kv-value.empty { color: #94a3b8; }
+
+.empty-state { text-align: center; padding: 12px; color: var(--muted); font-size: 12px; }
+.skeleton { padding: 6px 2px; }
+.skl-line {
+  height: 10px; margin: 8px 0; border-radius: 6px;
+  background: linear-gradient(90deg, #f1f5f9, #e2e8f0, #f1f5f9);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+.skl-line.short { width: 60%; }
+@keyframes shimmer { 0% { background-position: -200px 0; } 100% { background-position: 200px 0; } }
+
+@media (max-width: 380px) {
+  .tile-btn { padding: 10px 40px 10px 12px; }
+  .card.compact { padding: 6px 8px; }
+  .kv-row { grid-template-columns: 46% 54%; }
+  .kv-label { font-size: 10.5px; }
+  .kv-value { font-size: 12.5px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :host { --fg: #0f172a !important; --muted: #64748b !important; }
+  .tile-btn, .panel, .card {
+    background: rgba(255,255,255,0.94) !important;
+    border-color: var(--blue-border) !important;
+  }
+}
+
+.panel.micro { padding: 6px 8px; }
+.panel.micro .kv { row-gap: 4px; }
+.panel.micro .kv-label { font-size: 10px; }
+.panel.micro .kv-value { font-size: 12px; }

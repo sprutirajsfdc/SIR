@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New</fullName>
+    <fields>Listing_Reference_Number__c</fields>
+    <fields>Listing__c</fields>
+    <fields>Content_Request_Form_Number__c</fields>
+    <label>New</label>
+</CompactLayout>

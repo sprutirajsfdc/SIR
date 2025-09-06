@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Outside_Space__c</fullName>
+    <label>Outside Space</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Balcony</fullName>
+                <default>false</default>
+                <label>Balcony</label>
+            </value>
+            <value>
+                <fullName>Terrace</fullName>
+                <default>false</default>
+                <label>Terrace</label>
+            </value>
+            <value>
+                <fullName>Courtyard Garden</fullName>
+                <default>false</default>
+                <label>Courtyard Garden</label>
+            </value>
+            <value>
+                <fullName>Roof Terrace</fullName>
+                <default>false</default>
+                <label>Roof Terrace</label>
+            </value>
+            <value>
+                <fullName>Private Garden</fullName>
+                <default>false</default>
+                <label>Private Garden</label>
+            </value>
+            <value>
+                <fullName>Extensive Grounds</fullName>
+                <default>false</default>
+                <label>Extensive Grounds</label>
+            </value>
+            <value>
+                <fullName>Access to Communal Gardens</fullName>
+                <default>false</default>
+                <label>Access to Communal Gardens</label>
+            </value>
+            <value>
+                <fullName>Outdoor Swimming Pool</fullName>
+                <default>false</default>
+                <label>Outdoor Swimming Pool</label>
+            </value>
+            <value>
+                <fullName>Tennis Court</fullName>
+                <default>false</default>
+                <label>Tennis Court</label>
+            </value>
+            <value>
+                <fullName>Outbuildings</fullName>
+                <default>false</default>
+                <label>Outbuildings</label>
+            </value>
+            <value>
+                <fullName>Stables</fullName>
+                <default>false</default>
+                <label>Stables</label>
+            </value>
+            <value>
+                <fullName>Paddocks</fullName>
+                <default>false</default>
+                <label>Paddocks</label>
+            </value>
+            <value>
+                <fullName>Lake</fullName>
+                <default>false</default>
+                <label>Lake</label>
+            </value>
+            <value>
+                <fullName>River</fullName>
+                <default>false</default>
+                <label>River</label>
+            </value>
+            <value>
+                <fullName>Helipad</fullName>
+                <default>false</default>
+                <label>Helipad</label>
+            </value>
+            <value>
+                <fullName>Cottages</fullName>
+                <default>false</default>
+                <label>Cottages</label>
+            </value>
+            <value>
+                <fullName>Hunting Rights</fullName>
+                <default>false</default>
+                <label>Hunting Rights</label>
+            </value>
+            <value>
+                <fullName>Fishing Rights</fullName>
+                <default>false</default>
+                <label>Fishing Rights</label>
+            </value>
+            <value>
+                <fullName>Private Golf Course</fullName>
+                <default>false</default>
+                <label>Private Golf Course</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

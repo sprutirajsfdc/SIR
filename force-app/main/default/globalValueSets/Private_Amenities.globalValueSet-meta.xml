@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>24 Hour porter</fullName>
+        <default>false</default>
+        <label>24 Hour porter</label>
+    </customValue>
+    <customValue>
+        <fullName>6-8 cars off-street parking</fullName>
+        <default>false</default>
+        <label>6-8 cars off-street parking</label>
+    </customValue>
+    <customValue>
+        <fullName>AC</fullName>
+        <default>false</default>
+        <label>AC</label>
+    </customValue>
+    <customValue>
+        <fullName>Acreage</fullName>
+        <default>false</default>
+        <label>Acreage</label>
+    </customValue>
+    <customValue>
+        <fullName>Balcony</fullName>
+        <default>false</default>
+        <label>Balcony</label>
+    </customValue>
+    <customValue>
+        <fullName>Bar</fullName>
+        <default>false</default>
+        <label>Bar</label>
+    </customValue>
+    <customValue>
+        <fullName>Built in Kitchen Appliances</fullName>
+        <default>false</default>
+        <label>Built in Kitchen Appliances</label>
+    </customValue>
+    <customValue>
+        <fullName>Built in Wardrobes</fullName>
+        <default>false</default>
+        <label>Built in Wardrobes</label>
+    </customValue>
+    <customValue>
+        <fullName>CCTV</fullName>
+        <default>false</default>
+        <label>CCTV</label>
+    </customValue>
+    <customValue>
+        <fullName>Central A/C &amp; Heating</fullName>
+        <default>false</default>
+        <label>Central A/C &amp; Heating</label>
+    </customValue>
+    <customValue>
+        <fullName>Communal Garden</fullName>
+        <default>false</default>
+        <label>Communal Garden</label>
+    </customValue>
+    <customValue>
+        <fullName>Concierge Service</fullName>
+        <default>false</default>
+        <label>Concierge Service</label>
+    </customValue>
+    <customValue>
+        <fullName>Conservatory</fullName>
+        <default>false</default>
+        <label>Conservatory</label>
+    </customValue>
+    <customValue>
+        <fullName>Covered Parking</fullName>
+        <default>false</default>
+        <label>Covered Parking</label>
+    </customValue>
+    <customValue>
+        <fullName>Dated and Development</fullName>
+        <default>false</default>
+        <label>Dated and Development</label>
+    </customValue>
+    <customValue>
+        <fullName>Direct views over Hyde Park</fullName>
+        <default>false</default>
+        <label>Direct views over Hyde Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Driver&apos;s Room</fullName>
+        <default>false</default>
+        <label>Driver&apos;s Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Excellent Condition</fullName>
+        <default>false</default>
+        <label>Excellent Condition</label>
+    </customValue>
+    <customValue>
+        <fullName>Fireplace</fullName>
+        <default>false</default>
+        <label>Fireplace</label>
+    </customValue>
+    <customValue>
+        <fullName>Garage</fullName>
+        <default>false</default>
+        <label>Garage</label>
+    </customValue>
+    <customValue>
+        <fullName>Garden</fullName>
+        <default>false</default>
+        <label>Garden</label>
+    </customValue>
+    <customValue>
+        <fullName>Georgian Architecture</fullName>
+        <default>false</default>
+        <label>Georgian Architecture</label>
+    </customValue>
+    <customValue>
+        <fullName>Golf Greens</fullName>
+        <default>false</default>
+        <label>Golf Greens</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Hall</fullName>
+        <default>false</default>
+        <label>Grand Hall</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Staircase</fullName>
+        <default>false</default>
+        <label>Grand Staircase</label>
+    </customValue>
+    <customValue>
+        <fullName>High Ceilings</fullName>
+        <default>false</default>
+        <label>High Ceilings</label>
+    </customValue>
+    <customValue>
+        <fullName>Home Theatre</fullName>
+        <default>false</default>
+        <label>Home Theatre</label>
+    </customValue>
+    <customValue>
+        <fullName>Lateral apartment</fullName>
+        <default>false</default>
+        <label>Lateral apartment</label>
+    </customValue>
+    <customValue>
+        <fullName>Library</fullName>
+        <default>false</default>
+        <label>Library</label>
+    </customValue>
+    <customValue>
+        <fullName>Lift</fullName>
+        <default>false</default>
+        <label>Lift</label>
+    </customValue>
+    <customValue>
+        <fullName>Listed Building</fullName>
+        <default>false</default>
+        <label>Listed Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Maid Service</fullName>
+        <default>false</default>
+        <label>Maid Service</label>
+    </customValue>
+    <customValue>
+        <fullName>Maids Room</fullName>
+        <default>false</default>
+        <label>Maids Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Marble Finishings</fullName>
+        <default>false</default>
+        <label>Marble Finishings</label>
+    </customValue>
+    <customValue>
+        <fullName>Massive Rooms</fullName>
+        <default>false</default>
+        <label>Massive Rooms</label>
+    </customValue>
+    <customValue>
+        <fullName>Modern Finishings</fullName>
+        <default>false</default>
+        <label>Modern Finishings</label>
+    </customValue>
+    <customValue>
+        <fullName>Original Period Features</fullName>
+        <default>false</default>
+        <label>Original Period Features</label>
+    </customValue>
+    <customValue>
+        <fullName>Parking</fullName>
+        <default>false</default>
+        <label>Parking</label>
+    </customValue>
+    <customValue>
+        <fullName>Patio</fullName>
+        <default>false</default>
+        <label>Patio</label>
+    </customValue>
+    <customValue>
+        <fullName>Pets Allowed</fullName>
+        <default>false</default>
+        <label>Pets Allowed</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Garden</fullName>
+        <default>false</default>
+        <label>Private Garden</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Gym</fullName>
+        <default>false</default>
+        <label>Private Gym</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Jacuzzi</fullName>
+        <default>false</default>
+        <label>Private Jacuzzi</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Pool</fullName>
+        <default>false</default>
+        <label>Private Pool</label>
+    </customValue>
+    <customValue>
+        <fullName>Security</fullName>
+        <default>false</default>
+        <label>Security</label>
+    </customValue>
+    <customValue>
+        <fullName>Shared Gym</fullName>
+        <default>false</default>
+        <label>Shared Gym</label>
+    </customValue>
+    <customValue>
+        <fullName>Shared Pool</fullName>
+        <default>false</default>
+        <label>Shared Pool</label>
+    </customValue>
+    <customValue>
+        <fullName>Shared Spa</fullName>
+        <default>false</default>
+        <label>Shared Spa</label>
+    </customValue>
+    <customValue>
+        <fullName>Share of freehold</fullName>
+        <default>false</default>
+        <label>Share of freehold</label>
+    </customValue>
+    <customValue>
+        <fullName>Stables</fullName>
+        <default>false</default>
+        <label>Stables</label>
+    </customValue>
+    <customValue>
+        <fullName>Study</fullName>
+        <default>false</default>
+        <label>Study</label>
+    </customValue>
+    <customValue>
+        <fullName>Tennis Court</fullName>
+        <default>false</default>
+        <label>Tennis Court</label>
+    </customValue>
+    <customValue>
+        <fullName>Terrace</fullName>
+        <default>false</default>
+        <label>Terrace</label>
+    </customValue>
+    <customValue>
+        <fullName>Underfloor Heating</fullName>
+        <default>false</default>
+        <label>Underfloor Heating</label>
+    </customValue>
+    <customValue>
+        <fullName>Utility Room</fullName>
+        <default>false</default>
+        <label>Utility Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Victorian Architecture</fullName>
+        <default>false</default>
+        <label>Victorian Architecture</label>
+    </customValue>
+    <customValue>
+        <fullName>View of Landmark</fullName>
+        <default>false</default>
+        <label>View of Landmark</label>
+    </customValue>
+    <customValue>
+        <fullName>View of Water</fullName>
+        <default>false</default>
+        <label>View of Water</label>
+    </customValue>
+    <customValue>
+        <fullName>Walk in Closet</fullName>
+        <default>false</default>
+        <label>Walk in Closet</label>
+    </customValue>
+    <customValue>
+        <fullName>Waterfront</fullName>
+        <default>false</default>
+        <label>Waterfront</label>
+    </customValue>
+    <customValue>
+        <fullName>Wine Cellar</fullName>
+        <default>false</default>
+        <label>Wine Cellar</label>
+    </customValue>
+    <customValue>
+        <fullName>Wooden Floors</fullName>
+        <default>false</default>
+        <label>Wooden Floors</label>
+    </customValue>
+    <customValue>
+        <fullName>Treatment Room</fullName>
+        <default>false</default>
+        <label>Treatment Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Sauna &amp; Steam Room</fullName>
+        <default>false</default>
+        <label>Sauna &amp; Steam Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Home Cinema</fullName>
+        <default>false</default>
+        <label>Home Cinema</label>
+    </customValue>
+    <customValue>
+        <fullName>Wine Room</fullName>
+        <default>false</default>
+        <label>Wine Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Staff Accommodation</fullName>
+        <default>false</default>
+        <label>Staff Accommodation</label>
+    </customValue>
+    <customValue>
+        <fullName>Storage Units</fullName>
+        <default>false</default>
+        <label>Storage Units</label>
+    </customValue>
+    <customValue>
+        <fullName>Extensive Accommodation</fullName>
+        <default>false</default>
+        <label>Extensive Accommodation</label>
+    </customValue>
+    <customValue>
+        <fullName>River View</fullName>
+        <default>false</default>
+        <label>River View</label>
+    </customValue>
+    <customValue>
+        <fullName>Brand New</fullName>
+        <default>false</default>
+        <label>Brand New</label>
+    </customValue>
+    <customValue>
+        <fullName>Grade II Listed</fullName>
+        <default>false</default>
+        <label>Grade II Listed</label>
+    </customValue>
+    <customValue>
+        <fullName>Grade II* Listed</fullName>
+        <default>false</default>
+        <label>Grade II* Listed</label>
+    </customValue>
+    <customValue>
+        <fullName>Grade I Listed</fullName>
+        <default>false</default>
+        <label>Grade I Listed</label>
+    </customValue>
+    <customValue>
+        <fullName>Grade I* Listed</fullName>
+        <default>false</default>
+        <label>Grade I* Listed</label>
+    </customValue>
+    <customValue>
+        <fullName>Edwardian Architecture</fullName>
+        <default>false</default>
+        <label>Edwardian Architecture</label>
+    </customValue>
+    <customValue>
+        <fullName>Modern Architecture</fullName>
+        <default>false</default>
+        <label>Modern Architecture</label>
+    </customValue>
+    <customValue>
+        <fullName>Loft Apartment</fullName>
+        <default>false</default>
+        <label>Loft Apartment</label>
+    </customValue>
+    <customValue>
+        <fullName>Duplex Apartment</fullName>
+        <default>false</default>
+        <label>Duplex Apartment</label>
+    </customValue>
+    <customValue>
+        <fullName>Penthouse</fullName>
+        <default>false</default>
+        <label>Penthouse</label>
+    </customValue>
+    <customValue>
+        <fullName>Garden Flat</fullName>
+        <default>false</default>
+        <label>Garden Flat</label>
+    </customValue>
+    <customValue>
+        <fullName>Mews House</fullName>
+        <default>false</default>
+        <label>Mews House</label>
+    </customValue>
+    <customValue>
+        <fullName>Townhouse</fullName>
+        <default>false</default>
+        <label>Townhouse</label>
+    </customValue>
+    <customValue>
+        <fullName>Detached House</fullName>
+        <default>false</default>
+        <label>Detached House</label>
+    </customValue>
+    <customValue>
+        <fullName>Semi-Detached House</fullName>
+        <default>false</default>
+        <label>Semi-Detached House</label>
+    </customValue>
+    <customValue>
+        <fullName>Cottage</fullName>
+        <default>false</default>
+        <label>Cottage</label>
+    </customValue>
+    <customValue>
+        <fullName>Sporting Estate</fullName>
+        <default>false</default>
+        <label>Sporting Estate</label>
+    </customValue>
+    <customValue>
+        <fullName>Castle</fullName>
+        <default>false</default>
+        <label>Castle</label>
+    </customValue>
+    <customValue>
+        <fullName>Manor House</fullName>
+        <default>false</default>
+        <label>Manor House</label>
+    </customValue>
+    <customValue>
+        <fullName>Farm</fullName>
+        <default>false</default>
+        <label>Farm</label>
+    </customValue>
+    <customValue>
+        <fullName>Country Estate</fullName>
+        <default>false</default>
+        <label>Country Estate</label>
+    </customValue>
+    <customValue>
+        <fullName>Turnkey</fullName>
+        <default>false</default>
+        <label>Turnkey</label>
+    </customValue>
+    <customValue>
+        <fullName>Brand Newly Refurbished</fullName>
+        <default>false</default>
+        <label>Brand Newly Refurbished</label>
+    </customValue>
+    <customValue>
+        <fullName>Development Opportunity</fullName>
+        <default>false</default>
+        <label>Development Opportunity</label>
+    </customValue>
+    <customValue>
+        <fullName>Furnished</fullName>
+        <default>false</default>
+        <label>Furnished</label>
+    </customValue>
+    <customValue>
+        <fullName>Unfurnished</fullName>
+        <default>false</default>
+        <label>Unfurnished</label>
+    </customValue>
+    <customValue>
+        <fullName>Garaging</fullName>
+        <default>false</default>
+        <label>Garaging</label>
+    </customValue>
+    <customValue>
+        <fullName>Extensive Garaging</fullName>
+        <default>false</default>
+        <label>Extensive Garaging</label>
+    </customValue>
+    <customValue>
+        <fullName>Off-Street Parking</fullName>
+        <default>false</default>
+        <label>Off-Street Parking</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Permit Parking</fullName>
+        <default>false</default>
+        <label>Residents&apos; Permit Parking</label>
+    </customValue>
+    <customValue>
+        <fullName>Gated Parking</fullName>
+        <default>false</default>
+        <label>Gated Parking</label>
+    </customValue>
+    <customValue>
+        <fullName>Underground Parking</fullName>
+        <default>false</default>
+        <label>Underground Parking</label>
+    </customValue>
+    <customValue>
+        <fullName>Driveway</fullName>
+        <default>false</default>
+        <label>Driveway</label>
+    </customValue>
+    <customValue>
+        <fullName>Gated Driveway</fullName>
+        <default>false</default>
+        <label>Gated Driveway</label>
+    </customValue>
+    <customValue>
+        <fullName>Comfort Cooling / Air Conditioning</fullName>
+        <default>false</default>
+        <label>Comfort Cooling / Air Conditioning</label>
+    </customValue>
+    <customValue>
+        <fullName>Extensive Acommodation</fullName>
+        <default>false</default>
+        <label>Extensive Acommodation</label>
+    </customValue>
+    <customValue>
+        <fullName>Guest Accommodation</fullName>
+        <default>false</default>
+        <label>Guest Accommodation</label>
+    </customValue>
+    <customValue>
+        <fullName>Period Features</fullName>
+        <default>false</default>
+        <label>Period Features</label>
+    </customValue>
+    <customValue>
+        <fullName>Ornate fireplaces</fullName>
+        <default>false</default>
+        <label>Ornate fireplaces</label>
+    </customValue>
+    <customValue>
+        <fullName>Grand Proportions</fullName>
+        <default>false</default>
+        <label>Grand Proportions</label>
+    </customValue>
+    <customValue>
+        <fullName>Cinema</fullName>
+        <default>false</default>
+        <label>Cinema</label>
+    </customValue>
+    <customValue>
+        <fullName>Sauna</fullName>
+        <default>false</default>
+        <label>Sauna</label>
+    </customValue>
+    <customValue>
+        <fullName>Steam Room</fullName>
+        <default>false</default>
+        <label>Steam Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Indoor Swimming Pool</fullName>
+        <default>false</default>
+        <label>Indoor Swimming Pool</label>
+    </customValue>
+    <customValue>
+        <fullName>Bar / Club Room</fullName>
+        <default>false</default>
+        <label>Bar / Club Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Gym</fullName>
+        <default>false</default>
+        <label>Gym</label>
+    </customValue>
+    <customValue>
+        <fullName>Hairdressing Room</fullName>
+        <default>false</default>
+        <label>Hairdressing Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Entrance</fullName>
+        <default>false</default>
+        <label>Private Entrance</label>
+    </customValue>
+    <customValue>
+        <fullName>Bespoke Kitchen</fullName>
+        <default>false</default>
+        <label>Bespoke Kitchen</label>
+    </customValue>
+    <customValue>
+        <fullName>Excellent Storage</fullName>
+        <default>false</default>
+        <label>Excellent Storage</label>
+    </customValue>
+    <customValue>
+        <fullName>Wood Flooring</fullName>
+        <default>false</default>
+        <label>Wood Flooring</label>
+    </customValue>
+    <customValue>
+        <fullName>Marble Flooring</fullName>
+        <default>false</default>
+        <label>Marble Flooring</label>
+    </customValue>
+    <customValue>
+        <fullName>Jacuzzi</fullName>
+        <default>false</default>
+        <label>Jacuzzi</label>
+    </customValue>
+    <customValue>
+        <fullName>Catering Kitchen</fullName>
+        <default>false</default>
+        <label>Catering Kitchen</label>
+    </customValue>
+    <customValue>
+        <fullName>Open Plan Living</fullName>
+        <default>false</default>
+        <label>Open Plan Living</label>
+    </customValue>
+    <customValue>
+        <fullName>Games Room</fullName>
+        <default>false</default>
+        <label>Games Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Golf simulator</fullName>
+        <default>false</default>
+        <label>Golf simulator</label>
+    </customValue>
+    <customValue>
+        <fullName>Light Infused</fullName>
+        <default>false</default>
+        <label>Light Infused</label>
+    </customValue>
+    <customValue>
+        <fullName>Courtyard Garden</fullName>
+        <default>false</default>
+        <label>Courtyard Garden</label>
+    </customValue>
+    <customValue>
+        <fullName>Roof Terrace</fullName>
+        <default>false</default>
+        <label>Roof Terrace</label>
+    </customValue>
+    <customValue>
+        <fullName>Extensive Grounds</fullName>
+        <default>false</default>
+        <label>Extensive Grounds</label>
+    </customValue>
+    <customValue>
+        <fullName>Access to Communal Gardens</fullName>
+        <default>false</default>
+        <label>Access to Communal Gardens</label>
+    </customValue>
+    <customValue>
+        <fullName>Outdoor Swimming Pool</fullName>
+        <default>false</default>
+        <label>Outdoor Swimming Pool</label>
+    </customValue>
+    <customValue>
+        <fullName>Outbuildings</fullName>
+        <default>false</default>
+        <label>Outbuildings</label>
+    </customValue>
+    <customValue>
+        <fullName>Paddocks</fullName>
+        <default>false</default>
+        <label>Paddocks</label>
+    </customValue>
+    <customValue>
+        <fullName>Lake</fullName>
+        <default>false</default>
+        <label>Lake</label>
+    </customValue>
+    <customValue>
+        <fullName>River</fullName>
+        <default>false</default>
+        <label>River</label>
+    </customValue>
+    <customValue>
+        <fullName>Helipad</fullName>
+        <default>false</default>
+        <label>Helipad</label>
+    </customValue>
+    <customValue>
+        <fullName>Cottages</fullName>
+        <default>false</default>
+        <label>Cottages</label>
+    </customValue>
+    <customValue>
+        <fullName>Hunting Rights</fullName>
+        <default>false</default>
+        <label>Hunting Rights</label>
+    </customValue>
+    <customValue>
+        <fullName>Fishing Rights</fullName>
+        <default>false</default>
+        <label>Fishing Rights</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Golf Course</fullName>
+        <default>false</default>
+        <label>Private Golf Course</label>
+    </customValue>
+    <customValue>
+        <fullName>24 Hour Concierge / Porter</fullName>
+        <default>false</default>
+        <label>24 Hour Concierge / Porter</label>
+    </customValue>
+    <customValue>
+        <fullName>Porter</fullName>
+        <default>false</default>
+        <label>Porter</label>
+    </customValue>
+    <customValue>
+        <fullName>Concierge</fullName>
+        <default>false</default>
+        <label>Concierge</label>
+    </customValue>
+    <customValue>
+        <fullName>Lift Access</fullName>
+        <default>false</default>
+        <label>Lift Access</label>
+    </customValue>
+    <customValue>
+        <fullName>Direct Lift Access</fullName>
+        <default>false</default>
+        <label>Direct Lift Access</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Lounge</fullName>
+        <default>false</default>
+        <label>Residents&apos; Lounge</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Gym</fullName>
+        <default>false</default>
+        <label>Residents&apos; Gym</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Spa</fullName>
+        <default>false</default>
+        <label>Residents&apos; Spa</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Swimming Pool</fullName>
+        <default>false</default>
+        <label>Residents&apos; Swimming Pool</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Cinema Room</fullName>
+        <default>false</default>
+        <label>Residents&apos; Cinema Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Private Dining Room</fullName>
+        <default>false</default>
+        <label>Residents&apos; Private Dining Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Meeting Room</fullName>
+        <default>false</default>
+        <label>Residents&apos; Meeting Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Sauna</fullName>
+        <default>false</default>
+        <label>Residents&apos; Sauna</label>
+    </customValue>
+    <customValue>
+        <fullName>Residents&apos; Steam Room</fullName>
+        <default>false</default>
+        <label>Residents&apos; Steam Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Extensive Residents&apos; Amenities</fullName>
+        <default>false</default>
+        <label>Extensive Residents&apos; Amenities</label>
+    </customValue>
+    <customValue>
+        <fullName>World Class Residents&apos; Amenities</fullName>
+        <default>false</default>
+        <label>World Class Residents&apos; Amenities</label>
+    </customValue>
+    <customValue>
+        <fullName>Iconic Views</fullName>
+        <default>false</default>
+        <label>Iconic Views</label>
+    </customValue>
+    <customValue>
+        <fullName>Park Views</fullName>
+        <default>false</default>
+        <label>Park Views</label>
+    </customValue>
+    <customValue>
+        <fullName>Uninterrupted Views</fullName>
+        <default>false</default>
+        <label>Uninterrupted Views</label>
+    </customValue>
+    <customValue>
+        <fullName>Rooftop Views</fullName>
+        <default>false</default>
+        <label>Rooftop Views</label>
+    </customValue>
+    <customValue>
+        <fullName>Garden Square View</fullName>
+        <default>false</default>
+        <label>Garden Square View</label>
+    </customValue>
+    <customValue>
+        <fullName>Piazza View</fullName>
+        <default>false</default>
+        <label>Piazza View</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over Hyde Park</fullName>
+        <default>false</default>
+        <label>Views over Hyde Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over St James&apos;s Park</fullName>
+        <default>false</default>
+        <label>Views over St James&apos;s Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over Holland Park</fullName>
+        <default>false</default>
+        <label>Views over Holland Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over Green Park</fullName>
+        <default>false</default>
+        <label>Views over Green Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over Regent&apos;s Park</fullName>
+        <default>false</default>
+        <label>Views over Regent&apos;s Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over Primrose Hill</fullName>
+        <default>false</default>
+        <label>Views over Primrose Hill</label>
+    </customValue>
+    <customValue>
+        <fullName>Views over Hampstead Heath</fullName>
+        <default>false</default>
+        <label>Views over Hampstead Heath</label>
+    </customValue>
+    <customValue>
+        <fullName>Golf Course Views</fullName>
+        <default>false</default>
+        <label>Golf Course Views</label>
+    </customValue>
+    <customValue>
+        <fullName>Secluded Location</fullName>
+        <default>false</default>
+        <label>Secluded Location</label>
+    </customValue>
+    <customValue>
+        <fullName>Pretty Cobbled Mews</fullName>
+        <default>false</default>
+        <label>Pretty Cobbled Mews</label>
+    </customValue>
+    <customValue>
+        <fullName>Highly Sought After Location</fullName>
+        <default>false</default>
+        <label>Highly Sought After Location</label>
+    </customValue>
+    <customValue>
+        <fullName>Cul-de-sac Location</fullName>
+        <default>false</default>
+        <label>Cul-de-sac Location</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Estate</fullName>
+        <default>false</default>
+        <label>Private Estate</label>
+    </customValue>
+    <customValue>
+        <fullName>Gated Private Estate</fullName>
+        <default>false</default>
+        <label>Gated Private Estate</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Road</fullName>
+        <default>false</default>
+        <label>Private Road</label>
+    </customValue>
+    <customValue>
+        <fullName>Convenient Location</fullName>
+        <default>false</default>
+        <label>Convenient Location</label>
+    </customValue>
+    <customValue>
+        <fullName>Iconic Location</fullName>
+        <default>false</default>
+        <label>Iconic Location</label>
+    </customValue>
+    <customValue>
+        <fullName>Central Location</fullName>
+        <default>false</default>
+        <label>Central Location</label>
+    </customValue>
+    <customValue>
+        <fullName>Close Proximity to Park</fullName>
+        <default>false</default>
+        <label>Close Proximity to Park</label>
+    </customValue>
+    <customValue>
+        <fullName>Comfort Cooling</fullName>
+        <default>false</default>
+        <label>Comfort Cooling</label>
+    </customValue>
+    <masterLabel>Private Amenities</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

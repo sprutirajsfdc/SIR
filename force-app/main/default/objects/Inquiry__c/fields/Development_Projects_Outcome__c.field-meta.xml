@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Development_Projects_Outcome__c</fullName>
+    <label>Development Projects Outcome</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>100% Received</fullName>
+                <default>false</default>
+                <label>100% Received</label>
+            </value>
+            <value>
+                <fullName>20% Received</fullName>
+                <default>false</default>
+                <label>20% Received</label>
+            </value>
+            <value>
+                <fullName>5% Received</fullName>
+                <default>false</default>
+                <label>5% Received</label>
+            </value>
+            <value>
+                <fullName>Agent Briefing</fullName>
+                <default>false</default>
+                <label>Agent Briefing</label>
+            </value>
+            <value>
+                <fullName>CIF</fullName>
+                <default>false</default>
+                <label>CIF</label>
+            </value>
+            <value>
+                <fullName>Cold</fullName>
+                <default>false</default>
+                <label>Cold</label>
+            </value>
+            <value>
+                <fullName>Developer NOC pending</fullName>
+                <default>false</default>
+                <label>Developer NOC pending</label>
+            </value>
+            <value>
+                <fullName>Developers Compliance Approved</fullName>
+                <default>false</default>
+                <label>Developers Compliance Approved</label>
+            </value>
+            <value>
+                <fullName>Draft LA approved sent to developer</fullName>
+                <default>false</default>
+                <label>Draft LA approved sent to developer</label>
+            </value>
+            <value>
+                <fullName>Draft LA sent to client for approval</fullName>
+                <default>false</default>
+                <label>Draft LA sent to client for approval</label>
+            </value>
+            <value>
+                <fullName>Form F signed by buyer &amp; seller</fullName>
+                <default>false</default>
+                <label>Form F signed by buyer &amp; seller</label>
+            </value>
+            <value>
+                <fullName>Fully Executed SPA Sent to Client</fullName>
+                <default>false</default>
+                <label>Fully Executed SPA Sent to Client</label>
+            </value>
+            <value>
+                <fullName>Fully executed SPA with Developer (signed by both party)</fullName>
+                <default>false</default>
+                <label>Fully executed SPA with Developer (signed by both party)</label>
+            </value>
+            <value>
+                <fullName>Hot</fullName>
+                <default>false</default>
+                <label>Hot</label>
+            </value>
+            <value>
+                <fullName>Lost</fullName>
+                <default>false</default>
+                <label>Lost</label>
+            </value>
+            <value>
+                <fullName>Offer</fullName>
+                <default>false</default>
+                <label>Offer</label>
+            </value>
+            <value>
+                <fullName>Oqood Registered</fullName>
+                <default>false</default>
+                <label>Oqood Registered</label>
+            </value>
+            <value>
+                <fullName>Oqood Registered and Executed SPA sent to client</fullName>
+                <default>false</default>
+                <label>Oqood Registered and Executed SPA sent to client</label>
+            </value>
+            <value>
+                <fullName>Re - Generated SPA Sent</fullName>
+                <default>false</default>
+                <label>Re - Generated SPA Sent</label>
+            </value>
+            <value>
+                <fullName>Reservation Sent To Buyer</fullName>
+                <default>false</default>
+                <label>Reservation Sent To Buyer</label>
+            </value>
+            <value>
+                <fullName>Reservation signed by buyer</fullName>
+                <default>false</default>
+                <label>Reservation signed by buyer</label>
+            </value>
+            <value>
+                <fullName>Reservation signed by buyer and down payment received</fullName>
+                <default>false</default>
+                <label>Reservation signed by buyer and down payment received</label>
+            </value>
+            <value>
+                <fullName>Site Visit</fullName>
+                <default>false</default>
+                <label>Site Visit</label>
+            </value>
+            <value>
+                <fullName>SPA and payment submitted to Developer</fullName>
+                <default>false</default>
+                <label>SPA and payment submitted to Developer</label>
+            </value>
+            <value>
+                <fullName>SPA Issuance Pending With Developer</fullName>
+                <default>false</default>
+                <label>SPA Issuance Pending With Developer</label>
+            </value>
+            <value>
+                <fullName>SPA Issued</fullName>
+                <default>false</default>
+                <label>SPA Issued</label>
+            </value>
+            <value>
+                <fullName>SPA ready for client to collect for signatures</fullName>
+                <default>false</default>
+                <label>SPA ready for client to collect for signatures</label>
+            </value>
+            <value>
+                <fullName>SPA Signed By Buyer</fullName>
+                <default>false</default>
+                <label>SPA Signed By Buyer</label>
+            </value>
+            <value>
+                <fullName>SPA submitted to Developer (pending payment)</fullName>
+                <default>false</default>
+                <label>SPA submitted to Developer (pending payment)</label>
+            </value>
+            <value>
+                <fullName>SPA with client pending signature</fullName>
+                <default>false</default>
+                <label>SPA with client pending signature</label>
+            </value>
+            <value>
+                <fullName>Title deed issued by Developer</fullName>
+                <default>false</default>
+                <label>Title deed issued by Developer</label>
+            </value>
+            <value>
+                <fullName>Title deed not issued by Developer</fullName>
+                <default>false</default>
+                <label>Title deed not issued by Developer</label>
+            </value>
+            <value>
+                <fullName>Transfer date confirmed</fullName>
+                <default>false</default>
+                <label>Transfer date confirmed</label>
+            </value>
+            <value>
+                <fullName>Transfer done</fullName>
+                <default>false</default>
+                <label>Transfer done</label>
+            </value>
+            <value>
+                <fullName>Warm</fullName>
+                <default>false</default>
+                <label>Warm</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
